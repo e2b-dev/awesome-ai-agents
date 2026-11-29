@@ -255,6 +255,28 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [AI Code Auditor](https://github.com/smk762/ai-code-auditor)
+Nightly repo scans written up as work packs for coding agents
+
+<details>
+
+![Image](https://raw.githubusercontent.com/smk762/ai-code-auditor/dev/docs/img/packs.png)
+
+### Category
+Coding, Debugging
+
+### Description
+- Scans a set of git repositories each night for bugs, security problems and structural drift, using Bandit, semgrep and a model review
+- Writes each finding as a work pack for a coding agent: a short brief with its location, acceptance criteria and what "done" means
+- When an agent submits a fix for a bug or security pack, validation applies the patch to a clean copy of the base branch and resolves the pack only if it includes a test that fails before it and passes after it, or a recorded waiver
+
+### Links
+- [Demo](https://auditor.dragonhound.dev/)
+- [Documentation](https://docs.dragonhound.dev/packages/auditor/)
+- [GitHub](https://github.com/smk762/ai-code-auditor)
+
+</details>
+
 ## [AI Legion](https://github.com/eumemic/ai-legion)
 Multi-agent TS platform, similar to AutoGPT
 
