@@ -3825,6 +3825,31 @@ Cykel is an AI co-pilot model that can interact with any UI, website or API in r
   
 </details>
 
+## [Destiny by Nandai Jewels](https://nandai.org)
+Native macOS Swift 6 & Metal 3 local AI and multi-agent workstation
+
+<details>
+
+![image](https://nandai.org/apple-touch-icon.png)
+
+### Category
+General purpose, Productivity, Coding, Multi-agent, Supports open-source models
+
+### Description
+- Native macOS 15.0+ Apple Silicon studio crafted in Swift 6 and Metal 3 (`13.97 ms` / `21.25 MB` binary cold-start probe; `112–168 ms` / `~399–421 MB` live SwiftUI window RSS).
+- Runs zero-login local `Destiny Swift` (`LFM2-8B-A1B`, `128K`) at `78.62 tok/s` decode (`93.37 tok/s` batch, `962.31 tok/s` prefill) on M4 Pro, alongside 1-click OpenRouter PKCE Keychain access (`$0` free tier + 300+ models).
+- Official MCP Server (`io.github.karany97/destiny@2.0.0`), 12 zero-upload verification tools (`https://nandai.org/tools`), SEO/AEO autopilot, instant minisite creation, and Destiny Trader analytics (informational only; not investment advice).
+- Open GGUF weights and reproducible `CC-BY-4.0` benchmarks on Hugging Face; archived under CERN Zenodo DOI `10.5281/zenodo.24642737`.
+
+### Links
+- [Web](https://nandai.org)
+- [Download](https://nandai.org/download)
+- [GitHub (MIT Verifier)](https://github.com/karany97/destiny)
+- [Hugging Face](https://huggingface.co/nandai-org)
+- [LinkedIn](https://www.linkedin.com/company/nandai-jewels/)
+
+</details>
+
 ## [Devin](https://www.cognition-labs.com/introducing-devin)
 The first AI software engineer
 
