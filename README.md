@@ -2961,6 +2961,25 @@ General purpose
 - Author: [PJ Gray](https://twitter.com/pj4533/?utm_source=awesome-ai-agents)
 </details>
 
+
+## [rewind-ai](https://github.com)
+Deterministic time-travel debugger and sub-millisecond guardrail runtime for AI agents (Rust + Python)
+
+<details>
+
+### Category
+Debugging, Monitoring, SDK for AI apps
+
+### Description
+- **Deterministic Time-Travel Replay**: Captures LLM prompts and tool outputs in an embedded SQLite WAL and replays or forks failed steps in `<0.5ms` with zero network calls.
+- **Sub-Millisecond Guardrails**: Blocks path traversal, destructive shell commands, and runaway token budgets prior to execution.
+- **Zero-Config Python SDK**: Wrap existing agents using `@rewind_ai.trace` and `@rewind_ai.tool`.
+
+### Links
+- [GitHub](https://github.com)
+- [Website](https://zayeralam.github.io/)
+</details>
+
 # Closed-source projects and companies
 
 ## [Ability AI](https://ability.ai/)
