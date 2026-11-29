@@ -4743,6 +4743,26 @@ Productivity, Coding, Workflow automation
 
 </details>
 
+## [MateClaw](https://www.mateclawml.com/)
+Chinese desktop AI assistant with 2D and 3D companions
+<details>
+
+### Category
+General purpose, Personal assistant, Productivity, Desktop automation
+
+### Description
+- Runs on macOS and Windows and combines chat, per-character memory, voice, files and documents, screen recognition, and computer control.
+- Supports user-selected online or local models; free features do not require an account.
+- Uses Live2D or 3D companions and can create custom 3D characters from a photo.
+- The application interface is currently Chinese-only, and the Windows direct-download build is currently unsigned.
+
+### Links
+- [Web](https://www.mateclawml.com/)
+- [GitHub](https://github.com/mateclawml/mateclaw)
+- [Download](https://www.mateclawml.com/#download)
+
+</details>
+
 ## [Minion AI](https://minion.ai/)
 By creator of GitHub Copilot, in waitlist stage
 <details>
