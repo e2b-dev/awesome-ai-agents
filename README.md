@@ -5486,6 +5486,26 @@ Science, Productivity, Business intelligence
 
 </details>
 
+## [YPipe](https://ypipe.com)
+Local-first neuro-symbolic knowledge graph and agentic workflow workspace
+
+<details>
+
+### Category
+Productivity, Research, General purpose
+
+### Description
+- Local-first desktop workspace (macOS, Windows, Linux) combining an Apache-2.0 INT8 ONNX entity-and-relation extractor with a local knowledge graph and LLM agent workflows.
+- Extracts typed entities, directional relations, and W3C Schema.org JSON-LD graphs from unstructured documents with exact character offsets on CPU.
+- Exposes scoped graph context to local and external agents via Model Context Protocol (MCP) without uploading raw workspace corpora to cloud providers.
+
+### Links
+- [Web](https://ypipe.com)
+- [GitHub](https://github.com/iunera/ypipe)
+- [Hugging Face (Open-Weights Extractor)](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor)
+
+</details>
+
 ## [Zapier Central](https://zapier.com/central)
 Work hand in hand with AI bots
 
