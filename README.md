@@ -278,6 +278,26 @@ Multi-agent, Build-your-own
 - [Twitter](https://twitter.com/dysmemic)
 </details>
 
+## [AI-Driven Dev](https://github.com/ai-driven-dev/framework)
+French open-source framework that standardizes AI coding workflows for high-quality code with fewer tokens on modern and legacy stacks.
+
+<details>
+
+### Category
+Coding, GitHub
+
+
+### Description
+- Plugin marketplace of skills, agents and hooks for Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Kilo Code, Antigravity CLI, Kiro and Kimi Code CLI
+- Chains project memory, spec, plan, implementation, review and a draft pull request, step by step or through an orchestrator
+- Installed with `npx @ai-driven-dev/cli@latest setup`; MIT licensed
+
+### Links
+- Author: [ai-driven-dev](https://github.com/ai-driven-dev)
+- [Website](https://www.ai-driven-development.org)
+- [GitHub](https://github.com/ai-driven-dev/framework)
+</details>
+
 ## [Aider](https://github.com/paul-gauthier/aider)
 Use command line to edit code in your local repo
 
