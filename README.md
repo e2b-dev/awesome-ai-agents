@@ -3542,6 +3542,30 @@ Personal assistant, Business intelligence, Productivity, Data analysis
 
 </details>
 
+## [byFrosty](https://byfrosty.com/)
+Free library of ready-made AI agents for non-technical managers, by job role
+
+<details>
+
+![image](https://byfrosty.com/wordmark.svg)
+
+### Category
+Productivity, Business intelligence, Sales, Finance
+
+### Description
+- A library of ready-made agents for non-technical managers and executives, each built for one job (renewal tracking, board prep, invoice follow-up, daily briefings)
+- Browse by job role (executive assistant, controller, account manager, plant manager...) or take a short quiz that recommends agents for your job
+- Installs from one copy-paste prompt into Claude; Gemini and Codex versions included
+- Each agent page lists the tools it connects to (Gmail, Slack, a CRM) and an estimate of the hours it saves
+- Free to install and use with your own AI account
+
+### Links
+- [Web](https://byfrosty.com/)
+- [Agents by role](https://byfrosty.com/for)
+- [X (Twitter)](https://x.com/byFrostyAI)
+
+</details>
+
 ## [ChatHelp](https://chathelp.ai/)
 AI-powered Business, Work, Study Assistant
 
