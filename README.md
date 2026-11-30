@@ -1652,6 +1652,28 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Harness3](https://github.com/cuhawk/Harness3)
+Local tool-calling AI agent runtime with SQLite WAL durable execution and deterministic SIGKILL crash-recovery testing
+
+<details>
+
+![Image](https://raw.githubusercontent.com/cuhawk/Harness3/master/assets/agent_chaos_matrix.png)
+
+### Category
+General purpose, Build your own, Coding
+
+### Description
+- Local tool-calling AI agent runtime built on LangGraph and SQLite WAL with saved workflows, subagent delegation, Playwright browser automation, and an MCP client/server bridge.
+- Explicit `DurableEngine` commits step checkpoints and deterministic operation keys atomically inside SQLite WAL `BEGIN IMMEDIATE` transactions so killed workers resume without duplicating external side effects.
+- Tenant-scoped RBAC policy and signed human-in-the-loop (HITL) approval gates with OpenTelemetry trace correlation for sensitive tool calls.
+- Includes `agent-chaos`, a deterministic fault-injection benchmark that sends real OS kills (`SIGKILL` / `TerminateProcess`) across four crash boundaries (`pre_checkpoint`, `post_write_pre_ack`, `mid_stream`, `on_cancel`) and audits external side effects in an independent SQLite ledger.
+
+### Links
+- [GitHub](https://github.com/cuhawk/Harness3)
+- [Architecture Notes](https://sourald.com/notes/agent-chaos-and-doc-hierarchy-rag/)
+
+</details>
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
