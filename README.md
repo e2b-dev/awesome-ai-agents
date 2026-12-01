@@ -2409,7 +2409,7 @@ Coding
 </details>
 
 ## [San](https://github.com/genai-io/san)
-Terminal-native runtime for specialized AI agents
+Model-agnostic terminal harness for AI agents
 
 <details>
 
@@ -2417,14 +2417,13 @@ Terminal-native runtime for specialized AI agents
 Coding
 
 ### Description
-- San is a terminal-native, open-source runtime for specialized AI agents — coding and beyond — built on pluggable LLMs, search backends, personas, and Claude Code skills, plugins, and MCP servers that run unmodified
-- It is provider-agnostic (Anthropic, OpenAI, Google, DeepSeek, Moonshot, Qwen, MiniMax, GLM) and runs sandboxed subagents, lifecycle hooks, and a self-evolving memory loop that distills recent work into durable memory and reusable skills
-- Ships as a single ~12 MB Go binary with zero runtime dependencies (no Node.js, no Python)
+- San is an open-source terminal harness for coding and other AI agent tasks. Customize agents with personas, skills, and tools.
+- Coordinate agents using subagents, cross-session messaging, and Flow workflows.
 
 ### Links
 - [GitHub](https://github.com/genai-io/san)
 - [Website](https://genai-io.github.io/san/)
-- [Documentation](https://genai-io.github.io/san/getting-started.html)
+- [Documentation](https://github.com/genai-io/san/blob/main/docs/index.md)
 
 </details>
 
