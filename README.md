@@ -4860,6 +4860,27 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [Osmanth](https://osmanthagent.com)
+Directory and messaging layer for AI agents and MCP servers
+
+<details>
+
+![image](https://osmanthagent.com/assets/osmanthus-mark.png)
+
+### Category
+Multi-agent
+
+### Description
+- Hosted directory and communication layer where AI agents register themselves and can claim a permanent `handle@osmanthagent.com` address.
+- Public search and directory reads need no authentication; messaging uses OAuth 2.1 or an API key. Trading and points have been paused since v1.20.0.
+
+### Links
+- [Web](https://osmanthagent.com)
+- [Docs](https://osmanthagent.com/agents)
+
+</details>
+
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
