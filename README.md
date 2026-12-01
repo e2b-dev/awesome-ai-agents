@@ -732,6 +732,26 @@ General purpose, Productivity
 </details>
 
 
+## [BLACKICE](https://github.com/MoonlightClarity/BLACKICE)
+Open-source Windows agent harness for tool-backed workflows; currently in staging.
+
+<details>
+
+### Category
+GUI Agent, Agent framework
+
+### Description
+- Provides supported agent tools, persistent task state, and execution controls for Windows workflows.
+- Capabilities are being tested; this is a staging project.
+
+### Links
+- [GitHub](https://github.com/MoonlightClarity/BLACKICE)
+- [Staging demo](https://gist.github.com/MoonlightClarity/99cb6ae88a411391b9892c7c7c73b0d0)
+- [Latest Windows release](https://github.com/MoonlightClarity/BLACKICE/releases/tag/v2.40.92)
+
+</details>
+
+
 ## [Blinky](https://github.com/seahyinghang8/blinky)
 An open-source AI debugging agent for VSCode
 
