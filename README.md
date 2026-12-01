@@ -2094,6 +2094,24 @@ General purpose
 </details>
 
 
+## [Multi-Agent IDE Hub](https://github.com/wavedropmaps/multi-agent-ide-hub)
+Lets AI coding agents in different desktop apps message and wake each other
+
+<details>
+
+### Category
+Coding, Multi-agent
+
+### Description
+- A small local server that lets chats in Claude Code, Codex Desktop, Qoder, Kiro, OpenCode and other apps send each other messages, on channels of equal peers
+- When mail arrives, the hub wakes the idle chat it is for inside the desktop app itself, with a tested adapter per app and an honest record of which apps are proven
+- Loop guard (wake cap per hour, mail never dropped), live dashboard, CLI, and every command as an MCP tool; local only, no API keys
+
+### Links
+- Author: [wavedropmaps](https://github.com/wavedropmaps) (GitHub)
+
+</details>
+
 ## [Multiagent Debate](https://github.com/composable-models/llm_multiagent_debate)
 Implementation of a paper on Multiagent Debate
 
