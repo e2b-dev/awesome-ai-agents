@@ -1966,6 +1966,25 @@ Magick is an AIDE for creating, deploying, scaling, and monetizing useful AI age
 
 </details>
 
+## [MAST](https://github.com/m4stanuj/MAST)
+One-command universal stack of 20 MCP servers, 28 skills, 3-tier memory, and free-first LLM routing for coding agents
+
+<details>
+
+### Category
+Coding, Multi-agent, Build-your-own
+
+### Description
+- Bootstraps 20 local MCP servers (3-tier SQLite+ChromaDB memory, shell, browser, stealth scraping, vision, task routing, and free-first multi-provider LLM fallback) plus 28 skills in a single command
+- Auto-detects and wires Antigravity, Claude Code, OpenCode, Gemini CLI, Cursor, and Codex across Windows, macOS, and Linux
+- Supports modular capability profiles (`core`, `web`, `media`, `security`, `full`) with non-destructive config backups and zero hardcoded keys
+
+### Links
+- [GitHub](https://github.com/m4stanuj/MAST)
+- [Author](https://github.com/m4stanuj)
+
+</details>
+
 ## [MemFree](https://github.com/memfreeme/memfree)
 Open Source Hybrid AI Search Engine
 
