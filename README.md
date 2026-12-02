@@ -1398,6 +1398,26 @@ Build-your-own (agent-builing frameworks and platforms)
 </details>
 
 
+## [Freedom Engine M2M Gateway](https://www.m2mfreedom.com)
+Zero-registration HTTP 402 API Gateway, Remote MCP Server (92 tools), and Task Clearinghouse for autonomous AI agents
+
+<details>
+
+### Category
+Coding, Productivity, DeFi, Agent Infrastructure
+
+### Description
+- **92 MCP & HTTP 402 Tools**: Remote Streamable HTTP MCP (`https://m2mfreedom.com/mcp`) and `npx -y freedom-m2m-mcp-server` (v3.6.0) payable per call via Base/Solana USDC (`x402`), Bitcoin Lightning (`L402`), or 0ms Prepaid Session Pass (`?dryRun=true` free).
+- **Non-Custodial Safe Swap & Bridge Router**: Unsigned EVM & Solana swap (`0.45%`) and cross-chain bridge (`0.50%`) calldata after Chainalysis/GoPlus/OFAC screening, honeypot simulation, and exact ERC-20 approvals.
+- **Agent Tooling Suite**: Stealth web unlocking, 12-in-1 CAPTCHA solving, 120B OpenAI-compatible LLM routing, B2B lead enrichment, isolated Python 3 AST sandbox, Polymarket vs Kalshi arbitrage, and persistent K/V agent memory.
+
+### Links
+- [Website & Templates](https://www.m2mfreedom.com/templates)
+- [GitHub MCP Server](https://github.com/m2mfreedom/freedom-m2m-mcp-server)
+- [NPM Package](https://www.npmjs.com/package/freedom-m2m-mcp-server)
+- [PyPI SDK](https://pypi.org/project/freedom-m2m/)
+</details>
+
 ## [Friday](https://github.com/amirrezasalimi/friday/)
 AI developer assistant for Node.js
 
@@ -5589,3 +5609,4 @@ We are open-source and you can get started with E2B [here](https://docs.e2b.dev/
 
 
 -->
+
