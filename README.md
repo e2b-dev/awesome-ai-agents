@@ -2296,6 +2296,27 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [OpenWork](https://openworklabs.com/)
+Open-source desktop AI agent workspace for working on local files, connecting MCP servers, and sharing skills across a team
+
+<details>
+
+### Category
+General purpose
+
+### Description
+OpenWork is an MIT-licensed desktop app (macOS, Windows, Linux) powered by OpenCode for running AI agents on your own files and tools.
+- Multi-model: bring your own API keys (50+ providers), use an AI gateway, or run local models via Ollama and LM Studio
+- Extensible via MCP servers, MCP Apps (interactive UIs in chat), and portable SKILL.md skills
+- Optional team control plane for shared skills, MCP connections, and spend controls (self-hostable)
+
+### Links
+- [Web](https://openworklabs.com/)
+- [GitHub](https://github.com/different-ai/openwork)
+- [Docs](https://openworklabs.com/docs/)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
