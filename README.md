@@ -887,6 +887,23 @@ Exploration of Large Scale Language Model Society](https://ghli.org/camel.pdf)
 
 </details>
 
+## [Chat2Local](https://github.com/umbrellayusan/Chat2Local)
+Browser extension + zero-dependency Python 3.10+ loopback sandbox connecting web AI chats to locked local repositories
+
+<details>
+
+### Category
+Coding, Productivity
+
+### Description
+- Open-source browser extension and zero-dependency Python 3.10+ loopback (`127.0.0.1`) sandbox bridging web AI chats (Gemini, ChatGPT, Claude, DeepSeek) to locked local repositories.
+- Supports async job control, `.env` blocking, `.bridge_backup/` pre-write snapshots, and process-tree abort.
+
+### Links
+- [GitHub](https://github.com/umbrellayusan/Chat2Local)
+
+</details>
+
 ## [ChatArena](https://www.chatarena.org/)
 A chat tool for multi agent interaction
 
