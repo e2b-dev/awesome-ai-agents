@@ -2961,6 +2961,27 @@ General purpose
 - Author: [PJ Gray](https://twitter.com/pj4533/?utm_source=awesome-ai-agents)
 </details>
 
+## [ZaoWu](https://github.com/wqe1212/zaowu)
+Local-first open-source multi-agent video & white-box `.sop.json` desktop studio (Windows, Apache-2.0)
+
+<details>
+
+![ZaoWu Studio Demo](https://raw.githubusercontent.com/wqe1212/zaowu/main/docs/assets/zaowu-v0.0.03-readme-demo.gif)
+
+### Category
+Content creation, Productivity, Multi-agent, Supports open-source models
+
+### Description
+- **Conversation-first agent studio**: Starts in a calm task-oriented agent chat and unfolds on demand into an editable plain-text `.sop.json` Expert Canvas with human review `reject` loops and a non-technical Employee Form view.
+- **Infinite canvas + 3D director stage**: Compare visual shots, preview 2D/3D Three.js camera tracks, and render 1080p locally via FFmpeg.
+- **Local-first & BYOK**: Multi-protocol provider hub (OpenAI-compatible, Anthropic, Gemini, DashScope, local Ollama) with Electron `safeStorage` key encryption, idempotency keys, and offline Bergamot WASM reasoning translation.
+
+### Links
+- [GitHub Repository](https://github.com/wqe1212/zaowu)
+- [Releases (Windows x64)](https://github.com/wqe1212/zaowu/releases)
+
+</details>
+
 # Closed-source projects and companies
 
 ## [Ability AI](https://ability.ai/)
