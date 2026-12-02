@@ -5042,6 +5042,23 @@ Build-your-own
 
 </details>
 
+## [RailCall](https://railcall.ai)
+Local-first and metered multi-model AI agent router with deterministic cost receipts
+<details>
+
+### Category
+General purpose, Coding, Build-your-own
+
+### Description
+- Multi-model AI routing engine that dispatches subtasks across local Apple Silicon Ollama models (`$0.00`) and metered frontier endpoints.
+- Includes 500+ sandboxed micro-programs, pre-flight token budget caps, and Ed25519-signed per-task cost receipts.
+
+### Links
+- [Web](https://railcall.ai)
+- [X](https://x.com/railcall_ai)
+
+</details>
+
 ## [Rebyte](https://rebyte.ai/)
 A Multi ai agents builder platform
 <details>
