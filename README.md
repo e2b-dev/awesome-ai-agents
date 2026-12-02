@@ -2253,6 +2253,29 @@ OpenAGI is an open-source AGI R&D platform that enables agents for both benchmar
 
 </details>
 
+## [OpenCode Venice Central](https://github.com/svetozar-skalper-corporation/opencode-venice-central)
+Deterministic, code-routed multi-agent orchestration for OpenCode V2
+
+<details>
+
+![Image](https://github.com/svetozar-skalper-corporation.png)
+
+### Category
+General purpose, Multi-agent, Developer tooling
+
+### Description
+- Orchestration as code: a resolver fingerprints the repo and picks a fitting squad, or scaffolds a project-local one; routing and permissions are generated, not hand-written.
+- A blocked action surfaces as an `elevation_request` (or a `reload_required`) instead of a silent retry, so agents stop rather than work around a denial.
+- Bundled watchdog plugin stops looping or runaway subagents mid-flight, reporting cost and options to the parent.
+- Ships the spec, a conformance audit and a self-grade; MIT, CI green.
+- OpenCode V2 only; tuned for Venice.ai models (bring your own key).
+
+### Links
+- [GitHub](https://github.com/svetozar-skalper-corporation/opencode-venice-central)
+- [Spec](https://github.com/svetozar-skalper-corporation/opencode-venice-central/blob/main/docs/squad-architecture.md)
+
+</details>
+
 ## [OpenDevin](https://github.com/OpenDevin/OpenDevin)
 OpenDevin: Code Less, Make More
 
