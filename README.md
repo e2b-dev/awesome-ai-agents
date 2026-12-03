@@ -2042,6 +2042,27 @@ Unlike Copilot, Mentat coordinates edits across multiple locations and files. An
 </details>
 
 
+## [Mergen OS](https://github.com/lupusmagnum1/mergen-os)
+
+Local-first personal & B2B AI operating system for Windows that asks before it acts and proves what it did.
+
+<details>
+
+### Category
+Personal assistant, Productivity, Multi-agent, Open-source
+
+### Description
+- **Unified Local Memory**: Node.js 24 built-in `node:sqlite` + `FTS5` + `sqlite-vec` hybrid RRF search across meetings, CRM, tasks, and chat summaries.
+- **Approval Queue & Safety Plane**: Every external action requires explicit human approval, backed by a kill switch, prompt-injection quarantine, and encrypted local vault (`scrypt + AES-256-GCM`).
+- **Model Agnostic**: Supports Ollama, Gemini, OpenAI, Anthropic, OpenRouter, plus an opt-in local `/v1/chat/completions` endpoint and MCP server.
+- **Desktop Notch & Live Meeting Whisper**: Optional isolated Python `.venv` sidecars for dual-channel WASAPI loopback meeting capture and Nixy desktop overlay.
+
+### Links
+- [GitHub](https://github.com/lupusmagnum1/mergen-os)
+- [Releases](https://github.com/lupusmagnum1/mergen-os/releases)
+
+</details>
+
 ## [MetaGPT](https://github.com/geekan/MetaGPT)
 Agent framework returning Design, Tasks, or Repo
 
