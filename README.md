@@ -1710,23 +1710,26 @@ JARVIS is a system to connect LLMs with the ML community.
 </details>
 
 ## [Knovum](https://github.com/madebyzan/knovum)
-Local-first 2D spatial AI knowledge space and multi-agent canvas
+Desktop knowledge workspace where AI answers cite the exact page or timestamp they came from
 
 <details>
 
+![Image](https://raw.githubusercontent.com/madebyzan/knovum/main/docs/assets/readme/showcase.png)
+
 ### Category
-Productivity, Knowledge management, Research, Multimodal agents
+Productivity, Research
 
 ### Description
-Knovum is a 100% MIT-licensed, local-first 2D spatial AI knowledge workbench built on Tauri 2 + Rust + Vue 3.
-- Infinite Spatial Canvas: Organize notes, research PDFs, audio recordings, web clips, and AI outputs in a visual 2D workspace.
-- Multi-Agent Orchestration: Native Model Context Protocol (MCP) support and bidirectional JSON Canvas (.canvas) interop.
-- Embedded Vector Database: Zero-copy LanceDB vector search and SQLite WAL for on-device semantic grounding.
-- Local AI Pipelines: Local on-device Whisper audio transcription, embedding generation, and multi-provider LLM support.
+Knovum is a local-first desktop app for people whose material is spread across notes, PDFs, browser tabs, and recordings. You gather it in one place, ask questions, and get answers you can actually check.
+- Every citation carries its position in the source: a PDF page, a time range in a recording, a heading in a note. Follow it and the source opens there.
+- Edit a source and the answers built on it are marked stale, rather than quietly pointing at something else.
+- Search, transcription and OCR run on your own machine; you choose the model that answers, a hosted provider or something local like Ollama.
+- It uses external MCP servers as agent tools, and exposes your library over a loopback-only MCP server so another desktop agent can query it.
 
 ### Links
 - [GitHub](https://github.com/madebyzan/knovum)
-- [Documentation](https://github.com/madebyzan/knovum#readme)
+- [Website](https://madebyzan.github.io/knovum/)
+- [Downloads](https://github.com/madebyzan/knovum/releases/latest)
 
 </details>
 
