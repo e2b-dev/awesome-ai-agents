@@ -2253,6 +2253,31 @@ OpenAGI is an open-source AGI R&D platform that enables agents for both benchmar
 
 </details>
 
+## [OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw)
+Personal agent for content recommendation across the web
+
+<details>
+
+ ![image](https://whiteguo233.github.io/OpenBiliClaw/images/social-preview-en.png)
+
+### Category
+Personal assistant, Recommendation
+
+### Description
+OpenBiliClaw is an MIT-licensed personal agent that recommends content for one person instead of for a platform
+- Runs locally; data stays in a local SQLite database
+- Learns your taste from browsing, feedback and chat, and keeps it as a profile you can read and correct
+- Finds content across 14 platforms (YouTube, Bilibili, X, Reddit, Xiaohongshu, Douyin, Zhihu…) and any RSS feed or website
+- Writes a reason for every recommendation
+- Works with OpenAI, Claude, Gemini, DeepSeek, OpenRouter or local Ollama models; ships with a free built-in model
+- Browser extension, desktop and mobile web, and a Flutter app
+
+### Links
+- [GitHub](https://github.com/whiteguo233/OpenBiliClaw)
+- [Website](https://whiteguo233.github.io/OpenBiliClaw/?lang=en)
+
+</details>
+
 ## [OpenDevin](https://github.com/OpenDevin/OpenDevin)
 OpenDevin: Code Less, Make More
 
