@@ -1722,7 +1722,7 @@ Productivity, Research
 ### Description
 Knovum brings notes, webpages, documents and recordings into one workspace so you can connect what you know, explore it with AI, and turn it into new content.
 - Answers cite the exact page, paragraph or timestamp they came from, and a PDF citation opens the source at that page.
-- Search, transcription and OCR run on your own machine; you choose the model that answers, a hosted provider or something local like Ollama.
+- Search, transcription and OCR run on your own machine. You choose the model that answers, a hosted provider or something local like Ollama.
 - It connects to external MCP servers for agent tools, and exposes your Space over a loopback-only MCP server so another desktop agent can query it.
 
 ### Links
