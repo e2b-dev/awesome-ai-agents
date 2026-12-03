@@ -1710,7 +1710,7 @@ JARVIS is a system to connect LLMs with the ML community.
 </details>
 
 ## [Knovum](https://github.com/madebyzan/knovum)
-Desktop knowledge workspace where AI answers cite the exact page or timestamp they came from
+Local-first AI knowledge workspace that turns scattered sources into cited answers and finished work
 
 <details>
 
@@ -1720,13 +1720,13 @@ Desktop knowledge workspace where AI answers cite the exact page or timestamp th
 Productivity, Research
 
 ### Description
-Knovum is a local-first desktop app for people whose material is spread across notes, PDFs, browser tabs, and recordings. You gather it in one place, ask questions, and get answers you can actually check.
-- Every citation carries its position in the source: a PDF page, a time range in a recording, a heading in a note. Follow it and the source opens there.
-- Edit a source and the answers built on it are marked stale, rather than quietly pointing at something else.
+Knovum brings notes, webpages, documents and recordings into one workspace so you can connect what you know, explore it with AI, and turn it into new content.
+- Answers cite the exact page, paragraph or timestamp they came from, and a PDF citation opens the source at that page.
 - Search, transcription and OCR run on your own machine; you choose the model that answers, a hosted provider or something local like Ollama.
-- It uses external MCP servers as agent tools, and exposes your library over a loopback-only MCP server so another desktop agent can query it.
+- It connects to external MCP servers for agent tools, and exposes your Space over a loopback-only MCP server so another desktop agent can query it.
 
 ### Links
+
 - [GitHub](https://github.com/madebyzan/knovum)
 - [Website](https://madebyzan.github.io/knovum/)
 - [Downloads](https://github.com/madebyzan/knovum/releases/latest)
