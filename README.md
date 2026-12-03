@@ -1709,6 +1709,30 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
+## [Knovum](https://github.com/madebyzan/knovum)
+Local-first AI knowledge workspace that turns scattered sources into cited answers and finished work
+
+<details>
+
+![Image](https://raw.githubusercontent.com/madebyzan/knovum/main/docs/assets/readme/showcase.png)
+
+### Category
+Productivity, Research
+
+### Description
+Knovum brings notes, webpages, documents and recordings into one workspace so you can connect what you know, explore it with AI, and turn it into new content.
+- Answers cite the exact page, paragraph or timestamp they came from, and a PDF citation opens the source at that page.
+- Search, transcription and OCR run on your own machine. You choose the model that answers, a hosted provider or something local like Ollama.
+- It connects to external MCP servers for agent tools, and exposes your Space over a loopback-only MCP server so another desktop agent can query it.
+
+### Links
+
+- [GitHub](https://github.com/madebyzan/knovum)
+- [Website](https://madebyzan.github.io/knovum/)
+- [Downloads](https://github.com/madebyzan/knovum/releases/latest)
+
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
