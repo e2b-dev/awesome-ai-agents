@@ -1088,6 +1088,28 @@ Build-your-own, SDK for agents, Multi-agent
 
 </details>
 
+## [CX Agent OS](https://github.com/chethankumarscs/cxagent_chethankumars)
+Open framework for building governed B2B customer experience agents, pre-sales to retention
+<details>
+
+![Image](https://raw.githubusercontent.com/chethankumarscs/cxagent_chethankumars/main/docs/media/command-center-demo.gif)
+
+### Category
+Customer success, Sales, Build-your-own, Multi-agent
+
+### Description
+- Preconfigured, domain-equipped agent framework for the whole B2B customer lifecycle: pre-sales discovery, implementation, onboarding, support, expansion, renewal and retention.
+- Deterministic engines for health scoring, renewal math and entitlement checks; models narrate, they do not calculate.
+- Governance built in: autonomy levels gate every side-effecting action, plus RBAC, PII redaction, injection defence and a full audit log.
+- Provider-agnostic model routing (Anthropic, OpenAI-compatible, Ollama, or an offline echo provider) and an MCP client integration for connecting external tools.
+- 17 domain knowledge modules, 13 lifecycle playbooks and 3 reference web interfaces (Command Center, Mission Control, Simulator), all running standalone on an embedded sample tenant.
+
+### Links
+- [GitHub](https://github.com/chethankumarscs/cxagent_chethankumars)
+- [Docs](https://github.com/chethankumarscs/cxagent_chethankumars/tree/main/docs)
+
+</details>
+
 ## [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)
 AI-driven research from data to human-verifiable research papers
 <details>
