@@ -2961,6 +2961,28 @@ General purpose
 - Author: [PJ Gray](https://twitter.com/pj4533/?utm_source=awesome-ai-agents)
 </details>
 
+## [ZaoWu](https://github.com/wqe1212/zaowu)
+Local-first open-source desktop studio for plain-text expert workflows, multi-model image/video generation, and human review loops (Windows x64, Apache-2.0)
+
+<details>
+
+![ZaoWu Studio Demo](https://raw.githubusercontent.com/wqe1212/zaowu/main/docs/assets/zaowu-v0.0.03-readme-demo.gif)
+
+### Category
+Content creation, Productivity, Multi-agent, Supports open-source models
+
+### Description
+- **Plain-text expert workflows + human review loops**: Define the SOP in readable, editable `.sop.json` files—who delivers what, which step needs a human sign-off, and where a rejected step returns—then run it across multiple models and a visual canvas instead of a black-box prompt.
+- **Conversation-first, pro controls on demand**: Start in a calm agent chat; unfold into an Expert Canvas, a non-technical Employee Form, an infinite visual canvas, and a Three.js 3D camera stage.
+- **Local-first & BYOK**: OpenAI-compatible, Anthropic, Gemini, DashScope, and local Ollama; Electron `safeStorage` key encryption; local FFmpeg 1080p export.
+- **Early testing**: `v0.0.05` ships as an unsigned Windows x64 installer and is collecting bug reports and workflow feedback.
+
+### Links
+- [GitHub Repository](https://github.com/wqe1212/zaowu)
+- [Releases (Windows x64)](https://github.com/wqe1212/zaowu/releases)
+
+</details>
+
 # Closed-source projects and companies
 
 ## [Ability AI](https://ability.ai/)
