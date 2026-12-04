@@ -2660,6 +2660,25 @@ General purpose, Productivity
 
 </details>
 
+## [Tivrin](https://github.com/tivrin/tivrin-mcp-server)
+Open-source MCP server and AI career copilot connecting agents to 600,000+ live verified job opportunities and stated-pay benchmarks
+
+<details>
+
+### Category
+Productivity, Search, Open Source, MCP
+
+### Description
+- Official Model Context Protocol (MCP) server (`io.github.Tivrin/tivrin-mcp-server`) with Streamable HTTP endpoints (`https://tivrin.com/mcp/public` for instant zero-sign-in job & salary search; `https://tivrin.com/mcp` for OAuth 2.1 personalized matching, grounded cover letters, and recruiter workflows).
+- Includes zero-dependency `tivrin-mcp` stdio bridge, 8-client auto-configurator (Claude Desktop, Cursor, Windsurf, VS Code, Cline, Zed, Claude Code, Gemini CLI), and n8n/Raycast/Slack/Discord integration templates.
+- Pairs with the [AI Job Copilot Chrome Extension](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) for 1-click autofill across Workday, Greenhouse, Lever, Ashby, and company career portals.
+
+### Links
+- [GitHub](https://github.com/tivrin/tivrin-mcp-server)
+- [Website](https://tivrin.com/connector)
+
+</details>
+
 ## [Teenage AGI](https://github.com/seanpixel/Teenage-AGI/blob/main/README.md#experiments)
 BabyAGI-inspired agent, can recall infinite memory
 <details>
