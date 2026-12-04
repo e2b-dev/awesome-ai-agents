@@ -2962,7 +2962,7 @@ General purpose
 </details>
 
 ## [ZaoWu](https://github.com/wqe1212/zaowu)
-Local-first open-source multi-agent video & white-box `.sop.json` desktop studio (Windows, Apache-2.0)
+Local-first open-source desktop studio for plain-text expert workflows, multi-model image/video generation, and human review loops (Windows x64, Apache-2.0)
 
 <details>
 
@@ -2972,9 +2972,10 @@ Local-first open-source multi-agent video & white-box `.sop.json` desktop studio
 Content creation, Productivity, Multi-agent, Supports open-source models
 
 ### Description
-- **Conversation-first agent studio**: Starts in a calm task-oriented agent chat and unfolds on demand into an editable plain-text `.sop.json` Expert Canvas with human review `reject` loops and a non-technical Employee Form view.
-- **Infinite canvas + 3D director stage**: Compare visual shots, preview 2D/3D Three.js camera tracks, and render 1080p locally via FFmpeg.
-- **Local-first & BYOK**: Multi-protocol provider hub (OpenAI-compatible, Anthropic, Gemini, DashScope, local Ollama) with Electron `safeStorage` key encryption, idempotency keys, and offline Bergamot WASM reasoning translation.
+- **Plain-text expert workflows + human review loops**: Define the SOP in readable, editable `.sop.json` files—who delivers what, which step needs a human sign-off, and where a rejected step returns—then run it across multiple models and a visual canvas instead of a black-box prompt.
+- **Conversation-first, pro controls on demand**: Start in a calm agent chat; unfold into an Expert Canvas, a non-technical Employee Form, an infinite visual canvas, and a Three.js 3D camera stage.
+- **Local-first & BYOK**: OpenAI-compatible, Anthropic, Gemini, DashScope, and local Ollama; Electron `safeStorage` key encryption; local FFmpeg 1080p export.
+- **Early testing**: `v0.0.05` ships as an unsigned Windows x64 installer and is collecting bug reports and workflow feedback.
 
 ### Links
 - [GitHub Repository](https://github.com/wqe1212/zaowu)
