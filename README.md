@@ -4127,6 +4127,26 @@ Productivity
 
 </details>
 
+## [Founden](https://founden.ai/?utm_source=github&utm_medium=listing&utm_campaign=directories)
+Autonomous AI company builder that ships production websites, apps, back-office ops, and growth workflows for startups and agencies.
+
+<details>
+
+### Category
+Business, Coding, Marketing
+
+### Description
+- Autonomous multi-agent company builder that plans, codes, deploys, and operates live SaaS apps, client websites, and back-office workflows from a plain-language brief.
+- Includes a keyless remote MCP server (`https://founden.ai/v1/founden/mcp`) and open-source CLI/MCP package (`founden-mcp`) for Claude, Cursor, VS Code, and ChatGPT.
+
+### Links
+- [Web](https://founden.ai/?utm_source=github&utm_medium=listing&utm_campaign=directories)
+- [Agencies](https://founden.ai/agencies?utm_source=github&utm_medium=listing&utm_campaign=directories)
+- [GitHub MCP](https://github.com/O-mega-Enterprise/founden-mcp)
+
+</details>
+
+
 ## [GitHub Copilot X](https://github.com/features/preview/copilot-x)
 AI-powered software developer
 
