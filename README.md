@@ -2171,6 +2171,27 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [Nekko Agent](https://nekkoagent.com)
+Free, open-source local AI agent for coding and everyday work
+
+<details>
+
+### Category
+General purpose, Coding
+
+### Description
+- Built-in model server (Rust + llama.cpp) downloads and runs local LLMs on macOS, Windows and Linux
+- Also connects to Ollama, LM Studio, vLLM, ChatGPT, Claude and OpenRouter
+- CLI and MCP server lets Claude Code, Codex and Cursor use local models
+- Includes automations, scheduled tasks, voice dictation, file review and approvals
+- Self-hosted browser and Docker editions available
+
+### Links
+- [GitHub](https://github.com/nekko-labs/nekko-agent)
+- [Website](https://nekkoagent.com)
+
+</details>
+
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
