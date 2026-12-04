@@ -234,6 +234,28 @@ General purpose, Build your own, Multi-agent
 - [Tweet](https://twitter.com/wangchunshu/status/1702512370785100133)
 </details>
 
+## [agentty](https://github.com/agentty-org/agentty)
+Agent harness for the terminal that works with any model
+
+<details>
+
+![Image](https://agentty.org/agentty.gif)
+
+### Category
+Coding, General purpose
+
+### Description
+- agentty is an agent harness for your terminal, shipped as a single native binary: it drives the Claude, ChatGPT or Copilot plan you already pay for, or any model, including a local one.
+- The model decides what to do and the harness supplies the rest: the tools it can call, the sandbox they run in, what goes into its context, and the interface you steer it from.
+- The tool suite covers repo mapping, running tests, search, read, edit, patch and subagents; writes outside the workspace and network access are blocked by default.
+
+### Links
+- [Website](https://agentty.org)
+- [Documentation](https://agentty.org/docs/)
+- [GitHub](https://github.com/agentty-org/agentty)
+
+</details>
+
 ## [AgentVerse](https://github.com/OpenBMB/AgentVerse)
 Platform for task-solving & simulation agents
 <details>
