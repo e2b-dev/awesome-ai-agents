@@ -5189,6 +5189,26 @@ Productivity, Research, Ecommerce
   
 </details>
 
+## [Sol Next](https://solnext.app)
+On-device autonomous AI agent for Android 10–16+ running up to 4 concurrent background virtual phones.
+
+<details>
+
+### Category
+Personal assistant, Productivity, General purpose
+
+### Description
+- Autonomous on-device Android 10–16+ productivity agent with a Rust 2024 core and Kotlin client.
+- Runs real Android apps and games across up to 4 concurrent background 1080p virtual phones while keeping the main display and keyboard untouched.
+- Supports Bring Your Own Key (BYOK) models, 36 languages, local ADB virtual-display automation, and built-in payment confirmation guards.
+- Free for personal use and public source inspection under the Sol Next Source-Available License v1.0 (not an OSI open-source license).
+
+### Links
+- [Website](https://solnext.app)
+- [GitHub](https://github.com/chongyangzhang92-hub/Sol-Next)
+
+</details>
+
 ## [Spell](https://spell.so/)
 AutoGPT agents with plugins
 <details>
