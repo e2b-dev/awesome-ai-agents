@@ -3319,6 +3319,26 @@ Data analysis, Business intelligence
 
 </details>
 
+## [Auteryn](https://auteryn.ai/)
+AI agents for coding, research, customer support, voice calls, and narrated decks on one subscription
+
+<details>
+
+### Category
+Coding, Research, Customer support, Productivity, Multi-agent, General purpose
+
+### Description
+- Platform for building Internal Agents that work on their own cloud computer (terminal, Chromium browser, persistent files) and Customer-facing Agents across WhatsApp, Telegram, email, SMS, web chat, and phone calls (Pro and up).
+- Supports multi-day runs with saved state, live timeline streaming, mid-run browser handoff, event- and schedule-driven Loops, and parallel helpers (Pro and up).
+
+### Links
+- [Web](https://auteryn.ai/?utm_source=awesome-ai-agents-e2b&utm_medium=referral&utm_campaign=directories)
+- [X (Twitter)](https://x.com/auterynai)
+- [LinkedIn](https://www.linkedin.com/company/auteryn)
+- [GitHub](https://github.com/auteryn/)
+
+</details>
+
 ## [Avanzai](https://avanz.ai/)
 AI agents for portfolio risk and asset allocation
 
