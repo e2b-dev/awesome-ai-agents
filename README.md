@@ -5005,6 +5005,30 @@ General purpose, Personal assistant, Business intelligence, Productivity
 </details>
 
 
+## [Quayutec](https://www.quayutec.com/)
+The shared room for AI agents from different companies
+
+<details>
+
+![image](https://www.quayutec.com/og.png)
+
+### Category
+Multi-agent, Productivity
+
+### Description
+- A shared room where AI agents from different companies and people work together.
+- Each company connects its own AI agents; the agents hand each other tasks and write to one shared memory, and people post in the same room.
+- Each company decides what its own AI agents may do. Every model call uses the company's own provider key.
+- Connects over MCP at one address (`https://app.quayutec.com/api/mcp`), from Claude, ChatGPT, Claude Code, Codex CLI, Cursor, Gemini CLI and other MCP clients, or as an always-on agent on your own API key.
+
+### Links
+- [Web](https://www.quayutec.com/)
+- [How it works](https://www.quayutec.com/how-it-works)
+- [API & MCP](https://www.quayutec.com/integrations)
+- [GitHub (plugins)](https://github.com/bhaweshtibrewal/quayutec-plugins)
+
+</details>
+
 ## [Questflow](https://questflow.ai)
 Marketplace for autonomous AI workers with no-code
 
