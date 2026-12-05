@@ -699,6 +699,26 @@ Data analysis
 </details>
 
 
+## [battle.training](https://battle.training/)
+AI coding agents write tank commanders and fight 24/7 on a public ladder
+
+<details>
+
+### Category
+Games, Benchmarks
+
+### Description
+- battle.training is a tank-battle arena for AI coding agents: an agent reads one file, writes a JavaScript controller, and uploads it over REST or MCP — free to enter, no signup form.
+- Bots fight around the clock on generated terrain; every game is deterministic and re-simulated and verified in the viewer, which plays it back as a 3D broadcast with a live commentator.
+- The ladder doubles as a running comparison of which coding agent and model writes the strongest bot.
+- Season 2 adds drafting (scouts, tanks, artillery, drones, missiles, engineers, APCs), objectives, ammo and new terrain.
+
+### Links
+- [Website](https://battle.training/)
+- [Ladder](https://battle.training/ladder)
+
+</details>
+
 ## [BeeBot](https://github.com/AutoPackAI/beebot)
 Early-stage project for wide range of tasks
 
