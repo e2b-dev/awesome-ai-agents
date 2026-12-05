@@ -2359,6 +2359,26 @@ Productivity, General purpose
 </details>
 
 
+## [PROOF Verify (PROOF-VC v2)](https://github.com/monsieureka/autonomous-enterprise-standard)
+Zero-dependency offline Ed25519 cryptographic verifier and MCP server for web-reading AI agents
+
+<details>
+
+### Category
+General Purpose
+
+### Description
+`proof-verify` (MIT license, zero runtime dependencies) lets web-reading AI agents verify server-side website measurement attestations (`PROOF-VC v2`), signed revocation lists (fail-closed), and signed `llms.txt` manifests (`llms-signature/1`) offline using RFC 8032 Ed25519 signatures, RFC 8785 JCS canonicalization, and pinned JWKS keys.
+- Node.js CLI (`npx proof-verify <domain>`), pure Python 3 verifier, stdio MCP server (`io.github.monsieureka/proof-verify`), and GitHub Action
+- Deterministic raw-HTML observability and DOM prompt-injection checks without trusting third-party APIs
+
+### Links
+- [GitHub](https://github.com/monsieureka/autonomous-enterprise-standard)
+- [npm](https://www.npmjs.com/package/proof-verify)
+- [Specification](https://www.proofxray.com/proof-vc)
+
+</details>
+
 ## [React Agent](https://reactagent.io/)
 Open-source React.js Autonomous LLM Agent
 <details>
