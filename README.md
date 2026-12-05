@@ -1023,6 +1023,36 @@ An AI code assistant from Sourcegraph that writes code and answers questions for
 
 </details>
 
+## [Content Studio](https://github.com/langchain-ai/design-agent)
+
+Open-source design agent that lives in Slack
+
+<details>
+
+![Image](https://github.com/langchain-ai/design-agent/raw/main/docs/assets/readme/header-light.png)
+
+### Category
+
+Design, Marketing, Productivity
+
+### Description
+
+- The design agent LangChain runs every day, now open source. Anyone on the team asks it in Slack and gets finished, on-brand files back
+- Makes social graphics, ads in every size, slide decks, diagrams, charts and launch films
+- Built on Deep Agents, with a Linux sandbox per thread, 35 skills and a design wiki
+- Your brand is code. Colours, fonts, contrast and chart math are checked on every render, and it looks at its own output before posting
+- Has shipped 3,000+ assets at LangChain since August 2026
+- Apache 2.0, with a local demo that runs without API keys
+
+### Links
+
+- [GitHub](https://github.com/langchain-ai/design-agent)
+- [How we built it (blog)](https://www.langchain.com/blog/design-agent)
+- [How we built it (YouTube)](https://www.youtube.com/watch?v=emId9_O2sU8)
+- Author: [@LangChain](https://twitter.com/LangChain) (Twitter)
+
+</details>
+
 ## [Continue](https://continue.dev/)
 Open-source autopilot for software development
 
