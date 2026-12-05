@@ -2414,6 +2414,24 @@ Productivity, Research
 
 </details>
 
+## [Smart Quota Orchestrator](https://github.com/ElNeMeR70/smart-quota-orchestrator)
+Zero-dependency autonomous MCP engine & AST token-budgeting OS for AI coding agents
+
+<details>
+
+### Category
+Coding, Productivity, Open-Source
+
+### Description
+- Provides 53 zero-dependency Model Context Protocol (MCP) tools for AST symbol navigation, context-window packing, KV-cache prefix auditing, secret scrubbing, and 8-gate OWASP SAST PR review.
+- Cuts input/output token burn by up to 85-96% across Claude Code, Cursor, and autonomous multi-agent workflows.
+
+### Links
+- [Web](https://sqo.elnemer-ai.com)
+- [GitHub](https://github.com/ElNeMeR70/smart-quota-orchestrator)
+
+</details>
+
 ## [Smol developer](https://github.com/smol-ai/developer)
 Your own junior AI developer, deployed via E2B UI
 
