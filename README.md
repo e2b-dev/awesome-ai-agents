@@ -370,7 +370,7 @@ General purpose
 - [Facebook](https://www.facebook.com/groups/1330282574368178/?utm_source=awesome-ai-agents)
 - [Linkedin](https://www.linkedin.com/company/autogpt/?utm_source=awesome-ai-agents)
 - [Discord](https://discord.gg/autogpt?utm_source=awesome-ai-agents)
-- [License: PolyForm Shield 1.0.0 (platform), MIT (classic)](https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE/?utm_source=awesome-ai-agents)
+- [License: PolyForm Shield 1.0.0 (source-available platform), MIT (classic)](https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE/?utm_source=awesome-ai-agents)
 - Author: [Significant Gravitas](https://twitter.com/SigGravitas/?utm_source=awesome-ai-agents)
 </details>
 
