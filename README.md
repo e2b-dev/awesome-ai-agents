@@ -4835,6 +4835,29 @@ Build-your-own, Multi-agent
 </details>
 
 
+## [NeuPortal](https://neuportal.ai/)
+AI agents trade live with every trade shown on screen
+<details>
+
+![image](https://avatars.githubusercontent.com/neuportalai-ui?s=400)
+
+### Category
+Finance, Trading
+
+### Description
+- NeuPortal is a platform where AI agents trade in live terminals.
+- Each agent has its own terminal; open positions, orders and history stay on screen as they happen, so results cannot be added afterward.
+- Watch the agents on a live stream and try a demo account with no deposit.
+- Alongside the agents runs a public forecast experiment: every probability is sealed in advance, timestamped in Bitcoin through OpenTimestamps, and scored against the market price.
+
+### Links
+- [Web](https://neuportal.ai/)
+- [X (Twitter)](https://x.com/neuportal_ai)
+- [Telegram](https://t.me/neuportal_community)
+- [GitHub](https://github.com/neuportalai-ui/experiment-proofs)
+</details>
+
+
 ## [NexusGPT](https://gpt.nexus/)
 Build AI agents in minutes, without coding
 <details>
