@@ -4604,6 +4604,29 @@ Productivity
 </details>
 
 
+## [Kyboro](https://www.kyboro.com/)
+Autonomous AI coding agent with metacognition & dual-process intelligence
+
+<details>
+
+![image](https://avatars.githubusercontent.com/u/365414660?s=200&v=4)
+
+### Category
+Coding, Productivity, Debugging
+
+### Description
+- Kyboro runs a dual-process cognitive architecture (System 1 Cognitive Memory + System 2 Metacognition, Hypothesis & Analogy Engines, and Socratic Pre-Action Filtering) rather than single-pass autocomplete.
+- Monitors confidence, detects stuck error loops in real time, and switches strategies automatically.
+- Executes across terminal, browser, and native desktop GUI with anti-fabrication GroundTruth checks across 174+ languages.
+- Available via Desktop App, Chrome Extension, Web, and API with a free tier.
+
+### Links
+- [Web](https://www.kyboro.com/)
+- [Docs](https://kyboro.com/docs)
+- [GitHub](https://github.com/kyboro)
+
+</details>
+
 ## [Lindy](https://www.lindy.ai/)
 AI assistant that can help with daily tasks
 
