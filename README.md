@@ -234,6 +234,23 @@ General purpose, Build your own, Multi-agent
 - [Tweet](https://twitter.com/wangchunshu/status/1702512370785100133)
 </details>
 
+## [AgentShield](https://github.com/RitualDev-Lab/AgentShield)
+Enterprise runtime security firewall and governance layer for autonomous AI agents and MCP tools
+<details>
+
+### Category
+Developer tools, Software security, Multi-agent
+
+### Description
+- **Zero-Trust Runtime Firewall**: Intercepts and evaluates AI agent tool calls and LLM prompts before execution against configurable security policies.
+- **Real-Time DLP & PII Redaction**: Automatically detects and masks API keys, credentials, and sensitive PII across agent inputs, outputs, and tool payloads.
+- **MCP & GitHub Action Governance**: Works as an MCP server (`@ritualdev-lab/agentshield`) and CI/CD security gate with cryptographic audit logging.
+
+### Links
+- [Documentation](https://ritualdev.in/agentshield)
+- [GitHub](https://github.com/RitualDev-Lab/AgentShield)
+</details>
+
 ## [AgentVerse](https://github.com/OpenBMB/AgentVerse)
 Platform for task-solving & simulation agents
 <details>
