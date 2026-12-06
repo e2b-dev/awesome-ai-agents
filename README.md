@@ -2445,6 +2445,26 @@ Smol is your own junior developer. [Deployed in few seconds via e2b](https://app
 
 </details>
 
+## [Spley Labs MCP & x402 Data APIs](https://github.com/spleyapp/spley-mcp-data-apis)
+Zero-dependency 9-tool local stdio MCP server, CLI, Agent SKILL.md, and HTTP 402 (x402) USDC data gateway for AI agents.
+
+<details>
+
+### Category
+Data, Security, Developer Tools
+
+### Description
+- Zero-npm-dependency local MCP server (`npx -y github:spleyapp/spley-mcp-data-apis`) providing 9 live read-only tools with zero API keys or proxies: YouTube transcripts/RAG chunks, channel profiles, Shopify catalogs, iOS App Store churn reviews, Greenhouse/Ashby ATS jobs, SEC EDGAR Form D filings, native Node 24 Post-Quantum TLS (`X25519MLKEM768`) auditing, live `DESIGN.md` extraction, and GEO/AEO AI-crawler & `/llms.txt` readiness audits.
+- Paired with a zero-dependency HTTP 402 (`x402` v1+v2) Solana/Base USDC data gateway (`spley-x402-data-api`), 16 schema-verified n8n workflow templates (`n8n-ai-data-workflows`), and Pay-Per-Event batch APIs on Apify.
+
+### Links
+- [GitHub (MCP Server)](https://github.com/spleyapp/spley-mcp-data-apis)
+- [GitHub (x402 Gateway)](https://github.com/spleyapp/spley-x402-data-api)
+- [GitHub (n8n Workflows)](https://github.com/spleyapp/n8n-ai-data-workflows)
+- [Hosted Apify APIs](https://apify.com/spleylabs)
+
+</details>
+
 ## [Stackwise](https://github.com/stackwiseai/stackwise)
 VSCode extension that writes nodejs functions
 
