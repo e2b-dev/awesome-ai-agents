@@ -3766,7 +3766,27 @@ Coding
 
 </details>
 
+## [Creator OS](https://studio.solotounicorn.com/)
+AI-native multi-channel content studio & stateless Remote MCP server
 
+<details>
+
+![image](https://solotounicorn.com/og-image.png)
+
+### Category
+Marketing, Productivity, Multi-agent
+
+### Description
+- Visual content calendar, local-first video montage studio, and stateless Remote MCP control plane (Bring Your Own Agent & Model)
+- Works with Claude Code, Cursor, and custom MCP clients on the user's own runtime with zero cloud LLM lock-in
+- Built-in 37-rule anti-AI-slop copy linter and cryptographic SHA-256 human approval locks before any post publishes
+
+### Links
+- [Web](https://studio.solotounicorn.com/)
+- [Playbooks & Docs](https://solotounicorn.com/)
+- [X (Twitter)](https://x.com/solotounicorn)
+
+</details>
 
 ## [Cursor](https://www.cursor.so/)
 AI-powered Code Editor with VSCode-like UI
