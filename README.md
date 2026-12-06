@@ -2676,6 +2676,16 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [The SEO Agent](https://www.theseoagent.ai)
+### Category
+Marketing, SEO, Content
+### Description
+Autonomous AI SEO agent that runs technical site audits, pulls live Google Search Console quick wins, checks real keyword search volume, monitors AI search visibility, writes cited articles, and publishes to WordPress, Shopify, Webflow, Ghost, Sanity, Notion, Wix, and Framer. Includes a hosted OAuth 2.1 MCP server and 13 open-source MIT agent skills.
+### Links
+- [Website](https://www.theseoagent.ai)
+- [MCP Server GitHub](https://github.com/jeremy665/theseoagent-mcp)
+- [Open-Source SEO Skills](https://github.com/jeremy665/AI-SEO-Agent)
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
