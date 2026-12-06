@@ -5274,6 +5274,31 @@ Build-your-own, General purpose, Productivity
 </details>
 
 
+## [Tavallio](https://tavallio.ai/)
+Personal AI assistant across web, iOS, Android, macOS, Chrome, and cloud desktop
+
+<details>
+
+![image](https://tavallio.ai/Tavallio.png)
+
+### Category
+Personal assistant, Productivity, Automation
+
+### Description
+- Multi-surface personal AI assistant for everyday life across web, iOS, Android, macOS, Chrome extension, and Tavallio Computer (always-on cloud desktop)
+- Connects 80+ apps via OAuth (Gmail, Google Calendar, Outlook, Notion, Shopify, Stripe, Slack) and operates websites in a live browser you can watch or take over
+- Includes 11 specialist consumer profiles, 210+ playbooks, and editable long-term memory
+- Approval-first execution model requiring explicit user yes before sending, paying, posting, or deleting
+
+### Links
+- [Web](https://tavallio.ai/)
+- [Integrations](https://tavallio.ai/integrations/)
+- [Mac Download](https://tavallio.ai/download/)
+- [X (Twitter)](https://x.com/DeeTavallio)
+
+</details>
+
+
 ## [ThinkChain AI](https://www.thinkchain.ai/)
 Financial AI agent platform
 
