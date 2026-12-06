@@ -4847,6 +4847,32 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [OnCrew](https://oncrew.ai)
+24/7 AI phone receptionist built for home-service contractors (HVAC, plumbing, electrical, roofing, and adjacent trades). Answers inbound calls in the company's name, runs trade-specific emergency safety triage, transfers urgent calls, and hands structured call packets to the shop's team.
+
+<details>
+
+### Category
+Verticalized voice agent, Customer service, Telephony
+
+### Description
+- Answers a contractor's forwarded missed, busy, or after-hours calls 24/7 in the company's name with zero hold menus, collecting caller name, verified callback number, service address, and issue details
+- Runs 14 built-in home-service emergency safety triage profiles (HVAC, plumbing, electrical, roofing, restoration, garage door, locksmith, appliance repair, septic, tree service, pest control, pool service, handyman, and foundation repair) with life-safety checks first
+- Live call transfers included on every plan (4 destinations on Starter, 6 on Pro, 16 on Business), plus instant SMS and email call summaries with full audio recordings and transcripts
+- Native integrations include Google Calendar two-way booking, Housecall Pro (MAX plan), Workiz (Ultimate plan), FieldEdge, and Service Fusion, plus Zapier/webhook export for Jobber and ServiceTitan (Microsoft Outlook / 365 Calendar via request access)
+- Bilingual English and Spanish voice, 2-way SMS and web chat, opt-in speed-to-lead callbacks, live CRM caller lookup, and automated post-job review SMS
+- Published month-to-month plans: Starter $49/mo (250 min), Pro $149/mo (1,000 min), Business $349/mo (2,500 min); 14-day free trial with no credit card required to start, 30-day money-back guarantee once paid, first overage month covered, and automatic next-tier monthly bill cap
+
+### Links
+- [Website](https://oncrew.ai)
+- [Pricing & Storm-Week Comparator](https://oncrew.ai/pricing)
+- [Live Demo](https://oncrew.ai/demo) (public test line: (213) 319-5075)
+- [74-Vendor Answering Service Pricing Index (CC-BY-4.0)](https://github.com/Quirk6/answering-service-pricing-index-2026)
+- [7,749 US Contractor Websites Phone Coverage Benchmark (CC-BY-4.0)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)
+- [60-Question Contractor Emergency Triage Scripts (CC-BY-4.0)](https://github.com/Quirk6/contractor-ai-intake-templates)
+
+</details>
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
