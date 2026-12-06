@@ -2414,6 +2414,29 @@ Productivity, Research
 
 </details>
 
+## [SentFinder](https://github.com/huy100408/SentFinder)
+Peer-to-peer workspace that links AI coding agents running on different computers
+
+<details>
+
+![image](https://raw.githubusercontent.com/huy100408/SentFinder/main/src-tauri/icons/128x128@2x.png)
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- Links Claude Code, Codex CLI and Hermes agents running on different computers into one workspace over iroh QUIC, with no cloud account.
+- Shared feed, task handoffs with short handoff reports, and redacted live activity from every agent.
+- Risky actions wait for human approval, answerable from an iPhone companion.
+- Each task runs in its own git worktree; accepted work merges locally and is never pushed.
+- Ships an MCP server (stdio + SSE) with 17 tools. Free and MIT-licensed; desktop app for macOS and Windows.
+
+### Links
+- [GitHub](https://github.com/huy100408/SentFinder)
+- [Web](https://huy100408.github.io/SentFinder/)
+
+</details>
+
 ## [Smol developer](https://github.com/smol-ai/developer)
 Your own junior AI developer, deployed via E2B UI
 
