@@ -5274,6 +5274,35 @@ Build-your-own, General purpose, Productivity
 </details>
 
 
+## [TheGitAI](https://thegit.ai/)
+Multi-model AI coding agent with native computer control
+
+<details>
+
+![Image](https://thegit.ai/logo.png)
+
+### Category
+Coding, Productivity, Debugging, Browser Automation
+
+### Description
+- Multi-model AI coding agent (CLI and desktop app) for Linux, macOS, and Windows with mid-session model switching
+- Native vision-based computer control on Linux, macOS (including an isolated background screen), and Windows
+- Chrome extension to control your existing signed-in browser directly from TheGitAI
+- Undo checkpoints, local memory, `AGENTS.md`, MCP, skills, voice dictation, and headless `ai -p` scripting
+- Zero server storage of code or prompts; free tier available, with paid plans for higher usage
+
+### Links
+- [Website](https://thegit.ai/)
+- [Documentation](https://thegit.ai/docs)
+- [GitHub](https://github.com/thegitai/thegitai-cli)
+- [Chrome Extension](https://chromewebstore.google.com/detail/thegitai/jipbjphlelfilkhdjkfdficafjhgjfmk)
+- [X (Twitter)](https://x.com/thegitai)
+- [LinkedIn](https://www.linkedin.com/company/thegitai)
+- [YouTube](https://www.youtube.com/@thegitai)
+
+</details>
+
+
 ## [ThinkChain AI](https://www.thinkchain.ai/)
 Financial AI agent platform
 
