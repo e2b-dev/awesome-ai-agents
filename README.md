@@ -1841,6 +1841,26 @@ LocalGPT is an open-source initiative that allows you to converse with your docu
 </details>
 
 
+## [Loom](https://github.com/ClickHouse/loom)
+Shared long-term memory, document search and a code index for AI agents, self-hosted on ClickHouse
+
+<details>
+	
+### Category
+Memory, Coding, Multi-agent
+
+### Description
+- MCP server with Claude Code, Codex and Cursor plugins and Python and TypeScript SDKs
+- Memories link to the files and symbols they describe and are flagged when that code changes
+- Namespaces, roles and scoped tokens for teams of agents
+
+### Links
+
+- [GitHub](https://github.com/ClickHouse/loom)
+
+</details>
+
+
 ## [Loop GPT](https://github.com/farizrahman4u/loopgpt/tree/main)
 Re-implementation of AutoGPT as a Python package
 
