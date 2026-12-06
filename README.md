@@ -5274,6 +5274,38 @@ Build-your-own, General purpose, Productivity
 </details>
 
 
+## [TheGitAI](https://thegit.ai/)
+Autonomous AI coding agent across desktop, CLI, and Chrome with 17 frontier models and zero API keys
+
+<details>
+
+![Image](https://thegit.ai/logo.png)
+
+### Category
+Coding, Productivity, Debugging, Browser Automation
+
+### Description
+- Autonomous AI coding agent that investigates repositories, edits across files, runs commands and tests, verifies results, and recovers cleanly
+- Available as a cross-platform desktop app (macOS, Windows, Linux) and source-visible Rust TUI CLI (`npm i -g @thegitai/cli`), including SSH/headless sign-in and one-shot `ai -p` scripting for scripts, cron, and CI
+- Curated picker of 17 frontier models across 9 labs (OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot AI, Z.ai, MiniMax, Thinking Machines) plus Auto presets; switch models mid-session and adjust reasoning effort (Low, Balanced, Deep) with no provider API keys to manage
+- Whole-repository search and Tree-sitter mapping across 15+ languages, up to 6 parallel lookups, up to 8 managed background jobs (dev servers, watchers, local APIs), and automatic reconnection if your network drops mid-turn
+- Conflict-aware edit journal and checkpoint restore so you can undo an edit, file, or turn without touching your own changes
+- Local-first privacy and extensibility: zero storage or logging of prompts, code, or conversations on vendor servers; local dated Markdown memory, `AGENTS.md` project rules, local stdio and remote HTTP MCP servers, and reusable `SKILL.md` skills
+- Real-world reach beyond source files: signed-in Chrome Browser Control (in an isolated tab group), native local Computer Control (macOS, Windows 11, and Linux Wayland/X11 with an optional background screen you can pause and take over), voice dictation, PDF/XLSX/DOCX reading and DOCX editing, screenshots, image generation, and web search/fetch
+- Free tier with 11 models (no credit card); Plus ($20/mo, $10 first month), Pro ($50/mo, $25 first month), and Team/Enterprise plans
+
+### Links
+- [Website](https://thegit.ai/)
+- [Documentation](https://thegit.ai/docs)
+- [GitHub (Source-visible CLI)](https://github.com/thegitai/thegitai-cli)
+- [Chrome Extension](https://chromewebstore.google.com/detail/thegitai/jipbjphlelfilkhdjkfdficafjhgjfmk)
+- [X (Twitter)](https://x.com/thegitai)
+- [LinkedIn](https://www.linkedin.com/company/thegitai)
+- [YouTube](https://www.youtube.com/@thegitai)
+
+</details>
+
+
 ## [ThinkChain AI](https://www.thinkchain.ai/)
 Financial AI agent platform
 
