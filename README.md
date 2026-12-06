@@ -2283,6 +2283,32 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Oxpecker](https://github.com/happy-momo/Oxpecker-Your-shopfloor-Edge-Computing-Agent)
+Shopfloor edge AI agent — deterministic facts first, LLM explanation only when data can be trusted
+
+<details>
+
+### Category
+Data analysis, General purpose
+
+### Description
+
+Oxpecker is an edge-deployed equipment-intelligence agent for shop-floor machines (OPC UA / Modbus / MQTT / REST). It computes measurement facts deterministically in numpy, gates reads by data quality, and only then lets an LLM interpret — refusing to answer when the data can't be trusted.
+
+- Deterministic fact layer — statistics, threshold bands, trends, coverage computed in numpy; the model never writes or invents a measurement
+- Honest refusal — missing or stale data stops the model call before it happens, with the reason recorded in an audit runlog
+- 5 connectors (simulator / REST / MQTT / OPC UA / Modbus TCP) behind one async collection interface
+- Task-based provider routing with automatic degradation — runs on a local model, falls back to online
+- Ships a browser HMI (FastAPI + Vue) and a CLI; Docker / systemd deployment; MIT-licensed
+- Offline demo mode (`oxpecker web config.demo.json --demo`) — evaluate the full product without a model account or plant network
+
+### Links
+- [GitHub](https://github.com/happy-momo/Oxpecker-Your-shopfloor-Edge-Computing-Agent)
+- [README](https://github.com/happy-momo/Oxpecker-Your-shopfloor-Edge-Computing-Agent#readme)
+- [Deployment](https://github.com/happy-momo/Oxpecker-Your-shopfloor-Edge-Computing-Agent/tree/main/deploy)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
