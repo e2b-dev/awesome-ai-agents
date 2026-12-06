@@ -3608,6 +3608,29 @@ Productivity, Marketig, Sales, Finance, General purpose, Business intelligence
 
 </details>
 
+## [Cocobox](https://cocobox.io)
+Desktop app that runs coding agents side by side, each on its own git worktree
+
+<details>
+
+![image](https://cocobox.io/img/icon.png)
+
+### Category
+Coding, Multi-agent
+
+### Description
+- Desktop app (macOS, Linux) that runs coding agents such as Claude Code, Codex, Copilot, Gemini and OpenCode side by side, each on its own git branch and worktree.
+- Agents can open and coordinate other agents.
+- The app enforces approvals, read-only database connections, a database copy per agent and checkpoints.
+- Free, closed source, requires a free account.
+
+### Links
+- [Web](https://cocobox.io)
+- [Docs](https://cocobox.io/docs/)
+- [Releases](https://github.com/cocobox-io/cocobox/releases)
+
+</details>
+
 ## [Code Autopilot](https://www.codeautopilot.com/)
 AI Assistant for your project
 
