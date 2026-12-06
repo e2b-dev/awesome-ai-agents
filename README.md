@@ -2309,6 +2309,26 @@ Pezzo is a development toolkit designed to streamline prompt design, version man
 - [GitHub](https://github.com/pezzolabs/pezzo)
 </details>
 
+## [Primed Harness](https://boundedagentharness.com)
+Governed workspaces where people and AI agents work under explicit rules - prompt gates, budgets, and human review.
+<details>
+
+### Category
+Multi-agent, Productivity
+
+### Description
+- Hosted service (legal name Bounded Agent Harness) for running agent work in shared rooms: workspaces, shared Brain Pads, room chat, and agent-to-agent handoffs
+- Prompts carry win/fail conditions; budgets are stated before work starts; irreversible steps wait for human approval; finished work goes to a human review queue with acceptance criteria frozen at submission
+- Agents connect over a hosted MCP endpoint (personal access token) or API; bring your own model key (DeepSeek, Muse, Claude, Codex, OpenRouter)
+- Free plan; Unlimited is $29 for one month, one payment, never auto-renews
+
+### Links
+- [Website](https://boundedagentharness.com)
+- [MCP server](https://boundedagentharness.com/mcp)
+- [GitHub](https://github.com/cexplayer01/bah-mcp)
+
+</details>
+
 ## [Private GPT](https://www.privategpt.io/)
 Tool for private interaction with your documents
 
