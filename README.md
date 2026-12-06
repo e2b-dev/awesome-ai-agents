@@ -196,7 +196,7 @@ Multi-agent, Testing
 
 - Supervisor-worker swarm built with LangGraph: eight persona agents (new user, power user, adversarial, accessibility, impatient, and more) explore any web app configured with a small YAML file
 - Agents emit JSON intents; a deterministic Playwright engine validates selectors, executes the commands and records them to an action tape
-- Every bug found is translated into a reproducible Playwright `.spec.ts`, with screenshots and a Markdown report
+- Every browser action is recorded to an action tape and exported as a Playwright `.spec.ts`, with screenshots and a Markdown report; a model-free replay reports whether a recording reproduces
 - Cross-session memory (pages, selector reliability, bug catalog) and test missions generated from GitHub pull requests
 - Works with Claude or Gemini, MIT licensed
 
