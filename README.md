@@ -5516,6 +5516,7 @@ To [try the OpenAI Assistants with E2B](https://docs.e2b.dev/llm-platforms/opena
 
 </details>
 
+- [AgentStack](https://agents.techuis.nl) - Open-access developer registry, CLI discovery hub, and dynamic upvote badges for autonomous AI agents and developer frameworks.
 ### :eight_pointed_black_star: [Langchain Data Analyst](https://python.langchain.com/docs/integrations/tools/e2b_data_analysis)
 
 <details>
