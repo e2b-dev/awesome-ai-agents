@@ -2158,6 +2158,24 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [MutuCode](https://github.com/NeoHotaru/mutucode)
+Local visual DAG workbench for multi-model council debate and parallel multi-agent coding
+
+<details>
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- **Single-node multi-model council debate**: Run multiple coding models (Claude Code, OpenAI Codex, Gemini CLI, DeepSeek, and more) in one shared thread with live `Alt+Enter` mid-run steering and drag-to-reorder speaker turn order.
+- **Freeform DAG canvas**: Visually wire `1+N` fan-out, `N+1` fan-in, and multi-stage `1+N+1` pipelines with one-click Auto-Cascade orchestration.
+- **Per-node Git worktree isolation**: Execute parallel specialist branches safely without workspace conflicts and inspect unified deliverables and diffs in one view.
+- **17 local coding CLIs & APIs**: Orchestrates existing local CLI installations and APIs directly, open-source under the MIT license.
+
+### Links
+- [GitHub](https://github.com/NeoHotaru/mutucode)
+</details>
+
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
