@@ -2395,6 +2395,15 @@ Coding
 
 </details>
 
+## [SaveSlot](https://github.com/fluxvita/saveslot)
+The open-source database all your AI agents share over MCP
+<details>
+SaveSlot is an Apache-2.0, append-only, timeline-first transactional database shared across AI agents (Claude Code, Codex, Cursor, Claude Desktop, and custom scripts) via MCP and HTTP. Every write keeps its source evidence and full history, with explicit conflict handling instead of silent overwrites. Runs locally on embedded PGlite (zero Docker/Postgres setup) or self-hosted on PostgreSQL.
+
+- [GitHub](https://github.com/fluxvita/saveslot)
+- [npm](https://www.npmjs.com/package/@fluxvita/saveslot)
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
