@@ -2006,6 +2006,26 @@ Memory management, Data analysis
 
 </details>
 
+## [Memoreal](https://github.com/kolivritech/memoreal-mcp)
+Deterministic long-term memory and 32-tool polyglot code intelligence engine for AI coding and operator agents
+
+<details>
+
+### Category
+Memory management, Coding assistants, Developer tools
+
+### Description
+- Deterministic long-term memory and belief-revision engine (`Supersedes` state tracking) so coding and multi-agent systems never resurrect rejected libraries or lose security rules during context compaction
+- 32 MCP tools including 16 polyglot AST/graph code-intelligence tools across 15+ programming languages and 17 AI coding harnesses (Claude Code, Cursor, OpenAI Codex, Windsurf, OpenCode, VS Code)
+- Verified 100.0% (500/500) on LongMemEval in 12.9 ms with zero LLM token fees on writes or recalls
+
+### Links
+- [Website & Cloud Portal](https://memoreal.kolivri.com)
+- [GitHub (MCP Connector)](https://github.com/kolivritech/memoreal-mcp)
+- [Documentation](https://memoreal.kolivri.com/docs)
+
+</details>
+
 ## [Mentat](https://github.com/biobootloader/mentat)
 Assists you with coding task from command line
 
