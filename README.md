@@ -4847,6 +4847,30 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [Ninja Builder](https://ninjabuilder.app/)
+Desktop app that turns your existing AI subscription into a team of coding agents
+
+<details>
+
+![image](https://www.ninjabuilder.app/assets/icon-256.png)
+
+### Category
+Coding, Productivity
+
+### Description
+- Ninja Builder is a desktop app (Mac, Windows, Linux) for building software by chatting with AI agents.
+- It drives the AI account you already have: Claude, ChatGPT/Codex, Gemini, GitHub Copilot, Cursor, Grok, or a local model through Ollama or LM Studio.
+- Built-in agents plan the work, build it and check their own results, guided by ready-made playbooks and skills.
+- A live preview you can click to leave notes on, checkpoints, a built-in Git client and project memory.
+- Closed source; 14-day free trial, then a paid Pro plan.
+
+### Links
+- [Web](https://ninjabuilder.app/)
+- [Pricing](https://ninjabuilder.app/pricing)
+
+</details>
+
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
