@@ -2676,6 +2676,28 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [TheoremOS](https://github.com/HuggingMath/theorem-os-harness)
+Human-in-the-loop Lean 4 mathematical research workbench & modular agent runtime (`M1–M5`) with zero-trust kernel verification
+<details>
+
+### Category
+Research, Formal Mathematics, Multi-agent
+
+### Description
+Open-source (`AGPL-3.0-only`) collaborative Lean 4 research workbench and modular agent harness developed at WestlakeNLP (Westlake University):
+- **Human-in-the-loop formalization**: Review generated Lean 4 statements via blind back-translation before spending search budget, and steer lemma decomposition mid-run.
+- **Zero-trust kernel verification (`S1`/`S3`)**: Never trusts LLM claims of completion; independently re-verifies the frozen original goal in a clean pinned Lean 4 kernel while archiving resumable run traces.
+- **Replaceable `M1–M5` modules**: Separates execution, evidence checks, search scheduling, context assembly, and organization into swappable TypeScript interfaces (plus a Rust CLI under `migration/rust` / `rust-cli-v0.1.0`).
+- **Reproducible evidence**: Includes a 5-command zero-API-key offline Lean replay, 10 archived official Lean-Eval passes, IMO 2026 (`6/6` / `15/15` goals, local Lean checks), and 18 OpenAI Math trajectories.
+
+### Links
+- [GitHub](https://github.com/HuggingMath/theorem-os-harness)
+- [Proof Archive](https://theoremos.top/en/archive.html)
+- [Cloud Workbench](https://app.theoremos.top/)
+- [1-Min Demo Video](https://github.com/user-attachments/assets/57562769-aa15-474c-87ff-73265f9634e1)
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
