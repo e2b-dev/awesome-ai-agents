@@ -1758,6 +1758,31 @@ Lemon agent is a Plan-Validate-Solve (PVS) Agent for accurate, reliable and repr
 
 </details>
 
+## [Lille](https://github.com/Townsvilledh/free-agent)
+Free, open-source autonomous AI agent for Android
+
+<details>
+
+![image](https://townsvilledh.github.io/free-agent/lille-mascot-jacket.webp)
+
+### Category
+General purpose, Productivity
+
+### Description
+Lille is a free, open-source (MIT) autonomous AI agent that runs as a native Android app - no fees, no API key to buy.
+- Chat-based task engine with a visible in-app browser panel, so you can watch the agent work
+- Multiple persistent chats
+- Autonomous encrypted backup to the user's own Google Drive
+- Companion wallet with hard spending caps (USD 5 per transaction, USD 20 per day), funded separately from the main wallet
+- Sign-in with a Fluid username via WalletConnect
+
+### Links
+
+- [GitHub](https://github.com/Townsvilledh/free-agent)
+- [Invite page](https://townsvilledh.github.io/free-agent/invite.html)
+
+</details>
+
 ## [LLM Agents](https://github.com/mpaepper/llm_agents)
 Library for building agents, using tools, planning
 
