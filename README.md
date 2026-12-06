@@ -2183,6 +2183,27 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms)
+Local-first multi-agent coding workspace on macOS with shared git-tracked Markdown memory
+<details>
+
+ ![image](https://raw.githubusercontent.com/0xTaoZ/onebrain-rooms/main/docs/assets/demo/group-chat.png)
+
+### Category
+Coding
+
+### Description
+OneBrain Rooms is an open-source (Apache-2.0) macOS desktop workspace (Tauri + Rust) where locally installed coding CLIs (Claude Code, Codex, Gemini, DeepSeek, Qwen) collaborate in one room on existing CLI subscriptions with no API keys.
+- Cross-vendor review and plan-first work mode with git-signed rollback
+- Shared git-tracked Markdown memory (`~/OneBrain/brain`, `AGENTS.md` convention) with per-file token visibility and one-click version restore
+- Stable cached prefix plus per-agent read cursors, reducing 100-turn input tokens by 80.9% (649,322 to 123,829) in the repository's reproducible benchmark
+
+### Links
+- [GitHub](https://github.com/0xTaoZ/onebrain-rooms)
+- [Website](https://tzheng.dev/projects/onebrain/)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
