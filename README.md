@@ -320,6 +320,25 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [ap (Agent Primitives)](https://github.com/xgbtxy/ap)
+Single-binary pure-Rust CLI and 37-tool stdio MCP server providing coding-agent primitives: AST navigation, atomic symbol splicing, log compression, SQLite FTS5 memory, 50-slot WAL undo, and headless CDP browser QA.
+
+<details>
+
+### Category
+Coding, Build your own
+
+### Description
+- Pure-Rust single-binary CLI and 37-tool stdio MCP server (`io.github.xgbtxy/ap`, MIT licensed) built as a fast, deterministic tool layer for AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, and custom harnesses).
+- Tree-sitter AST code maps (`atlas`), atomic symbol/hashline patching (`splice`), 80-99% CI/test log compression (`sieve`), SQLite FTS5 cross-session memory (`recall`), and compaction-proof baton handoffs.
+- Built-in 50-slot WAL undo, headless Chrome DevTools Protocol browser inspection (`probe`), and OS-level sandboxing with signed multi-platform releases (`v2.98.0`).
+
+### Links
+- [GitHub](https://github.com/xgbtxy/ap)
+- [Releases](https://github.com/xgbtxy/ap/releases)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
