@@ -1639,6 +1639,29 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [iAfri x402 APIs](https://github.com/hpower2/iafri-x402-mcp)
+Pay-per-call MCP server and x402 v2 / MPP API suite for autonomous AI agents (58+ live crypto, DeFi, compliance & market tools)
+
+<details>
+
+### Category
+Finance, Crypto, Data, Tools
+
+### Description
+iAfri x402 APIs provides 58+ live pay-per-call endpoints and a Streamable HTTP MCP server (`https://x402.iafri.com/mcp`) built for autonomous AI agents using Base and Solana USDC via x402 v2 and MPP ($0.001–$0.005 per call, zero API keys or subscriptions).
+
+- Pre-transaction security gate (`tx-guard`) and live US Treasury OFAC SDN sanctions screening (`ofac-screen`)
+- Base mainnet DEX swap quotes (`base-swap-quote`) and cross-venue perpetual futures funding arbitrage scanner (`perp-funding-arb`)
+- Real-time crypto, DeFi, wallet state, FX, and market intelligence endpoints with machine-readable discovery (`/.well-known/x402` and `/openapi.json`)
+
+### Links
+- [GitHub](https://github.com/hpower2/iafri-x402-mcp)
+- [MCP Endpoint](https://x402.iafri.com/mcp)
+- [x402 Discovery](https://x402.iafri.com/.well-known/x402)
+
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
