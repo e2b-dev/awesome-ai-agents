@@ -1953,6 +1953,28 @@ Magick is an AIDE for creating, deploying, scaling, and monetizing useful AI age
 
 </details>
 
+## [Mao](https://github.com/DC-ET/mao)
+Self-hosted team AI Agent platform: deploy once, whole team shares role-based agents
+
+<details>
+
+### Category
+General purpose, Multi-agent, Team collaboration
+
+### Description
+- **Team infrastructure, not single-user tools**: centralized model keys, RBAC, workspaces, audit logs and cost budgets; teammates need zero local setup.
+- **Role-based agents**: dev/ops/support agents with versioned prompts, skills, MCP and HTTP tools.
+- **Runs everywhere**: Web, Electron desktop, Android, CLI, Feishu, DingTalk, WeChat, and an embed widget for internal systems.
+- **Experience library**: agents archive solved problems so the next task starts from accumulated team know-how.
+- **Execution boundaries**: cloud mode, Docker container isolation, or local mode with tiered permissions and approval cards.
+
+### Links
+- [Web](https://mao.etarch.cn/welcome)
+- [GitHub](https://github.com/DC-ET/mao)
+- [60s trailer](https://www.bilibili.com/video/BV1W41yzaEhb)
+
+</details>
+
 ## [MemFree](https://github.com/memfreeme/memfree)
 Open Source Hybrid AI Search Engine
 
