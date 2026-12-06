@@ -2395,6 +2395,25 @@ Coding
 
 </details>
 
+## [San](https://github.com/genai-io/san)
+Model-agnostic terminal harness for AI agents
+
+<details>
+
+### Category
+Coding
+
+### Description
+- San is an open-source terminal harness for coding and other AI agent tasks. Customize agents with personas, skills, and tools.
+- Coordinate agents using subagents, cross-session messaging, and Flow workflows.
+
+### Links
+- [GitHub](https://github.com/genai-io/san)
+- [Website](https://genai-io.github.io/san/)
+- [Documentation](https://github.com/genai-io/san/blob/main/docs/index.md)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
