@@ -1276,6 +1276,25 @@ Build-your-own
 
 </details>
 
+## [EdgeAgent Lite](https://github.com/haquangdo2906-blip/edgeagent-lite)
+$0/month Cloudflare Workers AI + D1 async AI concierge and escalation inbox starter
+
+<details>
+
+### Category
+Customer support, General purpose, Web
+
+### Description
+- Runs a 24/7 async AI concierge on Cloudflare Workers AI free tier with zero server cost.
+- Automatically classifies visitor messages (`bug_report`, `order_alert`, `custom_lead`, `ai_escalation`) and persists tickets into Cloudflare D1 SQLite (`agent_inbox`).
+- Ships with a zero-dependency vanilla JS chat widget and static starter ready for Cloudflare Pages.
+
+### Links
+- [GitHub](https://github.com/haquangdo2906-blip/edgeagent-lite)
+- [Live Demo](https://kova-studio-9dr.pages.dev/)
+
+</details>
+
 ## [Eidolon](https://eidolonai.com/)
 Multi Agent SDK with pluggable, modular components
 
