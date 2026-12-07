@@ -5274,6 +5274,29 @@ Build-your-own, General purpose, Productivity
 </details>
 
 
+## [Teammates.ai](https://teammates.ai)
+Launch an AI-Run Business from one sentence or hire autonomous AI teammates across support, sales, recruiting, and operations on one shared company brain.
+
+<details>
+
+### Category
+AI Workforce, Customer Support, Sales, Recruiting, Website Builder, Multi-Agent
+
+### Description
+- Launch a live AI-Run Business (website, database, payments, and autonomous team) from one sentence or connect AI teammates to an existing company.
+- Specialized teammates on one shared company brain: Raya (24/7 phone, WhatsApp, email, and web support), Adam (B2B lead research, scoring, and outreach), Sara (hiring and live voice interviews), AI Engineer (full-stack websites and apps), and AI Co-Founder.
+- Works across 54+ languages (including 19 Arabic dialects) with 5 code-enforced permission modes and one-tap human approvals.
+- Connects to Claude, ChatGPT, Cursor, Codex, Gemini CLI, and Google Antigravity over OAuth 2.1 Streamable HTTP MCP (`https://api-hq.teammates.ai/mcp`).
+
+### Links
+- [Web](https://teammates.ai)
+- [MCP & Agent Setup](https://teammates.ai/mcp)
+- [Public Benchmarks](https://teammates.ai/benchmarks)
+- [GitHub](https://github.com/Teammates-AI/ai-teammates)
+- [Twitter](https://x.com/TeammatesAI)
+</details>
+
+
 ## [ThinkChain AI](https://www.thinkchain.ai/)
 Financial AI agent platform
 
