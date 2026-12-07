@@ -2081,6 +2081,25 @@ General purpose
 </details>
 
 
+## [Mizan](https://github.com/csa7mdm/mizan)
+Local-first, zero-dependency Node 24 multi-agent coding control plane and SQLite FTS5 Hub MCP.
+
+<details>
+
+### Category
+Coding, Multi-agent, Productivity, DevOps
+
+### Description
+- Orchestrates Claude Code, Codex, Cursor, OpenCode, and Antigravity from one hardened local control plane with strict prompt-prefix budgets.
+- Ships with a zero-dependency Node 24 SQLite FTS5 Hub MCP, 60s one-time QR pairing, offline RFC 6238 TOTP 2FA, server-side Demo Mode, and a 66.7 MB non-root Alpine Docker image.
+
+### Links
+- [GitHub](https://github.com/csa7mdm/mizan)
+- [Release v1.4.0](https://github.com/csa7mdm/mizan/releases/tag/v1.4.0)
+- [npm (mizan-os)](https://www.npmjs.com/package/mizan-os)
+
+</details>
+
 ## [Multiagent Debate](https://github.com/composable-models/llm_multiagent_debate)
 Implementation of a paper on Multiagent Debate
 
