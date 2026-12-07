@@ -719,6 +719,27 @@ General purpose, Productivity
 </details>
 
 
+## [Benchwright](https://github.com/ungabungamd-pixel/benchwright)
+Local agent that designs a buildable hardware project from one sentence
+
+<details>
+
+![Image](https://github.com/ungabungamd-pixel/benchwright/raw/main/assets/examples-grid.png)
+
+### Category
+Hardware design, Engineering, Local / open-weight models
+
+### Description
+- Turns a plain-English request (e.g. "a WiFi weather station") into a full design package: requirements, specific in-stock parts with prices, parametric CadQuery CAD (STEP/STL), wiring, firmware and a step-by-step build book
+- The language model only plans; every calculated value comes from a cited engineering calculator, and each part must show from its own listing that it meets the requirement
+- Runs entirely on your own machine through AMD Lemonade / llama.cpp, tested down to 4B parameter models and 8 GB GPUs
+- Includes an MCP server so other agents can call it
+
+### Links
+- [GitHub](https://github.com/ungabungamd-pixel/benchwright)
+- [License: Apache-2.0](https://github.com/ungabungamd-pixel/benchwright/blob/main/LICENSE)
+</details>
+
 ## [Blinky](https://github.com/seahyinghang8/blinky)
 An open-source AI debugging agent for VSCode
 
