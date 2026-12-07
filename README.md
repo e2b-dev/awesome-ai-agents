@@ -2395,6 +2395,28 @@ Coding
 
 </details>
 
+## [Reformed Agent](https://github.com/yungSNAT/reformed-agent)
+A Rust port of Hermes Agent that runs without Python or Node.js
+
+<details>
+
+### Category
+General purpose, Coding
+
+### Description
+- A Rust port of [Hermes Agent](https://github.com/NousResearch/hermes-agent), the autonomous agent from Nous Research, forked from Hermes Agent Ultra
+- Installs as a prebuilt Rust binary for Linux, macOS and Windows and needs no Python or Node.js runtime
+- Runs from the command line with a terminal UI, or as a gateway for chat platforms such as Discord, Slack, Telegram, Matrix, Signal and WhatsApp
+- Includes cron jobs, MCP, ACP, skills and subagents
+- Imports an existing setup from Hermes Agent, Claude Code or Codex
+
+### Links
+- [GitHub](https://github.com/yungSNAT/reformed-agent)
+- [Quick start](https://github.com/yungSNAT/reformed-agent/blob/main/README_QUICKSTART.md)
+- [Releases](https://github.com/yungSNAT/reformed-agent/releases)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
