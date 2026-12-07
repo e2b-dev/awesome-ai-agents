@@ -1639,6 +1639,33 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Houdini Agent](https://github.com/Kazama-Suichiku/Houdini-Agent)
+AI agent for 3D artists that works inside SideFX Houdini and Unreal Engine
+
+<details>
+
+![Image](https://raw.githubusercontent.com/Kazama-Suichiku/Houdini-Agent/main/docs/readme/build.en.webp)
+
+### Category
+3D, Productivity, Creative
+
+### Description
+Houdini Agent is an open-source AI agent that works in a live Houdini or Unreal Editor session.
+- Describe a scene and it builds the node network, writes VEX, renders in the background, looks at the render and fixes what is off
+- Agent, Ask and Plan modes; plan mode asks questions, drafts editable phases and runs them step by step
+- Every change is an undo step with Keep / Undo, plus checkpoints to roll back a whole task
+- Unreal Engine: Blueprint and Widget Blueprint (UMG) graphs, materials, landscapes, PCG, Niagara, C++ classes
+- Models: Claude, ChatGPT and Google subscriptions, DeepSeek, OpenRouter or any OpenAI / Anthropic-compatible endpoint
+- Extensible with Agent Skills, instruction files, memory, hooks and external MCP servers; `hagent` CLI
+
+### Links
+- [Web](https://houdini-agent.com)
+- [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent)
+- [Docs](https://houdini-agent.com/help/en/)
+
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
