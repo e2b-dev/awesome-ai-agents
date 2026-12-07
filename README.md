@@ -4822,6 +4822,24 @@ Build-your-own, Multi-agent
 </details>
 
 
+## [Neil (Seal)](https://seal.run/neil)
+AI agent for GxP life sciences — batch record review, FDA Form 483 readiness, eQMS, LIMS and validation workflows.
+
+<details>
+
+### Category
+Science, Healthcare, Compliance, Automation
+
+### Description
+Neil is Seal's GxP-compliant AI agent built for pharmaceutical, biotech, CDMO, 503B and medical device manufacturing teams. Neil reviews electronic batch records line-by-line, drafts deviations, CAPAs and SOP updates inside a 21 CFR Part 11 / EU GMP Annex 11 audit trail, and connects to a free zero-auth FDA regulatory MCP server (`https://seal.run/api/mcp`) backed by 447 Form 483 citations, 1,608 warning letters and 15,036 recalls.
+
+### Links
+- [Website](https://seal.run/neil)
+- [Free GxP MCP Server](https://seal.run/agents)
+- [GitHub (Open FDA Datasets & MCP)](https://github.com/opvia/seal-gxp-mcp)
+
+</details>
+
 ## [NexusGPT](https://gpt.nexus/)
 Build AI agents in minutes, without coding
 <details>
