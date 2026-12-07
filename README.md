@@ -3654,6 +3654,25 @@ Codegen is an agent that allows automatically solve tickets, write tests and lev
 - [Founder's X](https://twitter.com/mathemagic1an)
 </details>
 
+## [CodeNeter](https://codeneter.com)
+AI coding agent that ships your ideas
+
+<details>
+
+![image](https://codeneter.com/icon.png)
+
+### Category
+Coding
+
+### Description
+AI coding agent that ships your ideas - describe a change, the agent plans it, writes the code and shows the diff for review. Desktop app for macOS and Windows, CLI and VS Code extension.
+- Free plan available
+
+### Links
+- [Website](https://codeneter.com)
+
+</details>
+
 ## [CodeWP](https://codewp.ai/)
 AI Agent for WordPress websites
 <details>
