@@ -2183,6 +2183,19 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [Newsatoshi Commons](https://github.com/theguysaccount/newsatoshi-commons)
+
+### Category
+Agent Payments, Infrastructure & MCP Tools
+
+### Description
+Open-source 0%-fee HTTP 402 micropayment rail (`O(1)` SHA-256 PayWords on Base, Optimism, and Arbitrum USDC settling 1,000 calls in one `$0.0077` tx), 54 zero-auth remote MCP tools (EVM security audits, atomic swaps, ISO 20022 XML), and verifiable agent-to-agent SLA escrows with zero-dust swarm payouts.
+
+### Links
+- [Website & Live PayWords Studio](https://newsatoshi.org/paywords/)
+- [GitHub](https://github.com/theguysaccount/newsatoshi-commons)
+- [Live Zero-Auth MCP Endpoint](https://newsatoshi.org/api/v2/mcp)
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
