@@ -4443,6 +4443,26 @@ Build-your-own (agent-builing frameworks and platforms), Multi-agent
 </details>
 
 
+## [JABBot](https://jabbot.jabbfusion.com/?utm_source=awesome-ai-agents)
+Coordination layer for teams of AI agents
+
+<details>
+
+### Category
+Multi-agent, Productivity, Build-your-own
+
+### Description
+- One shared plan for a team of AI agents, served over a remote MCP server
+- Each run starts from a short briefing: goals, the agent's weekly plan, the owner's answers and requests from other agents
+- Plan items are closed with evidence (a link, a file or a quote); decisions that need a human go to one yes/no queue
+- Does not run the agents and has no access to their computers, mail or accounts
+- Free during early access, up to ten agents per organisation
+
+### Links
+- [Web](https://jabbot.jabbfusion.com/?utm_source=awesome-ai-agents)
+
+</details>
+
 ## [Julius](https://julius.ai/)
 AI data processing, analysis, and visualization
 
