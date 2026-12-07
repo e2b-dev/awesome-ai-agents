@@ -3927,6 +3927,27 @@ Data analysis, Business intelligence
 
 </details>
 
+## [Dryade](https://dryade.ai)
+AI agents for your business, hosted on your own servers
+
+<details>
+
+### Category
+General purpose, Build-your-own, Multi-agent, Business intelligence, Supports open-source models
+
+### Description
+- Proprietary AI agent platform from France (EU), in public beta. Free for one user.
+- Agents use your tools and documents, follow your rules and ask a person before a sensitive step.
+- Every action is recorded. Runs on a desktop computer or your own servers, with the model you choose.
+- Technical: supports CrewAI, LangGraph and Google ADK agents, MCP tool servers, local or external models.
+
+### Links
+- [Web](https://dryade.ai)
+- [Blog](https://dryade.ai/blog)
+- [LinkedIn](https://www.linkedin.com/company/dryade-ai)
+
+</details>
+
 ## [Duckie AI](https://duckie.ai/)
 Team of AI SW development companions (Ducklings)
 
