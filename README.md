@@ -1639,6 +1639,25 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Iron Atoms (Iron-Router)](https://github.com/pjrpjr/iron-atoms)
+Zero-dependency OpenAI-compatible cost-saving LLM router proxy (60–95% API spend reduction), 8 mathematical micro-kernels, `<64 KB` Rust/WASM runtime & x402 USDC client SDK.
+
+<details>
+
+### Category
+Build your own, Cost Optimization, LLM Router
+
+### Description
+Iron Atoms (`v2.0.0`) bundles **Iron-Router**, a drop-in 1-line `OPENAI_BASE_URL` proxy (`iron-atoms-core proxy`) with zero third-party Python dependencies that cuts agent LLM API bills by 60–95% using live + offline-cached OpenRouter & GPU pricing, Atom 1 Pareto cost-cliff routing, and an Atom 4 Ville anytime-valid E-Process circuit breaker with transparent `X-Iron-Router-*` savings headers. Also includes 8 zero-dependency math/verification micro-kernels (dynamic programming, L*/Tarjan/Pure-AST security auditing, exact rational LP + Lean 4 emission, Optimal Transport, causal bandits, streaming spectral drift), a `47 KB` zero-import Rust `no_std` WASM edge bundle, and a pure-Python Base Mainnet USDC `x402` client SDK.
+
+### Links
+- [GitHub](https://github.com/pjrpjr/iron-atoms)
+- [v2.0.0 Release](https://github.com/pjrpjr/iron-atoms/releases/tag/v2.0.0)
+- [Interactive WASM Playground](https://pjrpjr.github.io/iron-atoms/)
+
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
