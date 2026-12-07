@@ -1639,6 +1639,28 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Guaardvark](https://github.com/guaardvark/guaardvark)
+Self-hosted AI studio with screen, browser and coding agents
+<details>
+
+![Image](https://raw.githubusercontent.com/guaardvark/guaardvark/main/docs/media/guaardvark-banner-light.png)
+
+### Category
+General purpose, Coding, Multimedia
+
+### Description
+- Runs on your own machine with a local Ollama model: chat, answers from your own documents with the passage and file cited, and memory across sessions
+- Agents that work a virtual desktop and a browser, and coding swarms that split a markdown plan across git worktrees and merge the results
+- Generates images, video, songs and narration on your own GPU through ComfyUI, and trains character LoRAs for consistent faces
+- An MCP server lets Claude Code, Codex, Cursor, Grok and others drive the studio; an MCP client lets its own chat call tools on other servers
+- Posting, voice cloning and the fixes it writes for its own code wait for your approval
+
+### Links
+- [Website](https://guaardvark.com)
+- Author: [guaardvark](https://github.com/guaardvark) (Github)
+
+</details>
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
