@@ -2283,6 +2283,30 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [OpenLeads](https://github.com/Samyrrrrrr990/openleads)
+Open-source sales agent that sends only inside limits it can't talk its way past
+
+<details>
+
+![Image](https://raw.githubusercontent.com/Samyrrrrrr990/openleads/main/docs/assets/demo.gif)
+
+### Category
+Sales, Productivity, Business intelligence
+
+### Description
+- OpenLeads finds the businesses and people you describe in free public sources (OpenStreetMap, Y Combinator, Hacker News, GitHub, SEC EDGAR, Wikidata and more) and labels every email found, pattern or guessed.
+- Watches the companies you care about for buying signals, each linked to its source: new roles on their job boards, launches on Hacker News, new sites in the certificate logs, new public repos and stack changes.
+- An agent (over MCP, or the built-in one) drafts emails that open with the signal, and every send is checked against a `constitution.toml` the engine enforces: a daily budget, who a first email may go to, phrases that hold an email, and replies that hand the conversation back to a person.
+- Autonomy is earned from a clean record and lost on one complaint, each agent gets only the capabilities its scope allows, and every action goes in a hash-chained ledger.
+- Runs locally with no API keys, using the user's Claude or ChatGPT subscription, an API key, Ollama, or no model.
+
+### Links
+- [GitHub](https://github.com/Samyrrrrrr990/openleads)
+- [Web](https://samyrrrrrr990.github.io/openleads/)
+- [Docs](https://samyrrrrrr990.github.io/openleads/docs/)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
