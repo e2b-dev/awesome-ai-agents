@@ -4114,6 +4114,28 @@ Productivity
 
 </details>
 
+## [Flowhawk](https://flowhawk.dev/)
+On-call agent for production software, organised around business flows
+
+<details>
+
+![image](https://flowhawk.dev/apple-touch-icon.png)
+
+### Category
+Coding, Monitoring, Productivity
+
+### Description
+- Hosted observability on OpenTelemetry: traces, logs, metrics, errors and sessions grouped by the business flows customers use (checkout, sign-up)
+- When a flow breaks, the agent investigates, shows how many customers were affected and the deploy or change most likely behind it
+- Proposes fixes (rollbacks, pull requests, config changes) that only run after a person approves
+- Remote MCP server for coding agents
+
+### Links
+- [Web](https://flowhawk.dev/)
+- [Docs](https://flowhawk.dev/docs/)
+
+</details>
+
 ## [GitHub Copilot X](https://github.com/features/preview/copilot-x)
 AI-powered software developer
 
