@@ -1410,7 +1410,7 @@ Coding
 </details>
 
 ## [Gemini Local Master Hub](https://github.com/441777523/gemini-local-master-hub)
-Windows-native all-in-one local MCP hub (48 tools) with opt-in multi-agent dispatch, dual browser control, and desktop GUI automation
+Cross-platform (Windows/macOS/Linux) all-in-one local MCP hub (48 tools) with Tailscale Funnel, OAuth 2.1 + PIN, Secret Shield, Admin UI, opt-in multi-agent dispatch, and browser/desktop automation
 
 <details>
 
@@ -1418,9 +1418,9 @@ Windows-native all-in-one local MCP hub (48 tools) with opt-in multi-agent dispa
 Coding, Multi-agent, OS Automation
 
 ### Description
-- Open-source (AGPL-3.0) Windows-native MCP server exposing 48 tools over `stdio` (`npx -y gemini-local-master-hub --stdio`) and Streamable HTTP + Cloudflare Tunnel.
+- Open-source (AGPL-3.0) cross-platform (Windows/macOS/Linux) MCP server (`v1.7.0`) exposing 48 tools over `stdio` (`npx -y gemini-local-master-hub --stdio`) and Streamable HTTP via zero-domain Tailscale Funnel or Cloudflare Tunnel.
 - Opt-in multi-agent dispatcher (`dispatch_agent`) enabling an orchestrating model to delegate async tasks to user-selected local coding CLIs (Gemini CLI, Claude Code, Codex, Cline, OpenCode, Aider, Antigravity, or custom commands) with parallel `wait_task` collection and cross-tool `SKILL.md` discovery.
-- Includes `ripgrep` search, symbol outlines, auto-backup file edits with one-click rollback, clean PowerShell execution with head+tail spill logs, dual browser automation (`cua-driver` + Chrome DevTools), Win32/UIA GUI control, and local WinRT OCR.
+- Includes Secret Shield auto-redaction, Sensitive Path Guard, loopback-only Studio Admin Console (`:28791`), binary SecretPath (1-click rotate) / OAuth 2.1 + PIN auth, indentation-tolerant fuzzy edits + SHA-256 write receipts, dual browser automation (`cua-driver` + Chrome DevTools), Win32/UIA GUI control, and local WinRT OCR.
 
 ### Links
 - [GitHub](https://github.com/441777523/gemini-local-master-hub)
