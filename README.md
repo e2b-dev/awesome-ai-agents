@@ -2950,6 +2950,27 @@ General purpose
 
 # Closed-source projects and companies
 
+## [Present of AI](https://presentofai.com/)
+AI industry intelligence hub, CC BY 4.0 AI timeline dataset, and read-only MCP endpoint
+
+<details>
+
+### Category
+General purpose, Research, Productivity
+
+### Description
+- Publishes an open CC BY 4.0 AI timeline dataset (5,200+ dated, source-linked events across 1,360+ publishers)
+- Tracks 16,700+ daily open AI roles across 1,500+ companies
+- Exposes structured read-only queries to AI agents via remote MCP at https://presentofai.com/mcp
+
+### Links
+- [Web](https://presentofai.com/)
+- [MCP](https://presentofai.com/mcp)
+- [Dataset](https://github.com/techa-ai/ai-timeline-dataset)
+
+</details>
+
+
 ## [Ability AI](https://ability.ai/)
 Secure, People-Centric Autonomous AI Agents
 
