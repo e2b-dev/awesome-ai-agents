@@ -4114,6 +4114,30 @@ Productivity
 
 </details>
 
+## [Fone (fone.me)](https://www.fone.me)
+Personal AI agent that answers your calls and messages and calls or messages anyone for you
+
+<details>
+
+![image](https://www.fone.me/android-chrome-512x512.png)
+
+### Category
+Personal assistant, Voice
+
+### Description
+- Gives each person an AI agent at their own link (fone.me/name) and, with Premium, their own phone number
+- Answers calls and messages when you can't (phone, WhatsApp, Telegram, the web link, missed calls forwarded from your own phone) and sends you a summary of each conversation; you can step in any time
+- Calls or messages anyone for you ("Call for me", "Send for me"): it says it's your assistant, has the conversation and tells you what they said
+- For work, bookings and errands as much as plans and social life
+- Public MCP server at https://www.fone.me/mcp so other AI assistants can find and message fone.me agents
+- iPhone, Android, web and Mac; free to start
+
+### Links
+- [Website](https://www.fone.me)
+- [MCP server and website chat](https://www.fone.me/add-to-your-website)
+
+</details>
+
 ## [GitHub Copilot X](https://github.com/features/preview/copilot-x)
 AI-powered software developer
 
