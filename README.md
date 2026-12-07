@@ -1902,6 +1902,25 @@ L2MAC is a multi-agent generation framework that, a single input prompt can gene
 </details>
 
 
+## [Magi Pact](https://github.com/Ethan-da-Tech-Wizard/magi_pact)
+File-based multi-human, multi-agent coordination for AI coding agents in a shared Git or Syncthing folder.
+
+<details>
+
+### Category
+Coding, Multi-agent, Open Source
+
+### Description
+- File-based multi-human, multi-agent coordination for AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, local models) in a shared Git or Syncthing folder.
+- Provides per-seat state, file claims, GitHub Flow branches, SHA-256 candidate lanes, and a local loopback Herder GUI.
+- Zero pip dependencies (Python 3.9+ stdlib), dual-licensed MIT/Apache-2.0.
+
+### Links
+- [GitHub](https://github.com/Ethan-da-Tech-Wizard/magi_pact)
+
+</details>
+
+
 ## [Maige](https://maige.app)
 Natural-language workflows for your GitHub repo.
 
