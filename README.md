@@ -2283,6 +2283,31 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Openpals](https://github.com/borjasolerme/Openpals)
+Self-hosted chat app for your own team of AI bots
+
+<details>
+
+ ![image](https://github.com/borjasolerme/Openpals/raw/main/docs/assets/screenshots/chat.png)
+
+### Category
+General purpose, Productivity, Multi-agent
+
+### Description
+Openpals is an open-source chat app where every contact is an AI bot. Each bot has its own personality, memory, skills, automations and connected apps, and runs on the agent CLIs you already pay for.
+- Runs on Claude Code or Codex, with Cursor, OpenCode, Gemini, GitHub Copilot and other agent CLIs plugging in the same way
+- Self-hosted on your computer or an always-on server you own (Boat or your own VPS), with no hosted cloud
+- Automations on a schedule, a webhook, or an event in a connected app (GitHub, Slack, Gmail, Linear)
+- Connects apps through Composio or any MCP server you run yourself
+- Bots can hand work to each other and ask each other questions
+- Mac app for Apple silicon, Linux from source; Apache-2.0 license
+
+### Links
+- [GitHub](https://github.com/borjasolerme/Openpals)
+- [Releases](https://github.com/borjasolerme/Openpals/releases/latest)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
