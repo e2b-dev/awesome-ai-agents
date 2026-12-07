@@ -3608,6 +3608,19 @@ Productivity, Marketig, Sales, Finance, General purpose, Business intelligence
 
 </details>
 
+## [CloudGPU](https://cloudgpu.app/rent-gpu?utm_source=github&utm_medium=github&utm_campaign=v4)
+GPU rental (per-minute or hourly billing depending on the configuration) and an OpenAI-compatible model API on one balance, with an [MCP server](https://github.com/cloudgpu-app/cloudgpu-mcp) and agent skills for autonomous GPU workloads.
+
+### Category
+Infrastructure
+
+### Links
+- [Website](https://cloudgpu.app/rent-gpu?utm_source=github&utm_medium=github&utm_campaign=v4)
+- [MCP Docs](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4)
+- [GitHub](https://github.com/cloudgpu-app/cloudgpu-mcp)
+
+---
+
 ## [Code Autopilot](https://www.codeautopilot.com/)
 AI Assistant for your project
 
