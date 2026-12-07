@@ -3952,6 +3952,31 @@ Ducklings chat with users to define their goals, come up with engineering design
 
 </details>
 
+## [Engine7](https://engine7.ai/)
+A self-hosted AI companion and agent engine — your day, with a little more echo
+
+<details>
+
+![image](https://raw.githubusercontent.com/ruiyangruiyi/engine7-docs/master/assets/cover-2026-11-v2.jpg)
+
+### Category
+Personal assistant, Productivity
+
+### Description
+- Self-hostable AI companion that runs on your own Windows/macOS machine; conversations, memory and task data stay local
+- Long-term memory with provenance — remembers what was said, when, and by whom; you can correct it in plain language
+- Real work with tools (documents, spreadsheets, slides, code) that you can steer (/ps) or stop (/stop) mid-run
+- Connects to 7 chat platforms (Telegram, WhatsApp, Discord, WeChat, Feishu, DingTalk, WeCom)
+- Bring your own model service with automatic fallback; the signed installer ships a free built-in model, no API key needed
+- 121 public npm releases; two paying enterprise customers delivered
+
+### Links
+- [Web](https://engine7.ai/)
+- [Docs](https://engine7.ai/docs/)
+- [GitHub docs & feedback](https://github.com/ruiyangruiyi/engine7-docs)
+
+</details>
+
 ## [Ellipsis](https://ellipsis.dev/?utm_source=awesome-ai-agents)
 (Previously BitBuilder) "Automated code reviews and bug fixes"
 
