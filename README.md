@@ -3928,7 +3928,7 @@ Data analysis, Business intelligence
 </details>
 
 ## [Dryade](https://dryade.ai)
-Self-hosted orchestration platform that runs CrewAI, LangGraph and ADK agents on your own servers
+AI agents for your business, hosted on your own servers
 
 <details>
 
@@ -3936,11 +3936,10 @@ Self-hosted orchestration platform that runs CrewAI, LangGraph and ADK agents on
 General purpose, Build-your-own, Multi-agent, Business intelligence, Supports open-source models
 
 ### Description
-- Proprietary, self-hosted AI agent orchestration platform from France (EU), in public beta.
-- Runs agents built with CrewAI, LangGraph or ADK, or defined in markdown, on a single runtime.
-- Works with local models (for example vLLM) or explicitly configured external providers.
-- Signed plugins, human approval steps and a hash-chained audit trail.
-- Connects REST APIs and MCP tool servers.
+- Proprietary AI agent platform from France (EU), in public beta. Free for one user.
+- Agents use your tools and documents, follow your rules and ask a person before a sensitive step.
+- Every action is recorded. Runs on a desktop computer or your own servers, with the model you choose.
+- Technical: supports CrewAI, LangGraph and Google ADK agents, MCP tool servers, local or external models.
 
 ### Links
 - [Web](https://dryade.ai)
