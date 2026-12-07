@@ -1902,6 +1902,21 @@ L2MAC is a multi-agent generation framework that, a single input prompt can gene
 </details>
 
 
+## [Lumzel](https://www.lumzel.app)
+<details>
+
+### Category
+Coding
+
+### Description
+Native Rust + Tauri desktop workbench for macOS, Windows, and Linux that runs 12 AI coding agents (Claude Code, Codex, Gemini, Cursor, Grok, Kimi, MiniMax Code, etc.) side by side in isolated Git worktrees, with per-project Loadout profiles and remote control over 8 IM channels plus ChatGPT and Grok MCP gateways.
+
+### Links
+- [Website](https://www.lumzel.app)
+- [Documentation](https://www.lumzel.app/docs)
+
+</details>
+
 ## [Maige](https://maige.app)
 Natural-language workflows for your GitHub repo.
 
