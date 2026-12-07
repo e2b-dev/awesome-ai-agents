@@ -2395,6 +2395,27 @@ Coding
 
 </details>
 
+## [SE Agent](https://github.com/Noob-2006/System-Engineering-Agent)
+Self-hosted general-purpose AI agent in one Rust binary
+
+<details>
+
+### Category
+General purpose, Personal assistant, Automation, Coding
+
+### Description
+- Runs on your own machine (Windows, macOS, Linux, Android) with any model: Anthropic, OpenAI, DeepSeek, Gemini or a local one
+- The desktop app boots a built-in Debian + Xfce VM as the agent's computer, with a live view you can take over
+- Privileged commands and outbound network calls wait for approval; every action is audited
+- MCP client and server, ACP agent (Zed, JetBrains), A2A, SKILL.md skills, 40+ chat platforms
+- Alpha, Apache-2.0
+
+### Links
+- [GitHub](https://github.com/Noob-2006/System-Engineering-Agent)
+- [Releases](https://github.com/Noob-2006/System-Engineering-Agent/releases)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
