@@ -4186,6 +4186,32 @@ Coding
 
 </details>
 
+## [Glow](https://getglow.ai/)
+Collaborative AI workflow automation and agent builder with 2,000+ integrations and a live MCP server
+
+<details>
+
+![image](https://getglow.ai/og-glow-2026.png)
+
+### Category
+Workflow automation, Build-your-own, Multi-agent
+
+### Description
+- Build, test, and run AI agents and visual workflows together in real time on a multiplayer canvas.
+- Built-in Glow AI & autonomous tool-calling Agent steps with human-in-the-loop approvals, Python/JavaScript steps, Data Stores, and 1,000+ ready-to-use templates.
+- Connects to 2,000+ apps and ships a 40-tool remote Streamable HTTP MCP server (`https://api.getglow.ai/mcp`) so Claude, Cursor, VS Code, ChatGPT, or Gemini can build and debug workflows live.
+- Multi-tenant workspaces for teams, consultants, and MSPs, plus hosted Forms and Chat interfaces.
+
+### Links
+- [Website](https://getglow.ai/)
+- [Template Marketplace](https://app.getglow.ai/templates/)
+- [Documentation & MCP Guide](https://docs.getglow.ai/developers/mcp)
+- [X (Twitter)](https://x.com/GlowAi76672)
+- [Discord](https://discord.gg/YbjSekFDjS)
+- [YouTube](https://www.youtube.com/channel/UCk0s46ZxdMJhSQ2ArRFfdFQ)
+
+</details>
+
 ## [GoCharlie](https://gocharlie.ai/)
 Multimodal content creation autonomous agent 
 <details>
