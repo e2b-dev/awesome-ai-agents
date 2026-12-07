@@ -1409,6 +1409,25 @@ Coding
 
 </details>
 
+## [Gemini Local Master Hub](https://github.com/441777523/gemini-local-master-hub)
+Windows-native all-in-one local MCP hub (48 tools) with opt-in multi-agent dispatch, dual browser control, and desktop GUI automation
+
+<details>
+
+### Category
+Coding, Multi-agent, OS Automation
+
+### Description
+- Open-source (AGPL-3.0) Windows-native MCP server exposing 48 tools over `stdio` (`npx -y gemini-local-master-hub --stdio`) and Streamable HTTP + Cloudflare Tunnel.
+- Opt-in multi-agent dispatcher (`dispatch_agent`) enabling an orchestrating model to delegate async tasks to user-selected local coding CLIs (Gemini CLI, Claude Code, Codex, Cline, OpenCode, Aider, Antigravity, or custom commands) with parallel `wait_task` collection and cross-tool `SKILL.md` discovery.
+- Includes `ripgrep` search, symbol outlines, auto-backup file edits with one-click rollback, clean PowerShell execution with head+tail spill logs, dual browser automation (`cua-driver` + Chrome DevTools), Win32/UIA GUI control, and local WinRT OCR.
+
+### Links
+- [GitHub](https://github.com/441777523/gemini-local-master-hub)
+- [npm](https://www.npmjs.com/package/gemini-local-master-hub)
+
+</details>
+
 ## [GeniA](https://github.com/genia-dev/GeniA)
 Engineering platform engineering AI team member
 
