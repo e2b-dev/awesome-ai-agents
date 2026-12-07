@@ -2183,6 +2183,28 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [Olivares AI](https://github.com/olivaresai/olivares)
+Self-hosted Linux AI server for one builder, a team, or an organization to run official AI coding tools, ACP Registry agents, and local models from any browser with zero desktop installs.
+<details>
+
+### Category
+Coding, Multi-agent, Self-hosted, Security
+
+### Description
+- Runs 12 official AI coding tools unmodified (Claude Code, Antigravity, Codex, OpenCode, Grok Build, Cursor CLI, Kimi Code, Qwen Code, Mistral Vibe, GitHub Copilot, Muse Code, GLM Agent), ACP Registry agents, and local model servers (Ollama, vLLM, llama.cpp) from any browser on port 8443 for one builder, a team, or an organization with zero desktop installs.
+- Single static Go binary with an embedded React 19 web console, backed by SQLite or PostgreSQL, with signed `.deb`, `.rpm` (AlmaLinux 10 with SELinux), `.apk`, and Arch packages.
+- Confines native Linux sessions with unprivileged namespaces, Landlock folder boundaries, and a seccomp socket filter (plus SELinux policy on AlmaLinux 10), keeping stored provider keys sealed on the host via per-launch proxy tokens.
+- Includes real multi-tab/split host terminals, inline diffs, Git and pull-request workflows, approvals, emergency stop, and a hash-chained Ed25519-signed audit ledger (`olivares audit verify`).
+- Community edition is free open source under `AGPL-3.0-only` with unlimited users and zero mandatory telemetry.
+
+### Links
+- [GitHub](https://github.com/olivaresai/olivares)
+- [Website](https://olivares.ai)
+- [Documentation](https://docs.olivares.ai)
+- [Supported Tools](https://docs.olivares.ai/reference/supported-tools/)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
