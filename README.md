@@ -2283,6 +2283,29 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [OutboundOS](https://github.com/ansh1325/OutboundOS)
+Autonomous $0/mo cold outreach & deliverability OS
+
+<details>
+
+![image](https://raw.githubusercontent.com/ansh1325/OutboundOS/main/static/screenshots/chat-workspace.png)
+
+### Category
+Sales, Business, Automation
+
+### Description
+OutboundOS is an open-source, self-hosted autonomous B2B outbound sales & deliverability agent.
+- Conversational ICP Targeting Strategist (`/chat` web UI & `python chat.py` CLI) with in-UI API key setup
+- Bulk onboarding for 1–100+ domains (Namecheap, Gmail, Outlook, Zoho) with 14-day/28-day warmup ramps
+- Built-in $0 P2P warmup mesh, 2.5-minute IMAP spam rescue & starring, and AI inbound reply closer
+- Live DNS MX & RFC 7505 Null MX bounce shield + 24/7 Oracle Cloud Free Tier (24 GB ARM64) support
+
+### Links
+- [GitHub](https://github.com/ansh1325/OutboundOS)
+
+</details>
+
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
