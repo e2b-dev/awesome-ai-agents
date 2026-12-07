@@ -4348,6 +4348,28 @@ Productivity
 
 </details>
 
+## [IMBA Wallet](https://api-docs.imbawallet.com/agent/guides/mcp)
+Ed25519-signed agent wallets for USDT/TON/BTC, virtual Visa/Mastercard cards, eSIMs and gift cards via REST API & MCP
+
+<details>
+
+### Category
+Finance, Payments, Build-your-own (agent-building frameworks and platforms)
+
+### Description
+- Programmatic wallet and spend infrastructure for AI agents with zero-custody Ed25519 request signing
+- Supports USDT (TRC-20/TON/ERC-20/Arbitrum/Polygon), TON and BTC balances, virtual card issuance, global eSIMs and digital gift cards
+- Includes a free keyless read-only Docs MCP (`https://imbawallet.com/mcp/docs`), Streamable HTTP Spend MCP (`https://imbawallet.com/mcp/spend`), and an open-source MCP server (`IMBAwallet/agent-mcp`)
+- Official MCP Registry (`com.imbawallet/agent`) and Glama.ai listings with full OpenAPI 3.0.3 spec
+
+### Links
+- [Web](https://imbawallet.com/)
+- [Agent API & MCP Docs](https://api-docs.imbawallet.com/agent/guides/mcp)
+- [GitHub (Open-Source MCP Server)](https://github.com/IMBAwallet/agent-mcp)
+- [Glama Directory](https://glama.ai/mcp/servers/IMBAwallet/agent-mcp)
+
+</details>
+
 ## [iMean.AI](https://www.imean.ai/)
 AI personal assistant that automates browser task
 
