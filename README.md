@@ -1192,6 +1192,28 @@ Coding, Multi-agent
 
 </details>
 
+## [Deskfish](https://github.com/0x11c11e/deskfish)
+Computer-use agent with its own sandboxed Linux desktop
+
+<details>
+
+![Image](https://github.com/0x11c11e/deskfish/raw/main/demo/demo-poster.jpg)
+### Category
+General purpose, computer use
+
+### Description
+- Deskfish gives an AI agent a computer of its own: a small sandboxed Linux desktop with a browser and a terminal, running in a Podman or Docker container on your machine.
+- You type a task; the agent looks at the screen, moves the mouse and types, and you watch it work live beside the chat.
+- When it reaches something only a person can do (a login, a card, a CAPTCHA), it stops and hands the desktop to you.
+- Runs as a desktop app, a VS Code extension, or a page in any browser.
+- Works with Claude, Grok, or any OpenAI-compatible model.
+
+### Links
+- [GitHub](https://github.com/0x11c11e/deskfish)
+- [Website](https://deskfish.sh)
+
+</details>
+
 ## [Devika](https://github.com/stitionai/devika)
 Agentic AI Software Engineer
 
