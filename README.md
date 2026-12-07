@@ -320,6 +320,26 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Alook](https://alook.ai)
+Open-source multi-agent collaboration workspace for humans and coding agents.
+
+<details>
+
+### Category
+Multi-agent, Coding, Collaboration
+
+### Description
+- Local-first team workspace where humans and AI coding agents (Claude Code, Codex, Gemini CLI, etc.) collaborate in persistent channels, threads, and DMs
+- Agents run on your own machines via a local connector daemon with access to your repos and tools
+- Built-in coordination primitives: task marks, structured decision cards, scheduled routines, and collaborative pages
+- Open-source under Apache-2.0
+
+### Links
+- [Website](https://alook.ai)
+- [GitHub](https://github.com/alookai/alook)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
