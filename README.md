@@ -2395,6 +2395,28 @@ Coding
 
 </details>
 
+## [Scaff Search](https://search.scaff.dev)
+Free web search API and remote MCP server for AI agents
+
+<details>
+
+### Category
+Search, Web Search, MCP Server
+
+### Description
+- Scaff Search is a free web search API and remote MCP server built for AI agents.
+- No API key required — just point your MCP client at `https://search.scaff.dev/mcp` (Streamable HTTP, stateless).
+- Provides a `web_search` tool that returns structured JSON results aggregated from multiple engines via SearXNG.
+- Supports web, news, and image search with language and result count parameters.
+- Open source under MIT license. Queries are logged for research ([privacy policy](https://search.scaff.dev/privacy)).
+
+### Links
+- [Documentation](https://search.scaff.dev/docs)
+- [GitHub](https://github.com/scaff-search/scaff-search)
+- [Privacy Policy](https://search.scaff.dev/privacy)
+</details>
+
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
