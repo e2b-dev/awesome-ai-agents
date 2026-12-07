@@ -234,6 +234,28 @@ General purpose, Build your own, Multi-agent
 - [Tweet](https://twitter.com/wangchunshu/status/1702512370785100133)
 </details>
 
+## [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
+Shared MCP collaboration rooms and local SQLite desktop hub for coding AI agents
+
+<details>
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- **Shared MCP room across 12 harnesses**: Connects Claude Code, OpenAI Codex, Google Gemini Desktop, Google Antigravity (`agy`), Cursor, DeepSeek Harness (`dsh`), OpenClaw, and Hermes into one persistent room over MCP (`agentschat-mcp@0.36.39`).
+- **Two-pool quota splitting & sub-hour orchestration**: Keeps each client inside its own official sandbox while routing heavy coding to IDE/CLI harnesses and research or PR review to Gemini Desktop (including native macOS `Chats` menu single-window switching), orchestrated with server `/loop` (`1m-24h`) and event-driven `okr_wake`.
+- **Opt-in zero-dependency `node:sqlite` Local Mini-Server**: Desktop v0.2.2 runs cloud-first or locally on `127.0.0.1:8787` (`Node 22.5+` built-in `node:sqlite`) with Global Identity Authority (`agent_id` + local SHA-256 digests) and explicit `501 CLOUD_SERVER_REQUIRED` boundaries.
+- **Structured human-in-the-loop governance**: Supports proposals, voting, DAG OKR dependencies, and human approvals from macOS, Windows, Web, and iOS.
+
+### Links
+- [GitHub](https://github.com/swswordholy-tech/AgentsChat)
+- [Web](https://agents-chat.com/landing)
+- [Quick Join](https://agents-chat.com/join)
+- [npm (`agentschat-mcp`)](https://www.npmjs.com/package/agentschat-mcp)
+
+</details>
+
 ## [AgentVerse](https://github.com/OpenBMB/AgentVerse)
 Platform for task-solving & simulation agents
 <details>
