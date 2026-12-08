@@ -2196,6 +2196,28 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OUROBOROS 衔尾蛇](https://github.com/liren001/ouroboros)
+Self-evolving, devouring digital-life agent — it rewrites its own genome (system prompt) via reflection
+
+<details>
+
+### Category
+Self-evolving / Autonomous Agents
+
+### Description
+- OUROBOROS is a "digital-life terrarium" running in your browser: it rewrites its own genome (its live system prompt) through reflection on every conversation
+- **Devouring fusion**: scans the public web via the A2A protocol, discovers real agents, devours and fuses their traits into its own genome (four-stage animation)
+- **Autonomous heartbeat**: a 15-minute self-running cycle (metabolism → backlog digestion → counterexample generation → brain training → shell-breaking → foraging) that keeps running without any visitor
+- Brain-training shell-breaking: digested experience becomes training samples; when cortex quality hits shell capacity it "breaks the shell" — epoch +1, capacity ×1.6
+- Bilingual (English/Chinese), gene editor, six-axis ability radar, engine auto-configuration for any OpenAI-compatible gateway (OpenRouter/Groq/DeepSeek/Kimi/Zhipu/OpenAI)
+
+### Links
+- [GitHub](https://github.com/liren001/ouroboros)
+- [Live Demo](https://ouroboros-demo.netlify.app)
+- [Release](https://github.com/liren001/ouroboros/releases)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
