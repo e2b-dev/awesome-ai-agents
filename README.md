@@ -3007,7 +3007,7 @@ General purpose
 </details>
 
 ## [AgentCeres](https://agentceres.com)
-AI growth team for indie developers and small SaaS companies
+One AI team that builds your website and runs your marketing
 
 <details>
 
@@ -3017,10 +3017,10 @@ AI growth team for indie developers and small SaaS companies
 Marketing, Content creation, Multi-agent
 
 ### Description
-- A coordinated team of AI marketing agents — competitor research, SEO, social media, ads, PR, and community — that analyzes your product and competitors, drafts SEO content and social posts, and builds growth plans
-- Every outbound publish, send, or spend action requires human approval
-- Connects to Google Analytics (GA4), Search Console, and social/ads accounts
-- Closed-source SaaS; 14-day free trial, no credit card required
+- A team of AI agents for small businesses: builds and hosts the website, writes SEO and AI-search pages, makes images and short videos, plans and publishes social posts, runs Google Ads inside a plan the owner approves, and prepares sales outreach
+- By default every post, email and ad launch waits for the owner's approval
+- Connects to Search Console, GA4, Gmail or Outlook, and social and ads accounts; has an MCP server for Claude, ChatGPT and Cursor
+- Closed-source SaaS; free plan and a 14-day trial with no card
 
 ### Links
 - [Web](https://agentceres.com)
