@@ -1,3 +1,12 @@
+## [BankRelay](https://bankrelay.io/?utm_source=e2b_awesome_ai_agents&utm_medium=github&utm_campaign=first10_v1)
+### Category
+Finance / Open Banking / MCP
+### Description
+Read-only European Open Banking MCP server and open-source sandbox (`bankrelay-mcp-sandbox`) for connecting AI agents to structured bank balances, transactions, and cash-flow analytics across 2,500+ EU/UK banks.
+### Links
+- [Website](https://bankrelay.io/?utm_source=e2b_awesome_ai_agents&utm_medium=github&utm_campaign=first10_v1)
+- [GitHub](https://github.com/bankrelay/bankrelay-mcp-sandbox)
+
 <!--
 TBD:
 - Add to visual:
