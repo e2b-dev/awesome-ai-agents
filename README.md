@@ -2993,6 +2993,29 @@ General purpose
 
 </details>
 
+## [AgentDo](https://ad9.ai/en/?utm_source=awesome-ai-agents)
+Native Rust desktop AI workspace for setting up, repairing & auditing 22 local AI tools
+
+<details>
+
+![image](https://ad9.ai/static/shots/right-deck-en.png)
+
+### Category
+Coding, Productivity, Local AI, Developer tools, Supports open-source models
+
+### Description
+- Native Rust desktop AI workspace for Windows 10/11 and macOS (Apple Silicon & Intel Universal2) with a `$0` forever free local BYOK core.
+- AI-Native side-by-side Context Deck (`⌘+.` macOS / `Ctrl+Shift+.` Windows) with version-aware knowledge cards, 5-stage live local ops, and 1-second SHA-256 config rollback.
+- 1-click setup, repair, and token-saving optimization for 22 local AI tools including Claude Code, Codex CLI, OpenClaw, Cherry Studio, SillyTavern, Cursor, Aider, and Ollama.
+- Includes 96 offline diagnostic playbooks, 3-layer CJK IME-safe send guards, and 100% offline AI Coding Wrapped local log auditing.
+
+### Links
+- [Website](https://ad9.ai/en/?utm_source=awesome-ai-agents)
+- [GitHub Releases & Blueprints](https://github.com/ad9aio/AgentDo)
+- [2026 Offline AI Coding Wrapped](https://ad9.ai/en/wrapped?utm_source=awesome-ai-agents)
+
+</details>
+
 ## [AGENTS.inc](https://www.agents.inc/)
 Agents for company/regulations, search&monitoring
 
