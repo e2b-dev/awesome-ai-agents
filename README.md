@@ -5117,8 +5117,8 @@ Productivity, Content creation
 
 </details>
 
-## [Sahkarmi](https://sahkarmi.site/)
-Open-source desktop AI coworkers for your computer with human-in-the-loop approvals
+## [Sahkarmi 0.38.0](https://github.com/ganguydhrubo/Sahkarmi/releases/tag/v0.38.0)
+Free Windows desktop release with local AI coworkers and an instruction-based approval workflow
 
 <details>
 
@@ -5126,15 +5126,15 @@ Open-source desktop AI coworkers for your computer with human-in-the-loop approv
 Autonomous, Coding, Productivity, Desktop
 
 ### Description
-Sahkarmi is an open-source team workspace where autonomous AI coworkers run directly on your machine with built-in human verification for all terminal, file, and browser actions.
-- Local execution with human-in-the-loop permission checkpoints
+Sahkarmi 0.38.0 is an earlier Windows desktop release for running a team of AI coworkers on your computer.
+- Local coworkers with an instruction-based workflow for requesting approval before payments, customer messages, and publishing
 - Multi-agent collaboration across long-running developer tasks
 - Desktop client with browser takeover and approval modals
-- Open-source under Apache-2.0 license
+- Version 0.38.0 was released under Apache-2.0
 
 ### Links
 - [Web](https://sahkarmi.site/)
-- [GitHub](https://github.com/ganguydhrubo/sahakarmi)
+- [Windows release](https://github.com/ganguydhrubo/Sahkarmi/releases/tag/v0.38.0)
 - [Founder LinkedIn](https://www.linkedin.com/in/dhrubojyoti-gangopadhyay)
 - [Product Hunt](https://www.producthunt.com/products/sahkarmi)
 
