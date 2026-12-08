@@ -5104,6 +5104,29 @@ Productivity, Content creation
 
 </details>
 
+## [Sahkarmi 0.38.0](https://github.com/ganguydhrubo/Sahkarmi/releases/tag/v0.38.0)
+Free Windows desktop release with local AI coworkers and an instruction-based approval workflow
+
+<details>
+
+### Category
+Autonomous, Coding, Productivity, Desktop
+
+### Description
+Sahkarmi 0.38.0 is an earlier Windows desktop release for running a team of AI coworkers on your computer.
+- Local coworkers with an instruction-based workflow for requesting approval before payments, customer messages, and publishing
+- Multi-agent collaboration across long-running developer tasks
+- Desktop client with browser takeover and approval modals
+- Version 0.38.0 was released under Apache-2.0
+
+### Links
+- [Web](https://sahkarmi.site/)
+- [Windows release](https://github.com/ganguydhrubo/Sahkarmi/releases/tag/v0.38.0)
+- [Founder LinkedIn](https://www.linkedin.com/in/dhrubojyoti-gangopadhyay)
+- [Product Hunt](https://www.producthunt.com/products/sahkarmi)
+
+</details>
+
 ## [Second](https://www.second.dev/)
 Automated migrations and upgrades for your code
 
