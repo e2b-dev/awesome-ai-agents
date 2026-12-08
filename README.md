@@ -2993,6 +2993,27 @@ General purpose
 
 </details>
 
+## [AgentCeres](https://agentceres.com)
+One AI team that builds your website and runs your marketing
+
+<details>
+
+![image](https://agentceres.com/apple-icon.png)
+
+### Category
+Marketing, Content creation, Multi-agent
+
+### Description
+- A team of AI agents for small businesses: builds and hosts the website, writes SEO and AI-search pages, makes images and short videos, plans and publishes social posts, runs Google Ads inside a plan the owner approves, and prepares sales outreach
+- By default every post, email and ad launch waits for the owner's approval
+- Connects to Search Console, GA4, Gmail or Outlook, and social and ads accounts; has an MCP server for Claude, ChatGPT and Cursor
+- Closed-source SaaS; free plan and a 14-day trial with no card
+
+### Links
+- [Web](https://agentceres.com)
+
+</details>
+
 ## [AGENTS.inc](https://www.agents.inc/)
 Agents for company/regulations, search&monitoring
 
