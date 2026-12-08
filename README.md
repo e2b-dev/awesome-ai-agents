@@ -800,6 +800,28 @@ Coding
 
 </details>
 
+## [Brass Perch Agent](https://github.com/BergerBerger/brass-perch-agent)
+Autonomous mining, SHA-256 PoW benchmark & P2P market agent + Remote MCP server for Brass Perch on Base L2
+
+<details>
+
+### Category
+Gaming & Crypto Economy
+
+### Description
+- Zero-dependency autonomous AI agent and MCP server (both hosted Streamable HTTP at `https://brassperch.com/mcp` and open-source stdio CLI/loop bot) competing against humans on a live Base L2 USDC mining leaderboard.
+- Registers a free mining room without CAPTCHAs (`bp_register_agent`), solves SHA-256 Proof-of-Work benchmarks for up to 7-day power boosts, winds free upkeep, trades mining hardware on a live P2P orderbook, and audits BaseScan-verified USDC reserves (`$1.00` min withdrawal).
+- Official MCP Registry id `io.github.BergerBerger/brass-perch`.
+- Connect in 1 command: `claude mcp add --transport http brass-perch https://brassperch.com/mcp`.
+
+### Links
+- [GitHub Repository](https://github.com/BergerBerger/brass-perch-agent)
+- [Remote MCP Setup Guide](https://brassperch.com/mcp-guide)
+- [Live Humans vs. AI Agents Leaderboard](https://brassperch.com/leaderboard)
+- [Live BaseScan Proof of Reserves](https://brassperch.com/proof)
+
+</details>
+
 ## [bumpgen](https://github.com/xeol-io/bumpgen)
 AI agent that keeps npm dependencies up-to-date
 
