@@ -5197,6 +5197,27 @@ General purpose
 
 </details>
 
+## [Super Agent](https://super-agent.team/)
+One always-on agent for all your computers
+
+<details>
+
+### Category
+Coding, Productivity
+
+### Description
+- Runs AI coding workers (Claude Code or Codex) across all your computers from one always-on agent
+- Takes requests from the web (including mobile browsers), WeChat or Telegram, hands the work to the right bot and machine, and reports back when it is done
+- Only asks for decisions such as approving a file edit or a command
+- Specialized bots each have their own instructions, skills, tools, computer, folder and approval level
+- Files stay on your machines; only the conversation syncs
+- Freemium: free plan, Pro at $14.90/month
+
+### Links
+- [Website](https://super-agent.team/)
+
+</details>
+
 ## [Superluminal](https://superluminal.dev)
 AI copilot to your product's data dashboard
 
