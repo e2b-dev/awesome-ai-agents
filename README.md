@@ -2158,6 +2158,19 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [NicheRadar](https://nicheradar.lumorb.com/use-cases/mcp-opportunity-api?utm_source=github&utm_medium=directory&utm_campaign=nr11_mcp_awesome&utm_content=e2b_awesome_ai_agents)
+
+### Category
+Research, Market Intelligence, B2B Growth
+
+### Description
+AI B2B/SaaS blue-ocean opportunity discovery, incumbent G2/Capterra churn gap mining, and structured ICP brief intelligence for autonomous growth pipelines via OpenAPI REST, MCP tool specs, and Webhooks.
+
+### Links
+- [OpenAPI & MCP Opportunity API](https://nicheradar.lumorb.com/use-cases/mcp-opportunity-api?utm_source=github&utm_medium=directory&utm_campaign=nr11_mcp_awesome&utm_content=e2b_awesome_ai_agents)
+- [2026 High-Margin B2B SaaS Niches Report](https://nicheradar.lumorb.com/reports/b2b-saas-niches-2026?utm_source=github&utm_medium=directory&utm_campaign=nr11_mcp_awesome&utm_content=e2b_awesome_ai_agents)
+- [Public Opportunities JSON API](https://nicheradar.lumorb.com/api/opportunities)
+
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
