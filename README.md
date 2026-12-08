@@ -2183,6 +2183,28 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OfferBuddy](https://github.com/nickhuuu/OfferBuddy)
+AI technical interview coach powered by Multi-Agent, GraphRAG, and MCP
+<details>
+
+![Image](https://github.com/nickhuuu/OfferBuddy/raw/main/assets/readme/banner.jpg)
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- **Multi-agent interview orchestration**: Coordinates specialized Router/Planner, Interviewer, Follow-up, Evaluator, and Reporter roles behind an explicit state machine with deterministic output guardrails, turn budgets, and Redis/file checkpoint recovery.
+- **Resume-driven deep dives with GraphRAG**: Dual-path bounded BFS retrieval over SHA-256 verified Metadata Graph and Scene Graph snapshots (23,013 questions, 263 knowledge points, 56 business scenes), paired with a Trace Graph that records reusable follow-up probes across sessions.
+- **Live coding judge**: Built-in Monaco editor supporting Python, Java, C++, and Go with randomized differential testing against reference solutions inside an isolated Docker sandbox.
+- **Real-interview recording review via MCP**: Supports live browser recording, audio upload, transcript paste, and Streamable HTTP MCP import (e.g., DingTalk Flash Notes / QwenNote) to produce structured five-dimension reports and exportable Word/PDF summaries.
+- **Zero-setup interactive web demo**: Try the full workspace, interview setup, multi-stage follow-up flow, coding editor, and review reports directly in the browser at [nickhuuu.github.io/OfferBuddy](https://nickhuuu.github.io/OfferBuddy/) before self-hosting with Docker.
+
+### Links
+- [GitHub](https://github.com/nickhuuu/OfferBuddy)
+- [Live Demo](https://nickhuuu.github.io/OfferBuddy/)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
