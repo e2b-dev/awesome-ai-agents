@@ -2183,6 +2183,28 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [nib](https://github.com/getnib/nib)
+Minimal single-file Rust agent harness: one bash tool, model-editable transcript, cost meter, and self-modifying multi-agent swarms.
+<details>
+
+ ![image](https://getnib.github.io/nib/og-card.png)
+
+### Category
+Coding, CLI, Multi-agent, Open-source
+
+### Description
+- **Minimal kernel:** One Rust source file with 3 direct dependencies (`serde_json`, `ureq`, `libc`), zero async runtime, and zero provider SDKs.
+- **One `bash` tool & editable memory:** Gives the model a single shell tool (`timeout_s`, `background`) and lets it edit `.nib/agents/<name>/transcript.json` directly on disk between or during turns.
+- **Self-editable multi-agent scaffold:** Ships `.nib/bin/{run,msg,ls,tail,stop}` as shell scripts wrapping `nib _run`, so agents can rewrite how peers spawn (e.g. per-worker git worktrees or Docker containers) without recompiling.
+- **Zero-config providers:** Auto-detects `ANTHROPIC_API_KEY` (native `/v1/messages`), `OPENAI_API_KEY`, `OPENROUTER_API_KEY`, `DEEPSEEK_API_KEY`, `GEMINI_API_KEY`, and local Ollama/vLLM endpoints.
+
+### Links
+- [GitHub](https://github.com/getnib/nib)
+- [Website](https://getnib.github.io/nib/)
+- [X (@0xcindersec)](https://x.com/0xcindersec)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
