@@ -2283,6 +2283,29 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [OursMeme](https://ours.meme/en/agent)
+Non-custodial AI trading agent toolkit and hosted MCP servers for perpetual futures on BNB Chain (Testnet)
+
+<details>
+
+### Category
+Finance, Trading, Crypto, Tool for agents
+
+### Description
+OursMeme provides open-source Agent Skills and two hosted Streamable HTTP MCP servers that let autonomous AI agents query live perpetual futures markets and execute trades on BNB Chain without holding raw private keys.
+- 48-tool remote MCP server (`https://devapi.ours.meme/api/mcp`) covering BTC, ETH, and 24/7 Pyth Gold perpetuals with selectable 0-Fee Mode or 0.02% OI-balanced Low-Fee Mode.
+- 50-tool Binance Agentic Wallet MCP server (`https://devapi.ours.meme/api/baw/mcp`) using bounded session delegation so raw keys never touch agent runtimes.
+- Currently live on BNB Chain Testnet (chainId 97).
+
+### Links
+- [Web](https://ours.meme/en/agent)
+- [GitHub (MCP Bridge)](https://github.com/muranwirebaugh-cmyk/ours-mcp)
+- [GitHub (Agent Skills)](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills)
+- [Agent Docs](https://ours.meme/agent.md)
+- [X (Twitter)](https://x.com/OursPerp)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
