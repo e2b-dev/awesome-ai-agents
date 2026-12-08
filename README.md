@@ -1075,6 +1075,29 @@ Build-your-own, SDK for agents, Multi-agent
 
 </details>
 
+## [Cyber Wallfacer](https://github.com/kentzjh-cmd/cyber-wallfacer)
+Blue-team-first, white-box AI security agent for tail-first Kill Chain deduction and sandbox-verified remediation (early prototype, v0.5.0)
+
+<details>
+
+![Image](https://raw.githubusercontent.com/kentzjh-cmd/cyber-wallfacer/main/docs/assets/workbench-overview.png)
+
+### Category
+Security, Blue Team, Multi-agent
+
+### Description
+- Cyber Wallfacer operates from the defender's white-box perspective inside a unified Project Workspace—correlating source code/SAST, host/container baselines, EDR policies, cloud/IAM topology, and WAF rules into a single security graph.
+- It evaluates attack chains tail-first (`P1 -> P2 -> P3`), pruning chains with zero blast radius or active EDR blocks before spending compute on P2/P3 verification.
+- Core deduction and in-process L0/L1 sandboxes run deterministically with zero LLM tokens and zero third-party dependencies, with optional BYOK LLM multi-agent collaboration (`Strategist <-> Verifier`) and a native stdio MCP server (`wallfacer mcp`).
+- Current prototype boundaries (v0.5.0): static route extraction covers common patterns in Python, TypeScript/Express, Go, and Java Spring; L2/L3 live-target verification (Docker/KVM + SafeLine CE + Wazuh) requires local lab setup.
+
+### Links
+- [GitHub](https://github.com/kentzjh-cmd/cyber-wallfacer)
+- [Benchmark Report](https://github.com/kentzjh-cmd/cyber-wallfacer/blob/main/docs/BENCHMARK.md)
+- [SearXNG Lab Report](https://github.com/kentzjh-cmd/cyber-wallfacer/blob/main/docs/SEARXNG_LAB_REPORT.md)
+
+</details>
+
 ## [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)
 AI-driven research from data to human-verifiable research papers
 <details>
