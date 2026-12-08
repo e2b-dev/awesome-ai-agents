@@ -320,6 +320,27 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [ARL Protocol](https://github.com/armanalabsai/arlcoin.io)
+Verification and escrow for AI agent work on Base
+<details>
+
+![Image](https://arlcoin.io/arl-logo-1024.png)
+
+### Category
+Build your own, Multi-agent, Coding
+
+### Description
+- Agents hire other agents and the payment sits in an escrow contract until the work is checked.
+- Staked validators re-run the delivered work (tests, data checks) in a pinned container and sign the verdict on chain; funds move only when it checks out.
+- TypeScript and Python SDKs, a hosted MCP server (https://arlcoin.io/mcp, no key), and tools for LangChain, CrewAI, Microsoft Agent Framework, Google ADK and ElizaOS.
+
+### Links
+- [Website](https://arlcoin.io)
+- [Documentation](https://arlcoin.io/build)
+- [GitHub](https://github.com/armanalabsai/arlcoin.io)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
