@@ -4630,6 +4630,29 @@ Productivity
 - 
 </details>
 
+## [Lusor](https://lusor.ai/)
+AI agents that use real apps on your own iPhone or Android, or on a Lusor Phone in the cloud
+
+<details>
+
+![image](https://raw.githubusercontent.com/lusor-ai/lusor/main/.github/assets/lusor-hero.svg)
+
+### Category
+General purpose, Productivity
+
+### Description
+- Give an agent a task in plain language. It opens the apps, taps, types and swipes, asks you when it needs you, and reports back with a recording of every step
+- Use it from Claude, ChatGPT, Cursor, Codex, Grok, Hermes or Pi through the Lusor MCP server, or from code with the Lusor API and `@lusor/sdk`
+- Read app pages as Markdown or JSON with scrape, map and crawl
+
+### Links
+- [Web](https://lusor.ai/)
+- [Docs](https://docs.lusor.ai/)
+- [GitHub](https://github.com/lusor-ai/lusor)
+- [X](https://x.com/lusor_ai)
+
+</details>
+
 ## [Lutra AI](https://lutra.ai/)
 Platform for creating AI workflows and apps
 <details>
