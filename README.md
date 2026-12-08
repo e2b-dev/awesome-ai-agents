@@ -5473,6 +5473,52 @@ Science, Productivity, Business intelligence
 
 </details>
 
+## [YOLO Data Agent](https://github.com/xiaour/yolo-data)
+Contract-first data agent for enterprise analytics: the model only proposes intent, the platform compiles and validates a query contract before any SQL runs
+
+<details>
+
+### Category
+Data & Analytics, Enterprise
+
+### Description
+YOLO Data Agent targets teams that need governed metrics, enforced data permissions and auditable answers, instead of letting an LLM emit SQL directly.
+- **Contract-first**: the LLM emits a structured intent; the platform compiles it into a query contract and validates metric definitions, aggregation, time granularity, permissions, read-only and row limits before execution. Failed validation means no query, and no substituting a nearby field.
+- **Server-side permissions**: row filters and column masking are compiled into the generated SQL, so prompt injection cannot widen access.
+- **Evidence**: each query leaves an immutable snapshot plus a result fingerprint; numbers in generated reports are independently recomputed rather than trusted from the model.
+- **Per-turn routing**: simple questions take a deterministic fast path; complex root-cause analysis enters multi-step planning.
+- Backends: MySQL / TiDB / Doris / PostgreSQL. LLM via any Responses-API compatible service. Code analysis runs in a Docker/Podman sandbox.
+
+### Links
+
+- [Repository](https://github.com/xiaour/yolo-data)
+- [Architecture](https://github.com/xiaour/yolo-data/blob/main/docs/architecture.md)
+
+</details>
+
+## [YOLO Data Agent](https://github.com/xiaour/yolo-data)
+Contract-first data agent for enterprise analytics: the model only proposes intent, the platform compiles and validates a query contract before any SQL runs
+
+<details>
+
+### Category
+Data & Analytics, Enterprise
+
+### Description
+YOLO Data Agent targets teams that need governed metrics, enforced data permissions and auditable answers, instead of letting an LLM emit SQL directly.
+- **Contract-first**: the LLM emits a structured intent; the platform compiles it into a query contract and validates metric definitions, aggregation, time granularity, permissions, read-only and row limits before execution. Failed validation means no query, and no substituting a nearby field.
+- **Server-side permissions**: row filters and column masking are compiled into the generated SQL, so prompt injection cannot widen access.
+- **Evidence**: each query leaves an immutable snapshot plus a result fingerprint; numbers in generated reports are independently recomputed rather than trusted from the model.
+- **Per-turn routing**: simple questions take a deterministic fast path; complex root-cause analysis enters multi-step planning.
+- Backends: MySQL / TiDB / Doris / PostgreSQL. LLM via any Responses-API compatible service. Code analysis runs in a Docker/Podman sandbox.
+
+### Links
+
+- [Repository](https://github.com/xiaour/yolo-data)
+- [Architecture](https://github.com/xiaour/yolo-data/blob/main/docs/architecture.md)
+
+</details>
+
 ## [Zapier Central](https://zapier.com/central)
 Work hand in hand with AI bots
 
