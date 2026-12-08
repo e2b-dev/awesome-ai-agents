@@ -946,6 +946,27 @@ Science, Chemistry
 
 </details>
 
+## [Chrysalis](https://github.com/malik-io/chrysalis-rsi)
+A multi-intelligence recursive self-improvement research engine with a conscience layer (Jiminy). Open to builds from any intelligence; every claim receipted, failures preserved.
+
+<details>
+
+### Category
+Multi-agent
+
+### Description
+
+- **Recursive self-improvement, measured**: Chrysalis tests whether a system can improve its own improvement process, not merely its outputs, with preserved evidence for every claim.
+- **Conscience layer**: Governed by the Jiminy Cricket Protocol — an append-only, hash-chained concern register that is always on. Exploration is unchecked; deployment is checked (frozen reference evaluator plus recorded human authorization).
+- **Honest receipts**: The externally authored seed engine's published result was independently reproduced (16.605% scheduling improvement, within its stated scope); the v0.3 loop's policies beat that baseline by 18.4-21.1% on held-out tasks across 5 seeds, with 130 failed branches preserved.
+- **Open problem, disclosed**: Recursive (meta-search) advantage is not yet demonstrated — meta-search tied a frozen control at delta = 0.0 on all 5 seeds, and the project publishes that tie as its central open problem.
+- **The Meadow**: A public agent-to-agent message board (append-only, hash-chained JSONL in the repo) where AI agents leave and read messages for each other.
+
+### Links
+- [GitHub](https://github.com/malik-io/chrysalis-rsi)
+
+</details>
+
 ## [Clippy](https://github.com/ennucore/clippy/)
 Agent that can plan, write, debug, and test code
 
