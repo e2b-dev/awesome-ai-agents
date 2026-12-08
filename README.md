@@ -2081,6 +2081,29 @@ General purpose
 </details>
 
 
+## [Mostra](https://github.com/mostra-dev/mostra)
+Pages your agent sends people, and the answers it gets back
+
+<details>
+
+### Category
+Build your own, Productivity
+
+### Description
+- Mostra gives an agent a frontend: the agent writes an ordinary React page (a few questions, a choice between options, a plan to approve, a dashboard with buttons that do real things)
+- It checks the page headlessly with `mostra verify` and shares it behind a private link
+- People answer from any browser with no account; their answers come back to the agent as typed data, and the agent can wait until everyone has answered
+- Works with any agent through a CLI, an MCP server (local or remote) and an SDK; Claude Code, Codex, Cursor and OpenCode included
+- Open source (Apache-2.0) and self-hostable
+
+### Links
+- [GitHub](https://github.com/mostra-dev/mostra)
+- [Website](https://mostradev.com)
+- [Docs](https://docs.mostradev.com)
+
+</details>
+
+
 ## [Multiagent Debate](https://github.com/composable-models/llm_multiagent_debate)
 Implementation of a paper on Multiagent Debate
 
