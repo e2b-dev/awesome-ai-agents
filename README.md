@@ -320,6 +320,26 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [AURA Studio](https://github.com/pandarey0130-lab/aura-3d-studio)
+6-Agent autonomous 3D clay & 4D World-Model synthetic data factory for Blender 5.2 (with zero-dependency STDIO MCP server & VLM visual self-healing)
+
+<details>
+
+![Image](https://raw.githubusercontent.com/pandarey0130-lab/aura-3d-studio/main/docs/showcase_hero_banner.jpg)
+
+### Category
+Multi-agent, 3D & Video, Synthetic Data
+
+### Description
+- **6 Specialized Multimodal Agents**: Director Planner, Copyright Compliance Scout, Blender 5.2 Scene-Coder, Multi-Channel 4D Renderer, VLM Visual Critic (with autonomous code self-healing), and Bilingual World-Model Annotator.
+- **0-Frame-Synced 6-Channel Output**: Renders photoreal PBR Target, Fine Matte Clay (LOD2), Coarse OBB Clay (LOD0), Metric Depth, World-Space Normal, and 9:16 QA HUD plus OpenGL/OpenCV 4D camera & object trajectories.
+- **MCP Native + Local Studio**: Ships with a zero-dependency Python STDIO MCP server (8 tools) and an Apple-style local visual review console.
+
+### Links
+- [GitHub](https://github.com/pandarey0130-lab/aura-3d-studio)
+- [Release v1.0.0](https://github.com/pandarey0130-lab/aura-3d-studio/releases/tag/v1.0.0)
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
