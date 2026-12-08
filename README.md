@@ -1147,6 +1147,28 @@ Build-your-own
 
 </details>
 
+## [Delivery Agent](https://github.com/mahmoudsegni/delivery-agent)
+AI delivery manager for on-prem Azure DevOps teams
+
+<details>
+
+### Category
+Productivity
+
+### Description
+
+- **Human-approval gate**: the agent proposes, a human approves, the tracker stays the source of truth — nothing executes without a decision.
+- **Sprint drafting**: groups the synced backlog into coherent, capacity-checked sprint proposals with rationale.
+- **Async standups over Telegram**: the bot asks, devs answer in chat, digests land in the team channel.
+- **Blocker & risk detection**: cross-references task state, history, and standup answers to flag slipping work before it slips.
+- **Release readiness scoring**: a confidence model over live task state, not replayed history.
+- **Review-aging metric**: median decision wait for agent vs human proposals, measured on its own decision queue.
+
+### Links
+- [GitHub](https://github.com/mahmoudsegni/delivery-agent)
+
+</details>
+
 ## [DemoGPT](https://github.com/melih-unsal/DemoGPT)
 Generates demo of a new app (of any purpose)
 
