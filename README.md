@@ -2183,6 +2183,26 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OLEG x402 Audit Tools](https://github.com/foredstudio/oleg-x402-tools)
+Pay-per-call security, verification & supply-chain audit APIs and remote MCP server for autonomous AI agents (x402 Base USDC).
+
+<details>
+
+### Category
+Security, Developer tools, MCP, Agentic payments
+
+### Description
+- Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) exposing 81 tools (41 paid x402 Base USDC endpoints + 40 free limited-input preview tools) with zero API keys or subscriptions required.
+- Single-call deterministic audits for DNS/TLS, HTTP security headers, X.509 certificates, OpenAPI linting, RDAP domain metadata, email anti-spoofing (SPF/DKIM/DMARC), and npm/PyPI/GitHub supply-chain trust scoring.
+- Supports x402 v2 machine-to-machine micropayments on Base Mainnet (`eip155:8453`, USDC) and pairs with 24h human-verified express technical audits at [fored.id/audit](https://fored.id/audit).
+
+### Links
+- [Live x402 Catalog](https://x402.fored.id/.well-known/x402)
+- [GitHub](https://github.com/foredstudio/oleg-x402-tools)
+- [Express Technical Audit](https://fored.id/audit)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
