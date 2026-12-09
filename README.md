@@ -3538,7 +3538,7 @@ AI job search agent & workspace (resumes, job matching, tracking, and automated 
 Productivity, Career, Job Search
 
 ### Description
-- AI-powered job search workspace with an autonomous Auto Apply pipeline, ATS-tailored resume & cover letter builders, job matching with fit scoring, application tracking, dedicated job-search inbox, and a remote MCP server ().
+- AI-powered job search workspace with an autonomous Auto Apply pipeline, ATS-tailored resume & cover letter builders, job matching with fit scoring, application tracking, dedicated job-search inbox, and a remote MCP server (`https://mcp.careerboom.ai`).
 
 ### Links
 - [Web](https://careerboom.ai/)
