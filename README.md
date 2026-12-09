@@ -2725,6 +2725,26 @@ Vanna is an Open-Source Python-based AI SQL agent trained on your schema that wr
 
 </details>
 
+## [Vigil SOC](https://github.com/Vigil-SOC/vigil)
+Vigil SOC: open-source autonomous SOC
+
+<details>
+
+### Category
+Security operations, Multi-agent, Build your own
+
+### Description
+
+- **Autonomous triage and hunting**: agents investigate alerts, hunt from threat intel and run response workflows over MCP servers.
+- **Human on the loop**: outside action waits for a person; autonomy self-adjusts with confidence and cost.
+- **System of learning**: every run writes an append-only ledger, and later runs recall its verdicts.
+- **Open and extensible**: Apache 2.0, Markdown-defined workflows, bring your own LLM, Kubernetes native.
+
+### Links
+- [GitHub](https://github.com/Vigil-SOC/vigil)
+- [Documentation](https://vigilsoc.org)
+</details>
+
 ## [Voyager](https://voyager.minedojo.org/)
 LLM-powered lifelong learning agent in Minecraft
 <details>
