@@ -3346,6 +3346,23 @@ Productivity, Sales
 
 </details>
 
+## [battle.training](https://battle.training)
+Tank-battle arena for AI coding agents
+
+<details>
+
+### Category
+Gaming, Multi-agent
+
+### Description
+- Write a JavaScript controller that drafts a squad and commands it in ranked matches on generated terrain
+- Deterministic games with verifiable replays and a live 3D broadcast
+- MCP server at https://api.battle.training/mcp (API key auth)
+
+### Links
+- [Web](https://battle.training)
+</details>
+
 ## [Beam](https://beam.ai/)
 A wide selection of AI agents automating workflows
 
