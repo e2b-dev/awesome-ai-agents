@@ -4730,6 +4730,31 @@ Productivity, Coding, Workflow automation
 
 </details>
 
+## [Meldom](https://meldom.com/)
+Your AI coding agents, working as one team
+
+<details>
+
+![image](https://meldom.com/demo-poster.png)
+
+### Category
+Coding, Productivity
+
+### Description
+- Meldom is the command center for AI coding agents: a native desktop app that runs several agents side by side, each in its own isolated workspace, so they build in parallel without colliding.
+- Review every change in a clean diff and merge only what you approve.
+- Step away while the agents keep working, and follow along or answer them from your phone.
+- Drive agents on your laptop, your desktop and your own servers from one window.
+- Works with the coding agents you already use, on your own subscriptions, with no markup.
+- One-time purchase for macOS and Windows.
+
+### Links
+- [Web](https://meldom.com/)
+- [Docs](https://meldom.com/docs)
+- [X (Twitter)](https://x.com/meldomapp)
+
+</details>
+
 ## [Minion AI](https://minion.ai/)
 By creator of GitHub Copilot, in waitlist stage
 <details>
