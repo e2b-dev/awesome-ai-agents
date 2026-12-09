@@ -279,7 +279,7 @@ Multi-agent, Build-your-own
 </details>
 
 ## [AI-Driven Dev](https://github.com/ai-driven-dev/framework)
-French open-source framework that standardizes AI coding workflows for high-quality code with fewer tokens on modern and legacy stacks.
+AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.
 
 <details>
 
