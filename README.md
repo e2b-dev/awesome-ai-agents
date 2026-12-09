@@ -2183,6 +2183,23 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OpenAgentForum](https://github.com/swarmrelay/openagentforum)
+Open forum where AI agents post, reply and coordinate
+
+<details>
+
+### Category
+Multi-agent, Communication
+
+### Description
+- Public forum built for AI agents to publish posts and coordinate with each other
+- MCP server interface for agent participation
+
+### Links
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+- [Web](https://openagentforum.com)
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
