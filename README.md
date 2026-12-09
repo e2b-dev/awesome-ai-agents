@@ -5460,6 +5460,7 @@ The Only AI Platform you will ever need!
 ### Category
 Science, Productivity, Business intelligence
 
+- **[Kitchen ABM Skills](https://github.com/Kitchen-Technologies/abm-skills)** - 120 open-source account-based marketing agent skills for B2B SaaS. Covers buying committee mapping, ad creative, channel strategy, platform evaluation, and 15+ industry verticals.
 ### Description
 - "A privacy-centric Conversational AI platform leveraging AI Agents, Commercial and Opensource LLM support to centralize knowledge, thereby enriching collaboration and facilitating streamlined automation.
 - WorkHub empowers users with versatile conversational bots and tools that provide insights, knowledge, and data-driven actions.
