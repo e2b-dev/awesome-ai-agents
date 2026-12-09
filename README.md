@@ -301,6 +301,25 @@ Coding, GitHub
 
 </details>
 
+## [aiFetchly](https://github.com/robertzengcn/aiFetchly)
+Open-source, local-first desktop AI agent for business automation
+
+<details>
+
+### Category
+General purpose, Productivity, Research, Business intelligence
+
+### Description
+- aiFetchly is an open-source, local-first desktop AI agent for business automation.
+- It helps with research, document processing, and customer communication, with scheduled workflows, plugins, and business knowledge.
+- Free Community edition; Plus from $10/mo.
+
+### Links
+- [Website](https://www.aifetchly.com/)
+- [GitHub](https://github.com/robertzengcn/aiFetchly)
+
+</details>
+
 ## [AIlice](https://github.com/myshell-ai/AIlice)
 Create agents-calling tree to execute your tasks
 <details>
