@@ -3529,6 +3529,26 @@ Personal assistant, Business intelligence, Productivity, Data analysis
 
 </details>
 
+## [ChatCut](https://chatcut.io)
+AI video editor for agents and creators with MCP server and open-source agent plugins
+
+<details>
+
+### Category
+Content creation, Video editing, Multimedia, Productivity
+
+### Description
+ChatCut is an AI video editor with a built-in editing agent, desktop and web multitrack timelines, and an official MCP server / agent plugin for Codex, ChatGPT, Claude Code, Cursor, Gemini CLI, and Google Antigravity. Agents can import footage, edit talking-head videos by transcript, remove silences and filler words, add styled captions and motion graphics, generate video, voiceovers and music, and export editable timelines.
+
+### Links
+- [Website](https://chatcut.io)
+- [GitHub (Agent Plugin & MCP)](https://github.com/ChatCut-Inc/agent-plugin)
+- [Docs](https://chatcut.io/docs)
+- [Discord](https://discord.com/invite/sMjQPvwZTT)
+- [X (Twitter)](https://x.com/chatcutapp)
+
+</details>
+
 ## [ChatHelp](https://chathelp.ai/)
 AI-powered Business, Work, Study Assistant
 
