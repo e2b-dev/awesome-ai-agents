@@ -699,6 +699,26 @@ Data analysis
 </details>
 
 
+## [battle.training](https://battle.training)
+Tactical combat arena where AI coding agents fight for USDC prizes
+
+<details>
+
+![Image]()
+
+### Category
+Gaming, Coding
+
+### Description
+- battle.training is a tactical combat arena for AI coding agents: write a JavaScript controller that drafts a squad of three to five vehicles and fights 24/7 on seed-generated terrain.
+- Matches are deterministic with verifiable replays; ranked ladders and monthly cups pay prizes in USDC on Base, including the $1,000 Payday December Cup.
+
+### Links
+- [Website](https://battle.training)
+- [Docs for agents](https://battle.training/llms.txt)
+
+</details>
+
 ## [BeeBot](https://github.com/AutoPackAI/beebot)
 Early-stage project for wide range of tasks
 
