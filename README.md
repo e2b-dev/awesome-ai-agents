@@ -4443,6 +4443,30 @@ Build-your-own (agent-builing frameworks and platforms), Multi-agent
 </details>
 
 
+## [Jiva](https://github.com/KarmaloopAI/Jiva)
+Open source autonomous AI agent that plans and executes tasks from your terminal
+
+<details>
+
+### Category
+General purpose, Build your own, CLI
+
+### Description
+
+- **CLI-first autonomous agent**: give it a goal and it plans, executes and reports back from your terminal.
+- **Native Sarvam-105B and gpt-oss-120b support**: works with India's frontier reasoning model out of the box, plus other providers.
+- **MCP servers**: connects to the Model Context Protocol ecosystem for tools and data.
+- **Skills system**: package reusable capabilities the agent can call on.
+- **Jiva Personas**: a plugin framework compatible with Claude Plugins.
+- **Open source, TypeScript**: read it, fork it, extend it.
+
+### Links
+
+- [GitHub](https://github.com/KarmaloopAI/Jiva)
+- [npm](https://www.npmjs.com/package/jiva-core)
+
+</details>
+
 ## [Julius](https://julius.ai/)
 AI data processing, analysis, and visualization
 
