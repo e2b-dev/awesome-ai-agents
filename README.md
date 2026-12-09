@@ -1075,6 +1075,26 @@ Build-your-own, SDK for agents, Multi-agent
 
 </details>
 
+## [Customer AI Search](https://github.com/FirasLatrech/customer-ai-search)
+B2B prospecting workspace for Claude Code
+
+<details>
+
+### Category
+Sales, Productivity
+
+### Description
+- B2B prospecting workspace for Claude Code: finds and scores companies against your ICP, researches them and drafts cold email and LinkedIn outreach. Never sends anything.
+- Slash commands: /find, /rank, /pitch and /meeting.
+- Three read-only subagents, including a buyer-persona reviewer that critiques each draft.
+- Fetched pages pass a prompt-injection gate before they are read as content.
+- Stdlib Python helpers with 375 tests and a fictional worked example in `examples/demo/`.
+
+### Links
+- [GitHub](https://github.com/FirasLatrech/customer-ai-search)
+
+</details>
+
 ## [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)
 AI-driven research from data to human-verifiable research papers
 <details>
