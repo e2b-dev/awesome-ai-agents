@@ -3529,6 +3529,23 @@ Personal assistant, Business intelligence, Productivity, Data analysis
 
 </details>
 
+## [CareerBoom](https://careerboom.ai/)
+AI job search agent & workspace (resumes, job matching, tracking, and automated applications)
+
+<details>
+
+### Category
+Productivity, Career, Job Search
+
+### Description
+- AI-powered job search workspace with an autonomous Auto Apply pipeline, ATS-tailored resume & cover letter builders, job matching with fit scoring, application tracking, dedicated job-search inbox, and a remote MCP server ().
+
+### Links
+- [Web](https://careerboom.ai/)
+- [MCP Docs](https://careerboom.ai/en/us/features/mcp-connection)
+
+</details>
+
 ## [ChatHelp](https://chathelp.ai/)
 AI-powered Business, Work, Study Assistant
 
