@@ -1696,6 +1696,25 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
+## [KDNA Work](https://github.com/aikdna/kdna-work)
+Open-source local-first desktop AI agent workstation for portable `.kdna` human judgment graphs
+
+<details>
+
+### Category
+Coding, Productivity, Build your own
+
+### Description
+Open-source (`Apache-2.0`) desktop workstation for macOS (Apple Silicon) that lets users and AI coding/research agents author, verify, and selectively load portable `.kdna` human judgment graphs offline with BYO-LLM or local Ollama (account-free local mode, zero cloud heartbeat).
+
+### Links
+
+- [GitHub](https://github.com/aikdna/kdna-work)
+- [Protocol & CLI](https://github.com/aikdna/kdna)
+- [Website](https://kdnawork.com)
+
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
