@@ -255,6 +255,27 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [AI App Builder Open](https://github.com/totalumlabs/ai-app-builder-open)
+Open source UI for a prompt-to-app coding agent you can embed in your own product
+
+<details>
+
+### Category
+Coding, Build your own app
+
+### Description
+An open source (MIT) AI app builder UI. A user describes an app, a coding agent writes a full-stack Next.js app, tests it, shows a live preview and publishes it to a public URL.
+- The UI (prompt box, live preview, code and visual editor, database browser, logs, version history) is in this repo
+- The agent, sandboxes, hosting and per-app database run on the Totalum API (API key required, free credits to start)
+- Multi-tenant and white-label, so a SaaS can offer app building to its own users
+
+### Links
+- [GitHub](https://github.com/totalumlabs/ai-app-builder-open)
+- [Web](https://www.totalum.app/en/whitelabel?utm_source=awesome-ai-agents&utm_medium=list&utm_campaign=ai-app-builder-open)
+- [Docs](https://www.totalum.app/docs/api/overview)
+
+</details>
+
 ## [AI Legion](https://github.com/eumemic/ai-legion)
 Multi-agent TS platform, similar to AutoGPT
 
