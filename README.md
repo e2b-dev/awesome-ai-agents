@@ -2240,6 +2240,30 @@ OpenAGI is an open-source AGI R&D platform that enables agents for both benchmar
 
 </details>
 
+## [OpenAutark](https://github.com/teydra/OpenAutark)
+Open-source desktop app where a team of AI agents works on your own PC
+
+<details>
+
+![Image](https://raw.githubusercontent.com/teydra/OpenAutark/main/docs/screenshots/main-window.png)
+
+### Category
+General purpose, Productivity, Multi-agent
+
+### Description
+- A manager agent takes your task, builds a team of specialist agents and hands the work to them.
+- Agents pass tasks to each other, keep memory as files on your computer and wake on schedules, messages and events.
+- Runs on Windows, macOS and Linux, using your Claude Code or Codex plan, API keys or local models.
+- The models run at their providers unless you use a local model.
+- Apache-2.0 license.
+
+### Links
+- [Web](https://openautark.com)
+- [GitHub](https://github.com/teydra/OpenAutark)
+- [Discord](https://discord.gg/2MXxH8c3ee)
+
+</details>
+
 ## [OpenDevin](https://github.com/OpenDevin/OpenDevin)
 OpenDevin: Code Less, Make More
 
