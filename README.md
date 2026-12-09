@@ -5197,6 +5197,19 @@ General purpose
 
 </details>
 
+## [StaticBox](https://staticbox.co)
+
+### Category
+Browser Automation, Infrastructure
+
+### Description
+Always-on desktop Chrome browser on a fixed US residential IP built for AI agents. Stays signed in across sessions with an encrypted password and 2FA vault, live view and human takeover, remote Streamable HTTP MCP (`https://staticbox.co/mcp`), REST API, CDP, and autonomous x402 USDC payments on Base.
+
+### Links
+- [Website](https://staticbox.co)
+- [GitHub](https://github.com/staticbox-co/staticbox)
+- [Agent Guide](https://staticbox.co/agents.md)
+
 ## [Superluminal](https://superluminal.dev)
 AI copilot to your product's data dashboard
 
