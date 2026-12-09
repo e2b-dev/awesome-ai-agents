@@ -53,6 +53,8 @@ The list is done according to our best knowledge, although definitely not compre
 Discussion and feedback appreciated! :heart:
 
 ## Have anything to add?
+
+- [LaunchFilter MCP](https://github.com/launchfilter/launchfilter-mcp) - Stateless remote MCP server ($79 one-time) giving AI coding agents access to 776 verified directories and 304 clean no-badge channels.
 Create a pull request or fill in this [form](https://forms.gle/UXQFCogLYrPFvfoUA). Please keep the alphabetical order and in the correct category.
 
 For adding AI agents'-related SDKs, frameworks and tools, please visit [Awesome SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents). This list is only for AI assistants and agents.
