@@ -1,3 +1,20 @@
+## [Character Agent](https://characteragent.ai/)
+An iPhone and iPad assistant for creating and editing characters, lorebooks, and roleplay scenarios.
+
+<details>
+
+### Category
+Creative writing, Entertainment
+
+### Description
+- Builds or edits characters, lorebooks, and launchers from voice or text requests.
+- Supports remote MCP tools and asks for confirmation before deleting content.
+
+### Links
+- [Worldbuilding guide](https://characteragent.ai/ai-that-builds-characters-and-lorebooks/)
+
+</details>
+
 <!--
 TBD:
 - Add to visual:
