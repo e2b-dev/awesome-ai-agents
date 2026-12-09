@@ -278,6 +278,25 @@ Multi-agent, Build-your-own
 - [Twitter](https://twitter.com/dysmemic)
 </details>
 
+## [AI Voice Receptionist](https://github.com/sentdm-examples/ai-voice-receptionist)
+Phone receptionist agent that answers calls, books appointments and texts a confirmation
+
+<details>
+
+### Category
+Productivity, Customer support
+
+### Description
+- Answers calls to a business phone number, works out what the caller wants and offers real open time slots
+- Books the appointment, confirms the details aloud and texts the caller a confirmation
+- Python and FastAPI app that runs always on in Docker or serverless on Vercel
+- Uses the Sent voice and messaging APIs for speech and SMS
+- MIT licensed
+
+### Links
+- [GitHub](https://github.com/sentdm-examples/ai-voice-receptionist)
+</details>
+
 ## [Aider](https://github.com/paul-gauthier/aider)
 Use command line to edit code in your local repo
 
