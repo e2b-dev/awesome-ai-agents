@@ -278,6 +278,25 @@ Multi-agent, Build-your-own
 - [Twitter](https://twitter.com/dysmemic)
 </details>
 
+## [AI Sales & RevOps Autopilot](https://github.com/qadir0108/ai-sales-revops-autopilot)
+B2B lead generation and sales automation in 6 n8n workflows with Claude, built on HubSpot
+
+<details>
+
+### Category
+Sales, Multi-agent, Build your own
+
+### Description
+- Six n8n workflows (131 nodes): inbound qualification, researched and personalised outbound, reply handling, meeting prep with CRM updates and a weekly pipeline review.
+- Claude does the research and drafting; compliance filters, suppression lists and human approval gates sit around every outbound action.
+- Built on HubSpot, an outbound sequencer API, Gmail, Postgres and Qdrant. MIT licensed.
+
+### Links
+- [Related service](https://kamranqadir.com/consulting/ai-automation/business-process-automation)
+- [Author](https://kamranqadir.com)
+
+</details>
+
 ## [Aider](https://github.com/paul-gauthier/aider)
 Use command line to edit code in your local repo
 
@@ -1385,6 +1404,44 @@ Build-your-own (agent-builing frameworks and platforms)
 </details>
 
 
+## [Freight Inbox Agent](https://github.com/qadir0108/freight-inbox-agent)
+Turns freight booking emails into validated, priced bookings with n8n, FastAPI and Claude
+
+<details>
+
+### Category
+Business, Productivity, Build your own
+
+### Description
+- An n8n workflow picks up the email from Gmail; a Python/FastAPI service has Claude read it into a structured booking, checks it against business rules and prices it from a rate card.
+- Uncertain or invalid bookings go to Slack for human review instead of being booked automatically.
+- Includes a Dockerfile, sample emails and tests. MIT licensed.
+
+### Links
+- [Case study](https://kamranqadir.com/projects/freight-inbox-agent)
+- [Author](https://kamranqadir.com)
+
+</details>
+
+## [Freight Ops Autopilot](https://github.com/qadir0108/freight-ops-autopilot)
+Multi-agent n8n system that reads every customer message to a road carrier's operations team and handles it end to end
+
+<details>
+
+### Category
+Multi-agent, Business, Build your own
+
+### Description
+- Five n8n workflows with an intake and AI router that classifies messages into six intent lanes (booking, documents and more), using Claude.
+- Seven fail-closed human approval gates on customer replies and writes, plus a kill switch, PII redaction, prompt-injection quarantine and a full audit trail.
+- Runs on Azure SQL and Azure. MIT licensed.
+
+### Links
+- [Case study](https://kamranqadir.com/projects/transportation-freight-automation)
+- [Author](https://kamranqadir.com)
+
+</details>
+
 ## [Friday](https://github.com/amirrezasalimi/friday/)
 AI developer assistant for Node.js
 
@@ -1953,6 +2010,24 @@ Magick is an AIDE for creating, deploying, scaling, and monetizing useful AI age
 
 </details>
 
+## [Marketing Agents Autopilot](https://github.com/qadir0108/marketing-agents-autopilot)
+A team of monitoring agents for a fractional CMO agency: 8 n8n workflows with Claude
+
+<details>
+
+### Category
+Marketing, Productivity, Multi-agent
+
+### Description
+- Eight n8n workflows (127 nodes) watch client marketing channels around the clock: Google Ads spend and lead flow, tracking health, Search Console and local visibility, and website uptime and forms.
+- Rules decide what is wrong; Claude explains it, and people approve any action. MIT licensed.
+
+### Links
+- [Design overview](https://github.com/qadir0108/marketing-agents-autopilot/blob/main/docs/overview.md)
+- [Author](https://kamranqadir.com)
+
+</details>
+
 ## [MemFree](https://github.com/memfreeme/memfree)
 Open Source Hybrid AI Search Engine
 
@@ -2445,6 +2520,24 @@ Smol is your own junior developer. [Deployed in few seconds via e2b](https://app
 
 </details>
 
+## [Social Protection GRM Autopilot](https://github.com/qadir0108/social-protection-grm-autopilot)
+Grievance redress and payment assurance for national cash-transfer programmes with n8n and Claude
+
+<details>
+
+### Category
+Business, Multi-agent, Build your own
+
+### Description
+- Five n8n workflows: grievance intake and triage, beneficiary messaging in Urdu and English, monthly payment reconciliation on Oracle Exadata, and donor results reporting.
+- Claude explains exceptions and drafts narratives; officers and controllers approve through human gates. MIT licensed.
+
+### Links
+- [Case study](https://kamranqadir.com/projects/social-protection-grm-autopilot)
+- [Author](https://kamranqadir.com)
+
+</details>
+
 ## [Stackwise](https://github.com/stackwiseai/stackwise)
 VSCode extension that writes nodejs functions
 
@@ -2673,6 +2766,24 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 ### Links
 - Created by [@sean_pixel](https://twitter.com/sean_pixel)
 - Inspired by paper ["Generative Agents: Interactive Simulacra of Human Behavior"](https://arxiv.org/abs/2304.03442)
+
+</details>
+
+## [Telecom BSS/OSS Autopilot](https://github.com/qadir0108/telecom-bss-oss-autopilot)
+Order-to-activation and revenue assurance for a telecom operator in 7 n8n workflows with Claude
+
+<details>
+
+### Category
+Business, Multi-agent, Build your own
+
+### Description
+- Seven n8n workflows: order capture and validation, provisioning, AI order fallout resolution, mobile number portability and more.
+- Claude with read-only tools and runbook RAG proposes fixes; human gates guard anything touching money, credit, inventory or the network. MIT licensed.
+
+### Links
+- [Case study](https://kamranqadir.com/projects/telecom-bss-oss-autopilot)
+- [Author](https://kamranqadir.com)
 
 </details>
 
