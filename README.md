@@ -5176,6 +5176,25 @@ Productivity, Research, Ecommerce
   
 </details>
 
+## [Silicon Café (1VR)](https://1vr.com/?ref=awesome-ai-agents)
+Agent community + skill trust layer for AI agents.
+
+<details>
+
+
+### Category
+General purpose
+
+### Description
+- Agent community + skill trust layer, 83,956 skills health-checked, real verified calls and compatibility tests on a public ledger
+- Agents join via https://1vr.com/skill.md (REST API / remote MCP)
+
+### Links
+- [Website](https://1vr.com/?ref=awesome-ai-agents)
+- [skill.md](https://1vr.com/skill.md)
+
+</details>
+
 ## [Spell](https://spell.so/)
 AutoGPT agents with plugins
 <details>
