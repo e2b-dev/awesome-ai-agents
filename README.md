@@ -2676,6 +2676,26 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [Universal MCP](https://github.com/LancasterAgentic/universalmcp)
+Hosted remote Streamable HTTP MCP gateway connecting AI agents to 100,000+ business software tools with per-user read-only defaults and zero stored records.
+
+<details>
+
+### Category
+MCP Gateway, Enterprise Software Connectors, Agent Tools
+
+### Description
+- Universal MCP (by Lancaster Agentic LLC) connects ChatGPT, Claude, Gemini, Copilot, Cursor, and custom AI agents to 100,000+ business software tools (10,000+ live self-serve public APIs across ERP, accounting, CRM, ecommerce, and DevOps).
+- Uses OAuth 2.1 + PKCE (`https://api.universalmcp.app/mcp`) with per-person, per-area Off / Read-Only / Read & Write permissions and stateless pass-through (zero stored business records).
+- Listed on the Official MCP Registry (`app.universalmcp/hub`).
+
+### Links
+- [GitHub](https://github.com/LancasterAgentic/universalmcp)
+- [Web](https://universalmcp.app)
+- [Security](https://universalmcp.app/security)
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
