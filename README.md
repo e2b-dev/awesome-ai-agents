@@ -2812,6 +2812,26 @@ A-  multi-agent simulation library, with a goal to simulate and optimize systems
 - Presenting an architecture that extends a language model to store and synthesize the agent's experiences, enabling dynamic behavior planning in an interactive sandbox environment with generative agents
 </details>
 
+## [wechat-muse-bridge](https://github.com/shaodi2026/wechat-muse-bridge)
+WeChat AI assistant bridge on Tencent's official iLink Bot API: LLM-first replies, 3-second first response, per-customer case tracking
+
+<details>
+
+### Category
+General purpose, Personal assistant, Multi-agent
+
+### Description
+
+- **Official interface**: Built on Tencent's iLink Bot API with QR-code binding, no protocol hacks.
+- **LLM-first chat**: Several free-tier models race in parallel with a 3-second takeover rule; a different model cross-checks each draft before it is sent.
+- **Sees images**: Vision understanding before replying, image translation returned as a translated picture, watermark removal that preserves the original.
+- **Case tracking**: Every customer request becomes a tracked case with progress updates, satisfaction follow-up, and rework until the customer is happy.
+- **Zero-dependency Python**: Pure standard library, bring your own free API key, 656 automated tests, MIT-licensed core.
+
+### Links
+- [GitHub](https://github.com/shaodi2026/wechat-muse-bridge)
+</details>
+
 ## [WorkGPT](https://github.com/team-openpm/workgpt)
 GPT agent framework for invoking APIs
 
