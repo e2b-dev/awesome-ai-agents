@@ -1953,6 +1953,25 @@ Magick is an AIDE for creating, deploying, scaling, and monetizing useful AI age
 
 </details>
 
+
+## [Mearl](https://github.com/mearlhq/mearl)
+Browser, desktop, and mobile automation and debugging for AI agents.
+
+<details>
+
+### Category
+Browser Automation, Computer Use, Mobile Automation, Debugging, MCP, Skills
+
+### Description
+- Lets AI agents (Claude Code, Codex, Cursor, OpenClaw, and MCP clients) reuse your signed-in Chrome profile with compact `@eN` snapshots, DevTools network/console inspection, live Fetch response mocking, and cookie-backed tab-less HTTP replay (`send_request`).
+- Extends the same CLI/Skill/MCP workflow to native macOS/Windows/Linux desktop apps (via accessibility trees) and real iOS/Android browsers, App WebViews, simulators, and native UI through official providers.
+
+### Links
+- [GitHub](https://github.com/mearlhq/mearl)
+- [Website (English)](https://mearlhq.github.io/mearl/en.html)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/mearl/aoehhjnofngknnjefamjbplchbolghkm)
+</details>
+
 ## [MemFree](https://github.com/memfreeme/memfree)
 Open Source Hybrid AI Search Engine
 
