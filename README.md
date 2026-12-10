@@ -4847,6 +4847,22 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [oleg-x402-tools](https://x402.fored.id)
+Deterministic x402 payment-gated security and developer utility APIs & MCP tools for AI agents
+<details>
+
+### Category
+Coding, Security, Developer Tools, MCP
+
+### Description
+- oleg-x402-tools exposes deterministic HTTP 402 (x402) pay-per-call security, networking, and developer utility APIs alongside an MCP server for autonomous AI agents without API keys or subscriptions.
+
+### Links
+- [Web](https://x402.fored.id)
+
+</details>
+
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
