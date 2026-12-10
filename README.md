@@ -2183,6 +2183,30 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [Nuttle](https://github.com/shiyue1250/nuttle)
+Local-first desktop agent that works from the context you browsed, with source quotes
+
+<details>
+
+![Image](https://github.com/shiyue1250/nuttle/raw/main/preview.png)
+
+### Category
+Productivity, Personal assistant, General purpose
+
+### Description
+- Desktop app for macOS and Windows that keeps posts with full reply trees, group chats, video transcripts, email and local files you browse in one searchable library on your computer.
+- The built-in Bot breaks a request into a checklist and works through it, reading the library and browsing in your own logged-in Chrome; results land on an Outputs page.
+- Every conclusion links back to the exact quote, post or chat line; a quote that cannot be matched is dropped.
+- Runs a local MCP server, so Claude Code, Codex or any MCP client can search and cite the same library.
+- Open source (AGPL-3.0).
+
+### Links
+- [GitHub](https://github.com/shiyue1250/nuttle)
+- [Web](https://nuttle.dev/en/)
+- [Claude Code MCP guide](https://nuttle.dev/en/claude-code-mcp/)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
