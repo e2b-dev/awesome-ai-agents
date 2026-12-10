@@ -3047,6 +3047,23 @@ AgentScale is your very own personal assistant, email writer, calendar scheduler
 </details>
 
 
+## [AI Commander](https://aicommander.dev/)
+Lets Claude Code or Codex run commands and background jobs on your own Windows, macOS or Linux machines over MCP, using an outbound-only host agent.
+
+<details>
+
+### Category
+Coding
+
+### Description
+- Lets Claude Code or Codex run commands and background jobs on your own Windows, macOS or Linux machines over MCP, using an outbound-only host agent.
+
+### Links
+- [Web](https://aicommander.dev/)
+
+</details>
+
+
 ## [Aide by Codestory](https://codestory.ai/)
 AI code interpreter, AI-powered mod of VSCode
 
