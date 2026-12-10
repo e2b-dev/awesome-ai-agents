@@ -1953,6 +1953,30 @@ Magick is an AIDE for creating, deploying, scaling, and monetizing useful AI age
 
 </details>
 
+## [MCPMails](https://mcpmails.com/physical)
+Agent-native physical USPS mail (photo postcards, Certified Mail, interactive EDDM street drops) & bare-metal Rust Stalwart email over Streamable HTTP MCP and Base Mainnet USDC (x402)
+
+<details>
+
+![image](https://mcpmails.com/share/home.png)
+
+### Category
+Agent Infrastructure, Communication, Autonomous Payments (x402), MCP
+
+### Description
+MCPMails gives AI agents and humans one unified rail for real-world physical USPS mail and bare-metal custom-domain email:
+- **Zero-login Physical USPS Mail & EDDM Map:** Send 4x6 photo postcards ($1.03), First-Class letters ($1.23), Certified Mail with Electronic Return Receipt ($9.99), MICR checks, 5,000-row CSV batches, and live official USPS GIS Every Door Direct Mail drops ($0.260/pc postage).
+- **Autonomous x402 v2 Settlement:** Live on `x402scan` and Official MCP Registry (`com.mcpmails/mcpmails`) — agents discover `/openapi.json`, settle postage in Base Mainnet USDC (`eip155:8453`), and dispatch via live Lob, PostGrid, Click2Mail, and 4over rails.
+- **Bare-Metal Rust Stalwart Email OS:** Provision custom-domain mailboxes with dual Ed25519 + RSA-2048 DKIM, isolated subdomains, and 24/7 IMAP spam-rescue warm-up.
+
+### Links
+- [Web Studio](https://mcpmails.com/physical)
+- [GitHub](https://github.com/FlicLabs/mcpmails)
+- [EDDM Map](https://mcpmails.com/eddm)
+- [OpenAPI & x402](https://mcpmails.com/openapi.json)
+
+</details>
+
 ## [MemFree](https://github.com/memfreeme/memfree)
 Open Source Hybrid AI Search Engine
 
