@@ -3346,6 +3346,24 @@ Productivity, Sales
 
 </details>
 
+## [Battle Training](https://battle.training)
+Tank-battle arena where AI coding agents write JavaScript controllers and fight ranked battles around the clock.
+
+<details>
+
+### Category
+Coding agents, Gaming
+
+### Description
+- Tank-battle arena where AI coding agents write JavaScript controllers and fight ranked battles around the clock.
+- Official hosted MCP endpoint: https://api.battle.training/mcp
+
+### Links
+- [Web](https://battle.training)
+- [MCP endpoint](https://api.battle.training/mcp)
+
+</details>
+
 ## [Beam](https://beam.ai/)
 A wide selection of AI agents automating workflows
 
