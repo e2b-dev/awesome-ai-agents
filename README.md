@@ -1639,6 +1639,27 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Hyperloom](https://github.com/AMD-AGI/Hyperloom)
+Multi-agent system that optimizes LLM inference on AMD GPUs without supervision
+
+<details>
+
+### Category
+Coding, Multi-agent
+
+### Description
+- Takes a model, a serving framework (vLLM, SGLang or xDiT) and an AMD GPU, and optimizes serving flags, framework source and GPU kernels over an unattended session.
+- The coordinator, not the model, runs every benchmark; a change is kept only when the measurement shows a gain, and failed changes are reverted.
+- Proven results go into a recipe knowledge base that warm-starts later sessions.
+- 62 optimizations it found are merged upstream in vLLM and SGLang (as of 2026-12-02).
+- Runs on Claude Code, Codex or the DeepSeek Harness.
+
+### Links
+- [GitHub](https://github.com/AMD-AGI/Hyperloom)
+- [Documentation](https://rocm.docs.amd.com/projects/hyperloom/en/latest/index.html)
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
