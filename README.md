@@ -1410,7 +1410,7 @@ Coding
 </details>
 
 ## [Gemini Local Master Hub](https://github.com/441777523/gemini-local-master-hub)
-Cross-platform (Windows/macOS/Linux) all-in-one local MCP hub (48 tools) with Tailscale Funnel, OAuth 2.1 + PIN, Secret Shield, Admin UI, opt-in multi-agent dispatch, and browser/desktop automation
+Turn Gemini Web/Desktop/Mobile (plus Meta Muse, Today, Manus Cue, Claude & ChatGPT) into a full local PC dev & automation agent — 53 tools (9 groups), OpenAPI 3.1, declarative pipelines, persistent UTF-8 terminals, P95 Studio UI & multi-agent dispatch
 
 <details>
 
@@ -1418,9 +1418,9 @@ Cross-platform (Windows/macOS/Linux) all-in-one local MCP hub (48 tools) with Ta
 Coding, Multi-agent, OS Automation
 
 ### Description
-- Open-source (AGPL-3.0) cross-platform (Windows/macOS/Linux) MCP server (`v1.7.0`) exposing 48 tools over `stdio` (`npx -y gemini-local-master-hub --stdio`) and Streamable HTTP via zero-domain Tailscale Funnel or Cloudflare Tunnel.
-- Opt-in multi-agent dispatcher (`dispatch_agent`) enabling an orchestrating model to delegate async tasks to user-selected local coding CLIs (Gemini CLI, Claude Code, Codex, Cline, OpenCode, Aider, Antigravity, or custom commands) with parallel `wait_task` collection and cross-tool `SKILL.md` discovery.
-- Includes Secret Shield auto-redaction, Sensitive Path Guard, loopback-only Studio Admin Console (`:28791`), binary SecretPath (1-click rotate) / OAuth 2.1 + PIN auth, indentation-tolerant fuzzy edits + SHA-256 write receipts, dual browser automation (`cua-driver` + Chrome DevTools), Win32/UIA GUI control, and local WinRT OCR.
+- Open-source (AGPL-3.0) cross-platform (Windows/macOS/Linux) MCP & OpenAPI 3.1 hub (`v2.0.1`) exposing 53 tools across 9 toggleable groups over `stdio` (`npx -y gemini-local-master-hub --stdio`), Streamable HTTP, and built-in `/openapi.json` via Tailscale Funnel, Cloudflare Tunnel, or ngrok.
+- Built for Gemini Web/Desktop/Mobile and compatible out of the box with Meta Muse, Today, Manus Cue, Claude, ChatGPT, and Open WebUI — with isolated per-client routes, anti-collision desktop/browser locks, DevTools per-client tab isolation, declarative multi-step `run_pipeline`, and persistent UTF-8 `terminal_session`.
+- Opt-in multi-agent dispatcher (`dispatch_agent`) & external `stdio` MCP aggregator (`mcp_hub`), plus loopback Studio Admin Console (`:28791`) with per-tool P95 latency metrics, 3-tier profiles + emergency `pauseWrites`, auto-rollback Checkpoints, Secret Shield, hardened Windows path guards, and offline OCR.
 
 ### Links
 - [GitHub](https://github.com/441777523/gemini-local-master-hub)
