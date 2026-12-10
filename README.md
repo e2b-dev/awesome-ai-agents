@@ -2183,6 +2183,22 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [Olano](https://github.com/olano-ai/olano)
+Self-hosted runtime for a team of AI agents
+<details>
+
+### Category
+General purpose, Multi-agent
+
+### Description
+Self-hosted runtime for a team of AI agents, with memory, tools, channels, a scheduler and a web dashboard.
+
+### Links
+- [GitHub](https://github.com/olano-ai/olano)
+- [Website](https://olano.ai)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
