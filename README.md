@@ -2950,6 +2950,18 @@ General purpose
 
 # Closed-source projects and companies
 
+## [GetAPI](https://getapi.trade/)
+
+### Category
+LLM API Gateway / Agent Infrastructure
+
+### Description
+Unified pay-as-you-go LLM API router providing OpenAI-compatible (`/v1`) and Anthropic-compatible (`/v1/messages`) endpoints for coding agents such as Claude Code, Codex CLI, Cline, Roo Code, OpenCode, and Continue.
+
+### Links
+- [Website](https://getapi.trade/)
+- [Client Config Examples](https://github.com/Sviche/getapi-examples)
+
 ## [Ability AI](https://ability.ai/)
 Secure, People-Centric Autonomous AI Agents
 
