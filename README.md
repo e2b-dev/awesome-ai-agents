@@ -2081,6 +2081,32 @@ General purpose
 </details>
 
 
+## [Monoscope](https://github.com/monoscope-tech/monoscope)
+AI SRE that investigates production errors and opens the fix
+
+<details>
+
+ ![image](https://monoscopehq.com/assets/brand/logo_full_color.svg)
+
+### Category
+DevOps, Coding, Productivity
+
+### Description
+Monoscope is open-source observability with an AI SRE agent built in.
+- The agent investigates errors, crashes and deploys from the full record (logs, traces, metrics and complete API request/response payloads), posts the root cause to Slack and opens a pull request with the fix
+- Scheduled "routines" run AI checks and can notify people or open issues in Slack, email, Discord, Opsgenie and GitHub
+- Reviews risky code changes against live production data before they merge
+- Exposes a hosted MCP server, a CLI and agent skills so other coding agents (Claude Code, Codex, Cursor) can query production
+- OpenTelemetry-native; data stays in your own S3 bucket; self-hostable (AGPL-3.0)
+
+### Links
+- [Website](https://monoscopehq.com)
+- [Docs](https://monoscopehq.com/docs/ai/ai-sre/)
+- Author: [Monoscope](https://x.com/monoscope_tech) (Twitter)
+
+</details>
+
+
 ## [Multiagent Debate](https://github.com/composable-models/llm_multiagent_debate)
 Implementation of a paper on Multiagent Debate
 
