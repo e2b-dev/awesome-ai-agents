@@ -3812,6 +3812,30 @@ Cykel is an AI co-pilot model that can interact with any UI, website or API in r
   
 </details>
 
+## [DelegAIze](https://delegaize.innov-ai-tive.de/?utm_source=awesome-ai-agents)
+AI agents for the back office that file mail, WhatsApp and calls into CRM/ERP
+
+<details>
+
+![image](https://delegaize.innov-ai-tive.de/brand/delegaize-512.png)
+
+### Category
+Productivity, General purpose, Business intelligence
+
+### Description
+- AI agents that read mail, WhatsApp messages and calls, file the results into CRM, ERP and accounting and draft replies
+- Actions with external effect (sending, booking, changing records) wait for human approval
+- Around 311 business apps connected (CRM, accounting, ERP, HR, e-commerce)
+- Also works as a remote MCP server (OAuth) for Claude, ChatGPT and other MCP clients
+- EU hosting; made by Innov-AI-tive GmbH, Erlangen, Germany
+
+### Links
+- [Website](https://delegaize.innov-ai-tive.de/?utm_source=awesome-ai-agents)
+- [Integrations](https://delegaize.innov-ai-tive.de/en/integrationen?utm_source=awesome-ai-agents)
+- [MCP server](https://delegaize.innov-ai-tive.de/connect?utm_source=awesome-ai-agents)
+
+</details>
+
 ## [Devin](https://www.cognition-labs.com/introducing-devin)
 The first AI software engineer
 
