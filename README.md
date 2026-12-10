@@ -1409,6 +1409,25 @@ Coding
 
 </details>
 
+## [freevibe](https://github.com/htsecurity/freevibe)
+Terminal coding agent on free AI, no account
+
+<details>
+
+### Category
+Coding
+
+### Description
+- Terminal coding agent, like Claude Code, that starts on free models with no account, key or card.
+- `/local` runs it on Ollama so model calls stay on your computer.
+- `freevibe --plain` is a screen-reader mode: nothing is redrawn and menus are numbered lists.
+- Markdown files in `~/.freevibe/commands/` become custom slash commands; `freevibe web` opens a local web app.
+
+### Links
+- [GitHub](https://github.com/htsecurity/freevibe)
+
+</details>
+
 ## [GeniA](https://github.com/genia-dev/GeniA)
 Engineering platform engineering AI team member
 
