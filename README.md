@@ -2725,6 +2725,29 @@ Vanna is an Open-Source Python-based AI SQL agent trained on your schema that wr
 
 </details>
 
+## [Verre](https://github.com/EveningStudy/verre)
+Lightweight (~14 MB) native Rust desktop and web UI for Claude Code, Codex, and 20+ ACP coding agents
+
+<details>
+
+![image](https://raw.githubusercontent.com/EveningStudy/verre/main/docs/images/en/hero.webp)
+
+### Category
+Coding, Multi-agent
+
+### Description
+- Thin ~14 MB single binary (Rust + OS WebView / headless `verre serve`) using 40-70 MB idle RAM with no Electron or Node runtime
+- Launches 22 built-in coding agent CLIs (Claude Code, Codex, Devin, Kiro, Antigravity, Gemini CLI, DeepSeek, Cursor, OpenCode, etc.) plus custom stdio ACP commands directly
+- Zero system-prompt or MCP injection, with a per-thread raw JSON wire log to inspect every stdin/stdout frame
+- Read-only unified local history search across tools and automatic side-by-side linking for delegated child sessions (such as Claude Code calling `codex exec` for review)
+- Private mobile/browser remote control and permission approvals over LAN or Tailscale, plus optional local offline voice input
+
+### Links
+- [GitHub](https://github.com/EveningStudy/verre)
+- [Releases](https://github.com/EveningStudy/verre/releases)
+
+</details>
+
 ## [Voyager](https://voyager.minedojo.org/)
 LLM-powered lifelong learning agent in Minecraft
 <details>
