@@ -2395,6 +2395,26 @@ Coding
 
 </details>
 
+## [Sailry Code](https://github.com/sailry/sailry-code)
+Pure-Go native GPU AI coding workstation & multi-Bot team desk (zero Electron)
+
+<details>
+
+### Category
+Coding, Productivity, Multi-Agent
+
+### Description
+- Open-source (Apache-2.0) pure-Go native GPU AI coding workstation (zero Electron, zero Node.js, zero WebView) across macOS, Windows, Linux Host, and iOS/Android mobile.
+- Orchestrate specialist Bot squads with per-Bot models and private skills, cross-project task cards with non-blocking Ask Cards, right-sidebar live Computer Use mirror, built-in Files/Git/Terminal/PostgreSQL/MySQL/SQLite/SSH/SFTP workbench, and zero-server libp2p E2E encrypted P2P remote control.
+- Built on the open-source pure-Go agent runtime & native GUI SDK, [Sailry Harness](https://github.com/sailry/sailry-harness).
+
+### Links
+- [Web](https://sailry.dev)
+- [GitHub](https://github.com/sailry/sailry-code)
+- [Sailry Harness SDK](https://github.com/sailry/sailry-harness)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
