@@ -923,6 +923,28 @@ Coding, Multi-agent
 
 </details>
 
+## [ChatGPT Browser Extension](https://github.com/TaylorHawkes/ChatGPTBrowserExtension)
+ChatGPT in a browser sidebar that can act on the current page
+
+<details>
+
+### Category
+Productivity, General purpose
+
+### Description
+- Open-source (MIT) Chrome extension; runs ChatGPT in a side panel using the user's own ChatGPT account or an OpenAI API key
+- Answers questions about the current page, or compares several open tabs
+- "Do it" agent mode clicks, types and fills forms in the user's tab, showing each step
+- Asks for confirmation before final actions (send, buy, delete, submit); hands sign-ins and CAPTCHAs back to the user
+- No intermediary server: the browser talks to OpenAI directly
+
+### Links
+- [Website](https://chatgptbrowserextension.com/)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/chatgpt-browser-extension/nhddlbkakdlmkogdnmbadepphblklknl)
+- [GitHub](https://github.com/TaylorHawkes/ChatGPTBrowserExtension)
+
+</details>
+
 ## [ChemCrow](https://github.com/ur-whitelab/chemcrow-public)
 LangChain agent for chemistry-related tasks
 
