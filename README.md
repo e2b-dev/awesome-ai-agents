@@ -5473,6 +5473,25 @@ Science, Productivity, Business intelligence
 
 </details>
 
+## [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
+Deterministic static security auditor for AI agents: JSON/ABI/GitHub-repo audits ($0.01), deep ABI/repo security scans ($0.10), Solana token audit ($0.05), address risk ($0.02) and market pulse ($0.01) — 5 pay-per-call x402 endpoints in USDC on Base, no API keys or signup
+
+<details>
+
+### Category
+Coding, Security
+
+### Description
+- Deterministic static auditor for AI agents: checks JSON/ABI metadata and GitHub repos, and scans ABIs/repo files for prompt-injection and secret-handling risks before agents pay for or clone untrusted code.
+- Pay-per-call via x402 in USDC on Base mainnet; no API keys or signup.
+
+### Links
+- [Web](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
+- [Discovery](https://x402-audit-api.mud-decimal-451.workers.dev/.well-known/x402)
+- [OpenAPI](https://x402-audit-api.mud-decimal-451.workers.dev/openapi.json)
+
+</details>
+
 ## [Zapier Central](https://zapier.com/central)
 Work hand in hand with AI bots
 
