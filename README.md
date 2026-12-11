@@ -1639,6 +1639,27 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [headagent](https://github.com/furkanyesildag/headagent)
+Run your coding agents as one team under a lead
+<details>
+
+![Image](https://furkanyesildag.github.io/headagent/assets/social-preview.png)
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- headagent is a zero-dependency command-line tool that turns Claude Code, Codex CLI, Antigravity, Gemini CLI and OpenCode into one team led by an agent on any model
+- The lead asks you the decisions that matter, writes a brief, plans tasks, routes each one to a member (local models included) and reviews the real diff; an optional auditor from another vendor can send the lead back
+- Members work in parallel git worktrees and talk over a local message bus; you watch the team live in the terminal and keep talking to the lead after the run. Ships an MCP server
+
+### Links
+- [Website](https://furkanyesildag.github.io/headagent/)
+- [npm](https://www.npmjs.com/package/headagent)
+- Author: [furkanyesildag](https://github.com/furkanyesildag) (Github)
+
+</details>
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
