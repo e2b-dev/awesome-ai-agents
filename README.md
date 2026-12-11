@@ -5197,6 +5197,29 @@ General purpose
 
 </details>
 
+## [Squasher](https://squasher.ai/)
+AI-native observability with an autonomous agent that investigates production issues and opens fix PRs
+
+<details>
+
+![image](https://squasher.ai/brand/og-default.png)
+
+### Category
+Coding, Debugging, Productivity
+
+### Description
+- AI-native observability platform — know why production broke, then squash it.
+- Ingests logs, errors, traces, metrics, uptime, and session replays via OpenTelemetry (OTLP), log drains, and SDKs.
+- Autonomous Squasher Agent investigates production errors, logs, and traces with cited evidence, opens fix pull requests, and verifies that the fix held after deploy.
+- Includes a remote MCP server (`https://mcp.squasher.ai/mcp`) and CLI so coding agents can query live production telemetry.
+
+### Links
+- [Web](https://squasher.ai/)
+- [Documentation](https://docs.squasher.ai/)
+- [GitHub](https://github.com/squasher-ai)
+
+</details>
+
 ## [Superluminal](https://superluminal.dev)
 AI copilot to your product's data dashboard
 
