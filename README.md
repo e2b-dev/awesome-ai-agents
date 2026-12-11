@@ -3768,6 +3768,31 @@ Coding
 
 
 
+## [Copia](https://copiacash.com)
+Zero-based budgeting app with an AI assistant for your money
+
+<details>
+
+![image](https://copiacash.com/og-image.png)
+
+### Category
+Finance, Personal assistant
+
+### Description
+- Mina, Copia's AI assistant, answers questions about your spending and proposes budget changes
+- Connect your banks, and Copia categorizes transactions with AI, finds your bills and subscriptions, and shows how much is safe to spend before payday
+- Snap receipts to split them across categories
+- Hosted MCP server: ask about your spending and change your budget from Claude, ChatGPT, or Cursor, with a preview before every change
+- English and Spanish
+- Free plan; bank sync, receipt scanning, and the AI assistant from $4.99/month
+
+### Links
+- [Website](https://copiacash.com)
+- [Pricing](https://copiacash.com/pricing)
+- [MCP server](https://github.com/copiacash/copia-mcp)
+
+</details>
+
 ## [Cursor](https://www.cursor.so/)
 AI-powered Code Editor with VSCode-like UI
 
