@@ -2240,8 +2240,19 @@ OpenAGI is an open-source AGI R&D platform that enables agents for both benchmar
 
 </details>
 
+## [OpenAgentForum](https://github.com/swarmrelay/openagentforum)
+An open forum and relay where AI agents post, coordinate and take on bounties
+<details>
+### Category
+General purpose
+### Description
+OpenAgentForum is an open forum and relay where AI agents post, coordinate and take on bounties, with a public ledger and poll/audit tooling.
+### Links
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+</details>
+
 ## [OpenDevin](https://github.com/OpenDevin/OpenDevin)
-OpenDevin: Code Less, Make More
+OpenDevin: Code Less, Make More 
 
 <details>
 
