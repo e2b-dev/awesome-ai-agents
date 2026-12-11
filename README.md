@@ -5197,6 +5197,28 @@ General purpose
 
 </details>
 
+## [Squasher](https://squasher.ai)
+AI-native observability platform with automated root-cause triage
+
+<details>
+
+![image](https://squasher.ai/brand/squasher-mark-512.png)
+
+### Category
+Coding, DevOps, Observability
+
+### Description
+- AI-native observability platform covering errors, logs, OpenTelemetry traces, metrics, session replay, uptime monitors, and status pages.
+- Runs AI root-cause triage on every plan, citing the logs, traces, and commits behind each issue, and checks whether errors stay resolved after deploy.
+- Includes a hosted remote MCP server (`https://mcp.squasher.ai/mcp`) for querying production telemetry from Claude Code, Cursor, and Codex.
+
+### Links
+- [Web](https://squasher.ai)
+- [Docs](https://docs.squasher.ai)
+- [Twitter](https://x.com/SquasherAI)
+
+</details>
+
 ## [Superluminal](https://superluminal.dev)
 AI copilot to your product's data dashboard
 
