@@ -800,6 +800,28 @@ Coding
 
 </details>
 
+## [BosAgent](https://bosagent.ai)
+Local-first AI coding and workflow agent workspace for macOS & Windows with E2EE mobile remote control
+
+<details>
+
+### Category
+Coding, Productivity, Multi-agent, Local-first
+
+### Description
+- **Local-first execution**: Runs directly inside your local Git folders and toolchain (with an MIT-licensed open-source local desktop core) so source code and API keys stay on your computer.
+- **E2EE mobile remote control**: Pair iOS or Android via QR code to monitor progress, dictate voice prompts, and approve protected commands away from your desk.
+- **Verbatim one-time approval cards**: Out-of-sandbox shell commands pause and display the exact command string, file paths, and network reach before single-step execution.
+- **50-turn structured delivery receipts**: Inspect file-by-file diffs, test command exit codes, built-in live browser tabs, and inline Office previews.
+- **BYOK & local Ollama**: Connect Claude, GPT, Gemini, DeepSeek, Qwen, OpenRouter, or local Ollama with zero token markup.
+
+### Links
+- [Website](https://bosagent.ai)
+- [Ollama Desktop Agent Guide](https://bosagent.ai/ollama)
+- [Documentation](https://bosagent.ai/docs)
+- [GitHub (Open-Source Core)](https://github.com/secure-typex/bos-agent-ai)
+</details>
+
 ## [bumpgen](https://github.com/xeol-io/bumpgen)
 AI agent that keeps npm dependencies up-to-date
 
