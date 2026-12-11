@@ -4847,6 +4847,22 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [NineE](https://ninee.ai/)
+Create your own AI shopping agent
+<details>
+
+### Category
+Personal assistant, Ecommerce
+
+### Description
+- NineE is an agentic commerce platform where you create your own AI shopping agent to discover, compare and decide across fashion, beauty, electronics, home and more.
+- Free for shoppers on web, iOS and Android; purchases happen directly on each brand's own store.
+
+### Links
+- [Web](https://ninee.ai/)
+
+</details>
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
