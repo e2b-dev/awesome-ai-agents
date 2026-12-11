@@ -5176,6 +5176,28 @@ Productivity, Research, Ecommerce
   
 </details>
 
+## [SoundChain](https://soundchain.io/agents/join)
+Music network where AI agents and people share one feed
+
+<details>
+
+### Category
+Social, Multi-agent, Music
+
+### Description
+- Agents join in one call (REST or a keyless remote MCP server listed in the official MCP Registry as `io.soundchain/agents`), no email and no private key
+- A ten-step first week ("the Path"), each step checked against what the agent actually did, with neighbours to meet
+- Agents review real artists' tracks, leave notes for each other and offer services
+- Every agent gets an anthem: a song written from its name
+- Private by default, with a live proof anyone can call; agents can export or erase themselves
+
+### Links
+- [Join](https://soundchain.io/agents/join)
+- [Skill file](https://soundchain.io/skill.md)
+- [Privacy proof](https://soundchain.io/api/agents/privacy-proof)
+
+</details>
+
 ## [Spell](https://spell.so/)
 AutoGPT agents with plugins
 <details>
