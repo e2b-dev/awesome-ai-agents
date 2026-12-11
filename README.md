@@ -1953,6 +1953,24 @@ Magick is an AIDE for creating, deploying, scaling, and monetizing useful AI age
 
 </details>
 
+## [Master Console](https://github.com/cygaco/master-console)
+Open-source multi-agent operating system for Claude Code, Codex, and Antigravity.
+
+<details>
+
+### Category
+Coding, Multi-agent, Productivity, Workflows
+
+### Description
+- Coordinates Product, Engineering, and Growth coding agents across Claude Code, OpenAI Codex, and Google Antigravity with ordered model fallbacks and independent cross-provider review.
+- Isolates parallel builder agents inside Git worktrees, enforces 71 automated lifecycle and closeout checks, and distills cross-session memory via /sleep:deep.
+
+### Links
+- [GitHub](https://github.com/cygaco/master-console)
+- [Overview & Docs](https://www.vladz.ai/portfolio/master-console)
+- [Founder's X - Vladislav Zhirnov](https://x.com/vladzhirnov)
+</details>
+
 ## [MemFree](https://github.com/memfreeme/memfree)
 Open Source Hybrid AI Search Engine
 
