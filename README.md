@@ -2158,6 +2158,28 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [nightskill](https://github.com/melih-unsal/nightskill)
+Learns any desktop or web app in a sandbox and generates a verified MCP server and Agent Skills for it
+
+<details>
+
+![Image](https://github.com/melih-unsal/nightskill/raw/main/docs/banner.svg)
+
+### Category
+Multi-agent, GUI Agent, Developer tools
+
+### Description
+- A team of LangGraph agents explores a desktop app (Linux, Windows, macOS) or a web app in a sandbox desktop, reading the UI through accessibility APIs with a vision fallback
+- Agents share what works through layered memory
+- Generates Agent Skills (SKILL.md) and an MCP server for Claude Code, Codex, Gemini CLI or any MCP client
+- A generated tool ships only after its test passes against the real app
+- Runs with `docker compose up` and supports local models through Ollama and vLLM
+
+### Links
+- [GitHub](https://github.com/melih-unsal/nightskill)
+
+</details>
+
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
