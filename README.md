@@ -1342,6 +1342,29 @@ General purpose, Research, Multi-agent
 
 </details>
 
+## [Facade Code](https://github.com/y5ez3g/facadecode)
+Agent collaboration framework and IDE agent panel for running coding CLIs as a team
+
+<details>
+
+![Image](https://raw.githubusercontent.com/y5ez3g/facadecode/main/extension/media/icon.png)
+
+### Category
+Coding, Multi-agent
+
+### Description
+- Runs coding CLIs such as Claude Code, Codex, GitHub Copilot CLI and OpenCode as agents in their own terminals, from an agent panel in VS Code and its forks or from the `facade` command.
+- Agents start, message, and read the screens of other agents through eight MCP tools, so a lead agent can split work and hand it to others.
+- Connects machines into one cluster over SSH, with multi-hop routing and no central server.
+- Built in Rust: 44 MB peak memory with 10 agents, and 100+ agents on one laptop in stress tests.
+- Free and open source under the MIT license.
+
+### Links
+- [GitHub](https://github.com/y5ez3g/facadecode)
+- [Web](https://facadecode.com)
+
+</details>
+
 ## [FastAgency](https://fastagency.ai/latest/)
 The fastest way to deploy multi-agent workflows
 
