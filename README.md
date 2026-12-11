@@ -1342,6 +1342,27 @@ General purpose, Research, Multi-agent
 
 </details>
 
+## [EXSPEEDITE Freight & TMS AI Agent](https://github.com/stjmelliott/exspeedite-freight-mcp)
+Open-source, zero-auth North America freight transportation & TMS AI agent (MCP v1.5.0, A2A v1.0, NLWeb & 8 Agent Skills)
+
+<details>
+
+### Category
+Logistics, Transportation, Supply Chain, Enterprise Automation
+
+### Description
+- Built by Exspeedite LLC (carrier-built enterprise TMS software since 2008).
+- Exposes 24 deterministic, strictly read-only freight and TMS tools over Streamable HTTP MCP (`https://exspeedite.com/mcp`) and A2A v1.0 JSON-RPC 2.0 (`https://exspeedite.com/a2a`) with zero API keys required.
+- Covers FMCSA SAFER motor carrier lookup, ANSI ASC X12 freight EDI (`204`/`990`/`214`/`210`/`997`/`322`) decoding, 58-jurisdiction U.S.–Canada IFTA fuel tax reconciliation, Carrier Onboarding 0–100 AI Fraud Shield scoring, USDA bulk scale ticket unit rating, and intermodal Last Free Day (LFD) demurrage math.
+- Ships with 8 SHA-256 verified Open Agent Skills (`SKILL.md`) and MIT-licensed zero-dependency JavaScript packages.
+
+### Links
+- [GitHub (MCP Server)](https://github.com/stjmelliott/exspeedite-freight-mcp)
+- [GitHub (Agent Skills)](https://github.com/stjmelliott/exspeedite-agent-skills)
+- [Web](https://exspeedite.com/agentic-web-discovery)
+
+</details>
+
 ## [FastAgency](https://fastagency.ai/latest/)
 The fastest way to deploy multi-agent workflows
 
