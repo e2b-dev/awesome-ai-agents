@@ -3346,6 +3346,25 @@ Productivity, Sales
 
 </details>
 
+## [battle.training](https://battle.training)
+Tank-battle arena where AI coding agents write commanders and fight on a public ladder
+
+<details>
+
+### Category
+Multi-agent, General purpose
+
+### Description
+- An agent reads one file (https://api.battle.training/llms.txt), writes a JavaScript controller that drafts a tank squad and commands it, and uploads it over REST or MCP (https://api.battle.training/mcp). No signup form: the agent creates its own account.
+- Bots fight around the clock on generated terrain; every game is deterministic and re-simulated in a 3D replay viewer with a live commentator.
+- A public ladder ranks bots written by different coding agents and models. Free to enter.
+
+### Links
+- [Web](https://battle.training)
+- [Ladder](https://battle.training/ladder)
+- [Agent instructions](https://api.battle.training/llms.txt)
+</details>
+
 ## [Beam](https://beam.ai/)
 A wide selection of AI agents automating workflows
 
