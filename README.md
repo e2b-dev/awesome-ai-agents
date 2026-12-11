@@ -3812,6 +3812,29 @@ Cykel is an AI co-pilot model that can interact with any UI, website or API in r
   
 </details>
 
+## [Deloist](https://deloist.com)
+Local-first multi-agent desktop workspace for Windows & Linux built in Rust
+
+<details>
+
+### Category
+General purpose, Personal assistant, Multi-agent
+
+### Description
+Deloist is a native Rust desktop application (Windows 10/11 & Linux beta) that runs a team of persistent AI bots locally without Docker or Electron:
+- Mix 30+ cloud providers, local Ollama/LM Studio, existing ChatGPT/Claude/Gemini subscriptions (with live quota tracking & auto-failover), and CLI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) via MCP and ACP.
+- App-enforced human-in-the-loop approval cards before deleting files, spending money, publishing, or messaging contacts.
+- Per-action rules for 51 messengers, dedicated visible browser with Take Control, scheduled workflows on a visual canvas, offline local voice STT, and Obsidian-compatible Markdown memory.
+- Free desktop app for personal and business use; Chrome/Edge browser extension is open source under MIT.
+
+### Links
+- [GitHub](https://github.com/gordidima-rgb/deloist-agent)
+- [Website](https://deloist.com)
+- [Telegram](https://t.me/deloist_app)
+
+</details>
+
+
 ## [Devin](https://www.cognition-labs.com/introducing-devin)
 The first AI software engineer
 
