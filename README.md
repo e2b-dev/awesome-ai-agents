@@ -2993,6 +2993,28 @@ General purpose
 
 </details>
 
+## [Agentiqa](https://agentiqa.com/?utm_source=e2b-awesome-ai-agents&utm_medium=directory&utm_campaign=directory-2026)
+AI Quality System for production AI agents
+
+<details>
+
+![image](https://agentiqa.com/favicon.png)
+
+### Category
+Coding, Productivity, Debugging, Testing
+
+### Description
+- An AI agent runs a task you describe in plain words in a real browser and reports what broke; AI Quality Manager compares the results with the previous release.
+- Free Community Edition (20 runs/month) for web apps, from plain-language instructions.
+
+### Links
+- [Web](https://agentiqa.com/?utm_source=e2b-awesome-ai-agents&utm_medium=directory&utm_campaign=directory-2026)
+- [X](https://x.com/agentiqa)
+- [LinkedIn](https://www.linkedin.com/company/agentiqa)
+- [Blog](https://agentiqa.com/en/blog/?utm_source=e2b-awesome-ai-agents&utm_medium=directory&utm_campaign=directory-2026)
+
+</details>
+
 ## [AGENTS.inc](https://www.agents.inc/)
 Agents for company/regulations, search&monitoring
 
