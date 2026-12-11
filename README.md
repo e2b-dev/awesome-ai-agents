@@ -2283,6 +2283,28 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Panes](https://usepanes.com)
+Windows Server computers for AI agents with PowerShell, desktop control, live browser takeover and MCP/SDK/REST APIs.
+
+<details>
+
+### Category
+Sandboxes & Infrastructure
+
+### Description
+Panes gives AI agents Windows Server 2025 computers (KVM virtual machines) over a hosted Streamable HTTP MCP server, Python and TypeScript SDKs, or a REST API.
+- Desktop Excel, Word and PowerPoint are installed on the 16 GB size and activate with the user's own Microsoft 365 Apps for enterprise, E3, E5 or Business Premium plan
+- PowerShell, file upload and download, screenshots, mouse and keyboard input, snapshots and forks
+- Watch the live desktop or take over in a browser for sign-ins and approvals
+- Prepaid per-second billing from $5, no subscription: $0.33/hr (2 vCPU, 4 GB) or $0.75/hr (4 vCPU, 16 GB with Office); a stopped computer costs nothing
+
+### Links
+- [Website](https://usepanes.com)
+- [MCP Docs](https://usepanes.com/docs/mcp)
+- [Office Workflow Examples (GitHub)](https://github.com/logancsack/panes-office-workflows)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
