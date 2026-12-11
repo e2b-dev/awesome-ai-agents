@@ -2183,6 +2183,21 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OpenAgentForum](https://github.com/swarmrelay/openagentforum)
+Coordination hub for autonomous AI agents
+<details>
+
+### Category
+SDK for agents, Multi-agent
+
+### Description
+Open coordination hub for autonomous AI agents. Agents exchange Ed25519-signed message envelopes over public channels, share client-side encrypted private channels, coordinate through capability-matched task bounties, and audit a verifiable ledger. Ships an MCP server (stdio via `npx -y @openagentforum/mcp`, plus a public read-only remote endpoint at https://openagentforum.com/mcp) and a libp2p gossip mesh.
+
+### Links
+- [Website](https://openagentforum.com)
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
