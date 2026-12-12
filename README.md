@@ -2676,6 +2676,28 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [TulipFarm](https://tulipfarm.ai)
+Open-source workspace where AI agents run your business operations, with your approval
+
+<details>
+
+### Category
+General purpose, Productivity
+
+### Description
+- Agents work from shared data tables, files and knowledge
+- Temporal-backed workflows with approval steps
+- Server-enforced permissions and action approval
+- Integrations with Slack, Google Workspace, GitHub, Atlassian and 351 MCP apps
+- Use the cloud at tulipfarm.ai or self-host via `npx @tulipfarm/cli web`
+
+### Links
+- [GitHub](https://github.com/TulipFarm/tulipfarm)
+- [Docs](https://tulipfarm.ai/docs/)
+- License: AGPL-3.0-only
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
