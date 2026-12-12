@@ -5248,7 +5248,7 @@ Coding, Data analysis
 </details>
 
 ## [Taskade](https://www.taskade.com/)
-Create, train, and run custom AI agents
+Workspace for projects, AI agents and automations
 
 <details>
 
@@ -5258,16 +5258,16 @@ Create, train, and run custom AI agents
 Build-your-own, General purpose, Productivity
 
 ### Description
-- AI Agent for custom tasks, automation, and workflows
-- AI Generator for flowcharts, mind mapping, task management 
+- Taskade Genesis builds a running app from one prompt
+- Taskade EVE is the AI builder inside Taskade
+- Custom AI Agents: craft AI agents with custom commands, tools, and knowledge to automate tasks
 - AI Chat Assistant and Media Q&A with projects, docs, and more
-- Custom AI Agents: Craft AI agents with custom commands, tools, and knowledge to automate tasks
-- Engage with projects and documents through a dynamic AI Chat Assistant, providing media Q&A and contextual support.
-
-
+- Hosted MCP server at [taskade.com/mcp](https://www.taskade.com/mcp) with OAuth sign-in. It works on every Taskade plan, Free included
+- Official agent skills for coding agents: [taskade/skills](https://github.com/taskade/skills)
 
 ### Links
-- [Web](https://taskade.com/)
+- [Web](https://www.taskade.com/)
+- [GitHub](https://github.com/taskade)
 - [Twitter](https://twitter.com/taskade)
 - [Linkedin](https://www.linkedin.com/company/taskade/)
 - Team Twitter profiles: [John Xie](https://twitter.com/johnxie)
