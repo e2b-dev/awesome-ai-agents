@@ -5274,6 +5274,27 @@ Build-your-own, General purpose, Productivity
 </details>
 
 
+## [teamlead](https://github.com/LittleChenLiya/teamlead)
+A team lead for Claude Code, Codex and OpenCode: one goal becomes parallel task lines
+
+<details>
+
+### Category
+Coding, Productivity, Multi-agent
+
+### Description
+- Splits a goal into dependency-aware task lines and runs them through the agent CLI already installed and logged in on the machine
+- Checks declared artifacts against the working directory before accepting a line as complete, then merges one report
+- Keeps run state on disk so an interrupted process or host resumes only unfinished lines
+- Ships as a CLI, MCP server and DeepSeek Harness plugin; zero runtime dependencies and no separate API keys
+
+### Links
+- [Documentation](https://github.com/LittleChenLiya/teamlead#readme)
+- [npm](https://www.npmjs.com/package/@xiangyixie/teamlead)
+- Author: [LittleChenLiya](https://github.com/LittleChenLiya)
+
+</details>
+
 ## [ThinkChain AI](https://www.thinkchain.ai/)
 Financial AI agent platform
 
