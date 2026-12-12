@@ -320,6 +320,29 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [aiopsterm](https://github.com/TangGee/aiopsterm)
+Open-source desktop operations terminal for agentless remote SSH troubleshooting, multi-agent CLI sessions, and mobile IM control
+
+<details>
+
+![Image](https://aiopsterm.com/demos/en-US/01-remote-ssh-502-codex-repair.gif)
+
+### Category
+DevOps, Coding assistant, Multi-agent
+
+### Description
+- **Agentless remote SSH troubleshooting**: Pair live remote SSH, bastion, or JumpServer terminals with Embedded Codex or built-in host agents without installing remote daemons.
+- **Human-in-the-loop command safety**: Read-only diagnostics run first while mutating commands pause behind preview approval cards.
+- **Unified multi-agent CLI inbox**: Monitor parallel Claude Code, Codex, Antigravity, Gemini CLI, and OpenCode sessions in one inbox without missing approval prompts.
+- **Mobile IM gateway & `/key` TUI control**: Drive remote SSH tabs, interactive TUIs (`/key down`, `/key enter`, `/key ctrl c`), and `/ai` recovery from Telegram, Feishu, or Infoflow.
+- **Kubernetes, read-only DB AI & MCP bridge**: Built-in K8s/DB inspection plus `aiopsterm mcp` stdio export for external AI clients.
+
+### Links
+- [Website](https://aiopsterm.com)
+- [Documentation](https://aiopsterm.com/docs/)
+- [GitHub](https://github.com/TangGee/aiopsterm)
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
