@@ -2330,6 +2330,28 @@ Private GPT is A tool for private interaction with documents, without a need for
 
 </details>
 
+## [Prosode](https://github.com/jordan-gibbs/prosode)
+Private writing-voice LoRA engine and MCP server for coding agents
+
+<details>
+
+### Category
+Writing, Coding Assistants, Fine-tuning
+
+### Description
+Prosode separates agent reasoning from prose rendering so Claude Code, Codex, Cursor, and Gemini CLI write in your own voice instead of generic RLHF phrasing.
+- Trains private channel-specific LoRA adapters on pure pre-RLHF `Qwen/Qwen3.5-9B-Base` from 20-200 real writing samples (~3 min on H100/H200)
+- Samples K=6 candidates and reranks with `cross-encoder/nli-deberta-v3-small` plus exact anchor checks for zero invented numbers or claims
+- Exposes 11 tools over local stdio MCP (`mcp/local_mcp_server.py`) or hosted Streamable HTTP OAuth 2.1 MCP (`https://prosode.dev/v1/mcp`)
+- Ships MIT open-source cleanroom, trainer, inference engine, and Agent Skill (`SKILL.md`)
+
+### Links
+- [GitHub](https://github.com/jordan-gibbs/prosode)
+- [Website](https://prosode.dev)
+- [Docs](https://prosode.dev/docs)
+
+</details>
+
 ## [PromethAI](https://github.com/topoteretes/PromethAI-Backend)
 AI agent that helps with nutrition and other goals
 
