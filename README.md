@@ -137,6 +137,28 @@ General purpose, Build your own, Multi-agent
 - [Discord](https://discord.com/invite/ttpXHUtCW6)
 - [X](https://twitter.com/AgentForge)
 
+
+## [Agent Wallet Guard (ERC-4337)](https://github.com/fonecc/erc4337-agent-wallet-guardrails)
+On-chain ERC-4337 spending limits and instant revocation guardrails for autonomous AI agents
+
+<details>
+
+	### Category
+	Web3, Payments, Security, Open Source
+
+	### Description
+	- Minimal Foundry reference patterns for giving autonomous AI agents bounded EVM payment permissions without exposing a master private key.
+	- Enforces spending caps, recipient allowlists, and expiry windows on-chain via ERC-4337 session keys.
+	- On-chain session revocation rejects even pre-signed UserOperations at the Guard validation step.
+
+	### Links
+	- [GitHub](https://github.com/fonecc/erc4337-agent-wallet-guardrails)
+	- [Web](https://fone.cc/products/agent-wallet-guard/)
+	- [X](https://x.com/0xFone)
+
+	</details>
+	
+</details>
 </details>
 
 ## [AgentGPT](https://agentgpt.reworkd.ai/)
