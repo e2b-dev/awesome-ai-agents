@@ -5093,7 +5093,7 @@ Coding, Build-your-own, Productivity, General purpose, GitHub
 - A task arrives from the developer API, the remote MCP server (`https://api.phoenix.so/mcp`), the console, a schedule or an event.
 - Each run gets its own isolated cloud computer with a browser; today the agent is Claude Code, Codex or OpenCode.
 - The result comes back as a pull request with checks, a report or files, with a record and the cost of every run.
-- Free to start with $1 of free usage; paid plans are listed on the pricing page.
+- Free trial; paid plans are listed on the pricing page.
 
 ### Links
 - [Web](https://getrush.ai)
