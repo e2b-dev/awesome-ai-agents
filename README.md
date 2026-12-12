@@ -3768,6 +3768,31 @@ Coding
 
 
 
+## [Cueston](https://cueston.com/)
+AI agents that demo and guide users in your SaaS
+
+<details>
+
+![image](https://cueston.com/images/og-image.jpg)
+
+### Category
+Sales, Customer support, Productivity
+
+### Description
+- A sales agent gives website visitors a live demo of the real product, asks qualifying questions and sends qualified leads to Slack or a webhook
+- A product agent answers how-to questions inside the signed-in app and points at or clicks the right button
+- Comes with product tours, tooltips, onboarding checklists, surveys and announcements, installed with one JavaScript snippet
+- Guides can be created by Claude, ChatGPT or Cursor through its MCP server, CLI and REST API
+- Free plan available
+
+### Links
+- [Web](https://cueston.com/)
+- [Docs](https://cueston.com/docs)
+- [MCP server and CLI](https://github.com/andreycretsu/cueston-mcp)
+- [Twitter](https://x.com/cuestonapp)
+
+</details>
+
 ## [Cursor](https://www.cursor.so/)
 AI-powered Code Editor with VSCode-like UI
 
