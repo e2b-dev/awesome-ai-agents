@@ -1385,6 +1385,27 @@ Build-your-own (agent-builing frameworks and platforms)
 </details>
 
 
+## [Freehand-Rs](https://github.com/iamsamyiok/freehand-rs)
+Minimal Rust coding agent harness — one tool + model-managed context, works on free API tiers
+
+<details>
+
+### Category
+Build your own, Terminal, Single binary
+
+### Description
+
+- **Model-managed context**: the agent edits its own transcript file — planning, memory and compaction are the model's job, not the framework's
+- **Works on free API tiers**: built-in multi-provider pool (ModelScope 2000 free calls/day + OpenRouter free models) with circuit breaker, daily budget and success-rate self-learning reordering
+- **6 MB single binary**: no Python/Node runtime needed
+- **Engineering extras**: approval gate for dangerous commands, parallel subtasks, MCP client, telemetry dashboard, skills injection
+
+### Links
+
+- [Releases](https://github.com/iamsamyiok/freehand-rs/releases) — Windows x64 portable exe, zero-key build
+
+</details>
+
 ## [Friday](https://github.com/amirrezasalimi/friday/)
 AI developer assistant for Node.js
 
