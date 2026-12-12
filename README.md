@@ -1255,6 +1255,30 @@ Welcome to the AI Driven Software Development Automation Solution, abbreviated a
 
 </details>
 
+## [DomainSense](https://domainsense.org)
+Zero-auth Streamable HTTP MCP server, Agent Skill, and OpenAPI 3.1 interface for live IANA RDAP & Cloudflare DoH domain intelligence, 1,435+ IANA TLD Atlas, and programmatic domain acquisition
+
+<details>
+
+![Image](https://domainsense.org/domainsense-social-preview.png)
+
+### Category
+Agent Infrastructure, Research, MCP
+
+### Description
+DomainSense gives AI agents and developers zero-auth live domain and TLD intelligence over Streamable HTTP MCP (`https://domainsense.org/mcp`), REST/OpenAPI 3.1, and `skills.sh`:
+- **Live Authoritative RDAP & DNS:** Query live IANA RDAP and Cloudflare DNS-over-HTTPS (`NS`, `A`, `AAAA`, `MX`, `TXT`, `CAA`), HTTPS status, and 4-domain side-by-side comparisons with zero API key required.
+- **Complete 1,435+ IANA Delegated TLD Atlas & Market Pulse:** Search and filter every delegated IANA TLD with root-zone RDAP bootstrap URLs plus Verisign DNIB quarterly global registration rankings.
+- **Programmatic Stripe Checkout:** Create pre-filled Stripe Checkout URLs for turnkey Concierge Domain Acquisition ($149 one-time) or Pro Monitoring ($19/mo) and verify order status via MCP.
+
+### Links
+- [Website](https://domainsense.org)
+- [Agent Docs](https://domainsense.org/agents)
+- [GitHub (MIT)](https://github.com/FlicLabs/domainsense-mcp)
+- [Live MCP Endpoint](https://domainsense.org/mcp)
+
+</details>
+
 ## [dotagent](https://github.com/dot-agent/dotagent)
 Deploy agents on cloud, PCs, or mobile devices
 
