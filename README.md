@@ -2948,6 +2948,26 @@ General purpose
 - Author: [PJ Gray](https://twitter.com/pj4533/?utm_source=awesome-ai-agents)
 </details>
 
+## [Zyrelyx Agent Mesh](https://github.com/mheci/zyrelyx-agent-mesh)
+Autonomous multi-agent web intelligence and guardrailed execution mesh on Cloudflare Workers with SHA-256 audit chains and MCP.
+
+<details>
+
+### Category
+Multi-Agent, Guardrails, Web Intelligence
+
+### Description
+Zyrelyx Agent Mesh is an open-source, zero-dependency 3-agent DAG (Scout -> Verifier/Policy Guard -> Synthesizer) deployed on Cloudflare Workers with a native stdio MCP server.
+- SSRF-guarded web fetching, structured HTML/table/form extraction, and automatic PII/secret redaction.
+- Per-agent token/step circuit breakers and tamper-evident SHA-256 hash-chained execution receipts.
+- Native MCP server interface plus live REST/OpenAPI endpoints.
+
+### Links
+- [GitHub Repository](https://github.com/mheci/zyrelyx-agent-mesh)
+- [Live Worker Endpoint](https://money-agent-mesh.cf-fc2.workers.dev)
+- [License: MIT](https://github.com/mheci/zyrelyx-agent-mesh/blob/main/LICENSE)
+</details>
+
 # Closed-source projects and companies
 
 ## [Ability AI](https://ability.ai/)
