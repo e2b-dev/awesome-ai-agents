@@ -946,6 +946,19 @@ Science, Chemistry
 
 </details>
 
+## [CivicPolicyDesk Benefit Checker (MCP + A2A)](https://github.com/yl124915300-dot/global-smb-tax-credits-2027/tree/main/mcp-server)
+
+### Category
+Finance, Government Data, MCP Server
+
+### Description
+Zero-dependency Python & Node.js Model Context Protocol (MCP) server and A2A Agent Card covering US, JP, DE, UK, AU (+CA/SG) 2026-2027 hard-deadline tax credits and government benefits. Provides 4 agent tools returning exact official form codes (IRS Form 5695, Schedule 8812, KfW 458, DWP Form AA1A/PC1, Japan 1/10 One-Stop, AU CCS), cross-policy stacking combos, #1 rejection-trap previews, and RFC 5545 `.ics` 72h/24h native phone calendar alerts.
+
+### Links
+- [GitHub](https://github.com/yl124915300-dot/global-smb-tax-credits-2027/tree/main/mcp-server)
+- [A2A Agent Card](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/.well-known/agent.json)
+- [OpenAPI 3.1 Spec](https://yl124915300-dot.github.io/global-smb-tax-credits-2027/api/openapi.json)
+
 ## [Clippy](https://github.com/ennucore/clippy/)
 Agent that can plan, write, debug, and test code
 
