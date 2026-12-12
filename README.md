@@ -4749,6 +4749,28 @@ By creator of GitHub Copilot, in waitlist stage
 </details>
 
 
+## [Minotauris](https://www.minotauris.app/)
+A free desktop agent for macOS, Windows and Linux whose extensions add tools, views and routines
+
+<details>
+
+![image](https://www.minotauris.app/brand/gate-app-icon-192.png)
+
+### Category
+General purpose, Productivity, Developer tools
+
+### Description
+- Runs an agent on the machine, with the model provider the user chooses
+- Hosts MCP servers over stdio and Streamable HTTP
+- Extensions add tools, views, routines and commands, and declare the permissions they need
+- Free to install
+
+### Links
+- [Web](https://www.minotauris.app/)
+- [Download](https://www.minotauris.app/download)
+
+</details>
+
 ## [MultiOn](https://multion.ai/)
 Book a flight or order a burger with MultiOn
 <details>
