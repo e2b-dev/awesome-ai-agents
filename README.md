@@ -1639,6 +1639,25 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [GTM Idea](https://github.com/psinglap/gtm-idea)
+Event outreach agent: from Luma guest lists to follow-ups
+
+<details>
+
+### Category
+Sales, Productivity
+
+### Description
+- Syncs events from your Luma account, registers for free events worth attending and re-checks pending approvals
+- Reads guest lists of events you attended, enriches each guest via LinkedIn and Apollo, and an ICP judge decides who is worth writing to
+- Writes the note from your template and sends it, capped and paced, never twice to the same person
+- Browser steps run in a Chrome extension (Luma ICP Scout); the rest runs on a schedule. Bring your own accounts; nothing is sent until you connect them
+
+### Links
+- [GitHub](https://github.com/psinglap/gtm-idea)
+- [Chrome extension](https://chromewebstore.google.com/detail/luma-icp-scout/aljgcgddgicfdpbnihliepkcmhpgcbbj)
+</details>
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
