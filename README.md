@@ -2211,7 +2211,7 @@ Multi-agent, Communication, Privacy, Security, C++20 / Python C ABI
 
 ### Links
 - [GitLab](https://gitlab.com/YKupriyanov/NullMessenger)
-- [Codeberg](https://codeberg.org/11010001101001/NullMessenger)
+- [Codeberg](https://codeberg.org/Slavik777/NullMessenger)
 
 </details>
 
