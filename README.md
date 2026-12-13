@@ -2725,6 +2725,28 @@ Vanna is an Open-Source Python-based AI SQL agent trained on your schema that wr
 
 </details>
 
+## [Vapor](https://github.com/vaportown/vapor)
+Local subscription router, Mac workspace, shared agent browser, and Mission runtime for Claude Code, Codex, and Antigravity
+
+<details>
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- Runs Claude Code, Codex, and Antigravity across pooled subscriptions on macOS and Linux via the Vapor CLI and daemon, handing off sessions in the same terminal pane at usage limits
+- Ships Vapor for Mac (native desktop workspace with live session controls, voice input, and plugins), Vapor Browser (shared, isolated WebKit profiles with sign-in handoffs), and Vapor Trail (portable session records, Fuel accounting, and subscription forecasts)
+- Schedules standing, Fuel-budgeted Missions that checkpoint progress across passes and pause for owner decisions in Vapor Forum, alongside Field for multi-machine agent orchestration
+- Shepherds pull requests across 10 Git forge families and routes `/btw` side-chat messages between active agent sessions without interrupting turns
+- Open source (FSL-1.1-MIT) with core routing, lease, and terminal state machines verified with TLA+, Lean 4, Kani, and deterministic simulation
+
+### Links
+- [GitHub](https://github.com/vaportown/vapor)
+- [Web](https://vapor.town)
+- [Docs](https://vapor.town/docs)
+
+</details>
+
 ## [Voyager](https://voyager.minedojo.org/)
 LLM-powered lifelong learning agent in Minecraft
 <details>
