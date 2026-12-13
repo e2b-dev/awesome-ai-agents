@@ -4878,6 +4878,26 @@ Productivity, General purpose
 
 </details>
 
+## [PassiveBacklinks](https://passivebacklinks.com)
+AI backlink outreach agent that finds, pitches, and verifies links
+
+<details>
+
+![image](https://framerusercontent.com/images/SqNwL1Tw7L1E0WNkpyNItGDs.png?width=512&height=512)
+
+### Category
+Marketing, SEO, Productivity
+
+### Description
+- Backlink outreach agent for SaaS founders, solo creators and lean agencies
+- Finds pages ranking for your keywords, scores them, finds the person to contact, and drafts a personal pitch for each page
+- Follows up and checks each link on the live page; drafts wait for approval by default, with a per-channel autopilot switch
+
+### Links
+- [Web](https://passivebacklinks.com)
+
+</details>
+
 ## [Phind](https://www.phind.com/)
 Personal programming and research AI assistant
 
