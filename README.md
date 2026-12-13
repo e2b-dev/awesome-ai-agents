@@ -1737,6 +1737,30 @@ Plan-Validate-Solve agent for workflow automation
 
 <details>
 
+## [launch-ready](https://github.com/Ansh-Vortex/launch-ready)
+
+A free, open-source pre-launch audit skill for AI coding assistants.
+
+[![launch-ready](https://raw.githubusercontent.com/Ansh-Vortex/launch-ready/main/examples/assets/banner.webp)](https://golaunchready.com)
+
+<details>
+
+### Category
+Coding, Security, Productivity
+
+### Description
+- Evaluates websites against 761 production-readiness checks.
+- Covers security, SEO, accessibility, performance, mobile responsiveness, legal compliance, and deployment readiness.
+- Provides a clear GO / NO-GO verdict with actionable recommendations.
+- Supports Claude Code, Codex, Cursor, and Antigravity.
+- Free and open-source.
+
+### Links
+- [GitHub](https://github.com/Ansh-Vortex/launch-ready)
+- [Website](https://golaunchready.com)
+
+</details>
+
 ![image](https://pbs.twimg.com/media/F3l2kEsXIAA0Gsm?format=jpg&name=large)
 
 ### Category
