@@ -2726,7 +2726,7 @@ Vanna is an Open-Source Python-based AI SQL agent trained on your schema that wr
 </details>
 
 ## [Vapor](https://github.com/vaportown/vapor)
-Local Rust daemon and CLI for pooling coding-agent subscriptions, running fuel-budgeted Missions, and shepherding PRs across 10 Git forges
+Local subscription router, Mac workspace, shared agent browser, and Mission runtime for Claude Code, Codex, and Antigravity
 
 <details>
 
@@ -2734,16 +2734,16 @@ Local Rust daemon and CLI for pooling coding-agent subscriptions, running fuel-b
 Coding, Multi-agent, Productivity
 
 ### Description
-- Runs Claude Code, Codex, and Antigravity across pooled subscriptions on macOS and Linux with live in-pane quota rotation (`InPlaceRotation`)
-- Schedules standing, fuel-budgeted Missions that checkpoint progress across passes and pause for owner decisions in Vapor Forum
-- Shepherds pull requests across 10 Git forge families (GitHub/GHE, GitLab, Bitbucket, Forgejo/Gitea/Codeberg, Azure DevOps, SourceHut, Gerrit, Phabricator/Phorge, Tangled, AWS CodeCommit) with ambient-token host allowlisting
-- Routes courteous `/btw` side-chat messages between live agent sessions without interrupting active turns or human input
-- Verifies core rotation, lease, and terminal state machines with TLA+, Lean 4, Kani, and deterministic simulation (FSL-1.1-MIT)
+- Runs Claude Code, Codex, and Antigravity across pooled subscriptions on macOS and Linux via the Vapor CLI and daemon, handing off sessions in the same terminal pane at usage limits
+- Ships Vapor for Mac (native desktop workspace with live session controls, voice input, and plugins), Vapor Browser (shared, isolated WebKit profiles with sign-in handoffs), and Vapor Trail (portable session records, Fuel accounting, and subscription forecasts)
+- Schedules standing, Fuel-budgeted Missions that checkpoint progress across passes and pause for owner decisions in Vapor Forum, alongside Field for multi-machine agent orchestration
+- Shepherds pull requests across 10 Git forge families and routes `/btw` side-chat messages between active agent sessions without interrupting turns
+- Open source (FSL-1.1-MIT) with core routing, lease, and terminal state machines verified with TLA+, Lean 4, Kani, and deterministic simulation
 
 ### Links
 - [GitHub](https://github.com/vaportown/vapor)
-- [Web](https://vapor.town/harness)
-- [Docs](https://vapor.town/docs/getting-started)
+- [Web](https://vapor.town)
+- [Docs](https://vapor.town/docs)
 
 </details>
 
