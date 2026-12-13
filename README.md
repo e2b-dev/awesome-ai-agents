@@ -1385,6 +1385,27 @@ Build-your-own (agent-builing frameworks and platforms)
 </details>
 
 
+## [Freehand-Rs](https://github.com/iamsamyiok/freehand-rs)
+Minimal Rust coding agent harness — one tool + model-managed context, works on free API tiers
+
+<details>
+
+### Category
+Build your own, Terminal, Single binary
+
+### Description
+
+- **Model-managed context**: the agent edits its own transcript file — planning, memory and compaction are the model's job, not the framework's
+- **Works on free API tiers**: built-in multi-provider pool (ModelScope 2000 free calls/day + OpenRouter free models) with circuit breaker, daily budget and success-rate self-learning reordering
+- **6 MB single binary**: no Python/Node runtime needed
+- **Engineering extras**: approval gate for dangerous commands, parallel subtasks, MCP client, telemetry dashboard, skills injection
+
+### Links
+
+- [Releases](https://github.com/iamsamyiok/freehand-rs/releases) — Windows x64 portable exe, zero-key build
+
+</details>
+
 ## [Friday](https://github.com/amirrezasalimi/friday/)
 AI developer assistant for Node.js
 
@@ -1731,6 +1752,29 @@ into simplifying the developer experience; it does not use `Langchain`.
    for retrieval combining lexical and semantic search.
 - Documentation: https://langroid.github.io/langroid/
 </details>
+
+## [learning-harness](https://github.com/iamsamyiok/learning-harness)
+A local agent harness where learning is a proposal, not an event
+
+<details>
+
+### Category
+Build-your-own (agent frameworks)
+
+### Description
+- Local-first agent framework (Python + SQLite, MIT) that runs tasks through any OpenAI-compatible chat model — free tiers work — and verifies results with **deterministic acceptance criteria** instead of trusting the model's "done"
+- Learning is a proposal: the agent files evidence-checked candidates that become memory **only after human approval**; memory is evidence-graded (E1–E4), versioned and rollback-able
+- General-purpose toolset since v0.3: workspace file I/O + precise edit + regex search + approval-gated shell + SSRF-gated web fetch and a search provider chain (Tavily/Exa → zero-key DuckDuckGo fallback)
+- Honest paired benchmarks with conservative verdicts — the first published result was a ceiling (30/30 with and without memory) and is reported as inconclusive, not as a win
+- 157 tests, CI on Ubuntu/Windows (Python 3.11–3.13), Windows standalone build
+
+### Links
+- [GitHub](https://github.com/iamsamyiok/learning-harness)
+- [llms.txt](https://raw.githubusercontent.com/iamsamyiok/learning-harness/main/llms.txt)
+- [Dev.to write-up](https://dev.to/dkdf_ban_3a3cc1a478807d8a/an-agent-harness-where-learning-is-a-proposal-not-an-event-2acb)
+
+</details>
+
 
 ## [Lemon Agent](https://github.com/felixbrock/lemon-agent)
 Plan-Validate-Solve agent for workflow automation
