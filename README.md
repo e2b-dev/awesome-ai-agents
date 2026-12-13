@@ -4630,6 +4630,26 @@ Productivity
 - 
 </details>
 
+## [Ledgorithm](https://ledgorithm.com)
+AI bookkeeping agent for small businesses and landlords
+
+<details>
+
+### Category
+Finance, Productivity
+
+### Description
+- AI-native double-entry accounting: an AI agent categorizes, reconciles and posts bank transactions to the ledger, and handles invoicing and reports
+- Built for small service businesses, contractors, agencies and landlords
+- Remote MCP server (https://ledgorithm.com/api/mcp) lets Claude, ChatGPT and Grok read and update the books, with owner approval controls
+- Plans from $15/mo with a 14-day free trial, no credit card required
+
+### Links
+- [Website](https://ledgorithm.com)
+- [MCP docs](https://ledgorithm.com/resources/docs/mcp)
+
+</details>
+
 ## [Lutra AI](https://lutra.ai/)
 Platform for creating AI workflows and apps
 <details>
