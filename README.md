@@ -2158,6 +2158,28 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [MyLastWill](https://github.com/FlicLabs/mylastwill-mcp)
+Free 501(c)(3) nonprofit MCP server & Agent Skill (15 zero-auth tools) for U.S. wills, 50-state probate/signing rules, IRS charity EIN lookup, and estate tax modeling
+
+<details>
+
+![Image](https://raw.githubusercontent.com/FlicLabs/mylastwill-mcp/main/assets/icon.png)
+
+### Category
+Personal assistant, Legal, Nonprofit, Productivity
+
+### Description
+- Free 501(c)(3) nonprofit (Systemic Altruism Foundation) remote Streamable HTTP MCP server (`https://mylastwill.org/mcp`, zero-auth, 15 verified tools) and portable Agent Skill (`skills/mylastwill/SKILL.md`).
+- Drafts U.S. wills, codicils, charitable bequest wording, and beneficiary designation instructions.
+- Deterministic statutory lookups across all 50 U.S. states for will signing requirements, intestacy distribution, and small-estate probate / Transfer-on-Death deed rules.
+- Verifies U.S. 501(c)(3) charity legal names and EINs from IRS filings, audits shadow-estate beneficiary conflicts (joint accounts, POD/TOD, IRAs), and models federal/state estate tax and pre-tax IRA charitable tax alpha.
+- Ships portable manifests for Claude Code, Codex, Cursor, and GitHub Copilot under the MIT license.
+
+### Links
+- [Website & Agent Docs](https://mylastwill.org/agents/)
+- [GitHub](https://github.com/FlicLabs/mylastwill-mcp)
+</details>
+
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
