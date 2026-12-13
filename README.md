@@ -2676,6 +2676,21 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)
+Official open-source Tonghuashun iFund (同花顺爱基金) AI agent skill for China OTC mutual fund portfolio diagnostics and human-confirmed order execution.
+<details>
+
+### Category
+Finance, Personal Assistant
+
+### Description
+ThsFund-Skill connects AI coding/agent clients (Claude Code, Cursor, Codex) to Tonghuashun iFund accounts with strict real-money safety guardrails: read-only portfolio diagnostics by default, automatic `<7-day 1.5%` punitive redemption-fee alerts, 0%-fee Tonghuashun wallet subscriptions on most China OTC funds, one-shot CLI execution without blind retries, mandatory human double confirmation, and per-order amount caps.
+
+### Links
+- [GitHub](https://github.com/Hithink-Tech-Org/ThsFund-Skill)
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
