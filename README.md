@@ -4749,6 +4749,26 @@ By creator of GitHub Copilot, in waitlist stage
 </details>
 
 
+## [Muart API](https://muart.ai/)
+Unified multimodal AI media API gateway and remote MCP server for AI agents
+
+<details>
+
+### Category
+Coding, Content creation, Multimodal, Developer tools
+
+### Description
+- Unified pay-as-you-go API gateway giving AI agents access to image, video, speech, and 3D generation models through one key
+- Streamable HTTP Remote MCP server (`https://muart.ai/mcp`) compatible with Claude, Cursor, Windsurf, and agent frameworks
+- Supports asynchronous webhook callbacks and deterministic task status tracking
+
+### Links
+- [Web](https://muart.ai/)
+- [MCP](https://muart.ai/mcp)
+- [GitHub](https://github.com/Stark-Will/muart-mcp)
+
+</details>
+
 ## [MultiOn](https://multion.ai/)
 Book a flight or order a burger with MultiOn
 <details>
