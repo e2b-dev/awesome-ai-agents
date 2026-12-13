@@ -874,6 +874,28 @@ Exploration of Large Scale Language Model Society](https://ghli.org/camel.pdf)
 
 </details>
 
+## [CareNexus](https://github.com/UniqueDevJing/CareNexus)
+Guardrailed clinical AI triage and 6-role hospital collaboration agent system (Java 21 + Spring Boot 3.5 + LangChain4j + React 19)
+
+<details>
+
+![Image](https://raw.githubusercontent.com/UniqueDevJing/CareNexus/main/docs/assets/carenexus-demo.gif)
+
+### Category
+Healthcare, Clinical Triage, Multi-agent, RAG
+
+### Description
+- **Two-Stage Controlled ReAct**: Stage 1 prefetches Hybrid RAG guidelines (Vector + Bigram RRF) and a negation-aware symptom fact ledger, running deterministic clinical red-flag short-circuiting before the LLM loop; Stage 2 bounds parallel read-only tool calls.
+- **Deterministic Server Guardrails**: Permissions, concurrent slot locking, cross-allergy prescription checks, and pediatric/gender routing are enforced in Java, never delegated to the prompt.
+- **6 Role-Isolated Workstations**: Patient (SSE pre-triage), Doctor (3-pane EMR + AI Copilot), Triage Nurse (red-flag escalation + pharmacy/lab), Frontdesk, Clinical Governance, and Ops Admin (waterfall trace + Golden Eval).
+- **One-Command Local Run**: Includes `docker-compose.yml` with seeded synthetic data and offline mock mode.
+
+### Links
+- [GitHub](https://github.com/UniqueDevJing/CareNexus)
+- [English README](https://github.com/UniqueDevJing/CareNexus/blob/main/README_EN.md)
+- [Live Demo](http://182.92.240.104/CareNexus/)
+</details>
+
 ## [ChatArena](https://www.chatarena.org/)
 A chat tool for multi agent interaction
 
