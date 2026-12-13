@@ -4779,6 +4779,25 @@ Productivity, General purpose
 - Author: [Div Garg](https://twitter.com/DivGarg9)
 </details>
 
+## [MuseRay](https://museray.ai/)
+All-in-one multimodal AI creative studio & Remote MCP Server for AI agents
+
+<details>
+
+### Category
+Content creation, Multimodal, Productivity, MCP Tools
+
+### Description
+- All-in-one AI image, video, music, speech, and sound-effects generation platform aggregating frontier models (Nano Banana 3, HappyWan / Wan 3.0, GPT Image 2.6, FLUX 3, Seedream 5.5, Seedance 2.5, Kling 4.0, Veo 3.1, MiniMax H3) under one account with free trial credits.
+- Ships an official hosted Remote MCP Server (`https://mcp.museray.ai/mcp`, Streamable HTTP + OAuth 2.1 / API Key) so AI agents like Claude, Cursor, ChatGPT, and Gemini can generate and manage multimodal media assets directly without juggling multiple provider API keys.
+- Includes a unified asset library with inline `@` referencing and a zero-dependency CLI for agent workflows.
+
+### Links
+- [Web](https://museray.ai/)
+- [MCP Docs](https://museray.ai/mcp)
+- [GitHub](https://github.com/muserayai/museray-mcp)
+</details>
+
 ## [Mutable AI](https://mutable.ai/)
 AI-Accelerated Software Development
 
