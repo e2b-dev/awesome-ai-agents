@@ -3144,6 +3144,27 @@ Coding, General purpose
 </details>
 
 
+## [AIVideoChat](https://aivideochat.im/)
+Browser-native real-time AI voice and live face-to-face video chat companion
+
+<details>
+
+![image](https://img.aivideochat.im/s_0h33733w2s166w/icon-192.2afcc49626.png)
+
+### Category
+Personal assistant, Voice & Video AI, Language practice
+
+### Description
+- Real-time conversational voice and face-to-face video chat running directly in Chrome, Safari, or Edge with zero app downloads
+- Includes $0 12-second voice previews, 3 warm-up turns, and 2x 3-min/day free real-time voice calls (no sign-in required)
+- Privacy-first optional camera vision (off by default, live WebRTC stream never saved or recorded)
+- Pay-as-you-go one-time credit packs from $4.90 Quick Pass (45 credits, never expire) with zero monthly subscriptions
+
+### Links
+- [Website](https://aivideochat.im/)
+
+</details>
+
 ## [Aomni](https://www.aomni.com/?utm_source=awesome-ai-agents)
 AI agent designed for business intelligence
 
