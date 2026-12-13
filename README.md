@@ -2931,6 +2931,24 @@ yAgents is an Agent-Builder Agent made by Yeager.ai capable of designing, coding
 
 </details>
 
+## [YPipe](https://ypipe.com)
+Sovereign local-first neuro-symbolic AI agent platform with deterministic rule verification and MCP ([Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning))
+
+<details>
+
+### Category
+Neuro-symbolic AI, Local Agents, Healthcare & Enterprise Reasoning
+
+### Description
+YPipe combines local 800M–32B models with deterministic symbolic rule & RDF ontology execution (`YPipe Manifold Engine`), `SmartPipes` workflows, `KnowledgePipes`, and local/remote MCP (`https://ypipe.com/mcp`) with zero cloud data egress. Includes the open CC-BY-4.0 [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) catalog.
+
+### Links
+- [Website](https://ypipe.com/)
+- [Open Medical Reasoning (GitHub)](https://github.com/neurosymbolic-ai/open-medical-reasoning)
+- [MCP Hub](https://ypipe.com/mcp/)
+
+</details>
+
 ## [Yourgoal](https://github.com/pj4533/yourgoal/?utm_source=awesome-ai-agents)
 Swift implementation of BabyAGI
 
