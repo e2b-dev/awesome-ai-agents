@@ -5274,6 +5274,29 @@ Build-your-own, General purpose, Productivity
 </details>
 
 
+## [TheWavly](https://thewavly.com/)
+Checks an AI agent's purchase before it pays
+
+<details>
+
+![image](https://raw.githubusercontent.com/rudraswami/thewavly-open/main/mcpb/icon.png)
+
+### Category
+Finance, Tool for agents
+
+### Description
+- MCP server an agent calls right before paying: it checks the purchase against what the user approved (items, price limit, budget, payees, delivery address, terms such as refundable)
+- Answers proceed, ask the user, or stop, with a signed receipt for every check
+- Works with any MCP client; runs keyless as a local sandbox, with a free key for live use
+- Freemium
+
+### Links
+- [Web](https://thewavly.com/)
+- [GitHub](https://github.com/rudraswami/thewavly-open)
+- [Linkedin](https://www.linkedin.com/company/thewavly/)
+
+</details>
+
 ## [ThinkChain AI](https://www.thinkchain.ai/)
 Financial AI agent platform
 
