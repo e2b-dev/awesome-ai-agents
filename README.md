@@ -5197,6 +5197,31 @@ General purpose
 
 </details>
 
+## [Sprites](https://sprites.ai)
+AI ads agent for marketers and founders
+
+<details>
+
+![image](https://github.com/sprites-ai.png)
+
+### Category
+Marketing, Productivity
+
+### Description
+- AI ads agent for marketers and founders
+- Runs Google, Meta, TikTok, LinkedIn, Microsoft, Reddit and Apple ads
+- Makes ad creative and AI video ads (Director)
+- Does SEO and AI-visibility work
+- Remote MCP server for Claude, ChatGPT, Cursor and other MCP clients. Official registry name ai.sprites/ads
+
+### Links
+- [Web](https://sprites.ai)
+- [MCP](https://sprites.ai/mcp)
+- [Director](https://sprites.ai/director)
+- [AI video ad generator](https://sprites.ai/ai-video-ad-generator)
+
+</details>
+
 ## [Superluminal](https://superluminal.dev)
 AI copilot to your product's data dashboard
 
