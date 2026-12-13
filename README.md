@@ -2751,6 +2751,27 @@ General purpose
 
 </details>
 
+## [Warmgraph](https://github.com/psinglap/warmgraph)
+Problem-first pre-sales customer engagement agent
+
+<details>
+
+![Image](https://raw.githubusercontent.com/psinglap/warmgraph/main/docs/assets/social-card.png)
+
+### Category
+Sales, Content creation, Productivity
+
+### Description
+- Every day, finds people describing the problem your product solves on Reddit, Hacker News, GitHub, Stack Overflow, dev.to, YouTube, X and LinkedIn
+- Drafts an honest, helpful reply for each one with Claude; a person approves every post
+- Tracks every post on a Notion board, with a go-live gate so nothing is posted until its blog, doc or repo is live
+- Posts a daily Slack digest; 8 scheduled Claude routines and 24 GTM skills included
+
+### Links
+- [GitHub](https://github.com/psinglap/warmgraph)
+- [Website](https://psinglap.github.io/warmgraph/)
+</details>
+
 ## [Web3 GPT](https://w3gpt.ai/)
 Write & deploy smart contracts to EVM blockchains
 
