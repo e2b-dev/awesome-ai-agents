@@ -1639,6 +1639,26 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Holosol](https://holosol.xyz)
+Pay-per-call x402 v2 multi-chain SuperRPC, 14 drop-in agent adapters, and 67-tool Solana DeFi Composer MCP suite for autonomous AI agents.
+
+<details>
+
+### Category
+Agent infrastructure, Web3, Payments (x402), MCP
+
+### Description
+- **Zero-signup 14-chain RPC**: Pay-per-call x402 v2 JSON-RPC, WebSockets, and Yellowstone gRPC across Solana and 13 EVM chains (`100x+` auto-chunked limits, 5-call free read trial, Zero-SDK `/x402/claim` plain URLs).
+- **14 MIT-licensed agent adapters**: Drop-in packages for LangChain, ElizaOS, CrewAI/A2A, Vercel AI SDK, Solana Agent Kit, Wagmi, Web3.py, Solana-py, Anchor, and Go (`staccDOTsol/holosol-adapters`).
+- **Official MCP Registry servers**: Hosted Streamable HTTP servers `xyz.holosol/superrpc` (`https://holosol.xyz/mcp`) and `xyz.holosol/ftl-composer` (`https://ftl.holosol.xyz/mcp`, 67 Solana LP/Composer tools).
+
+### Links
+- [Website](https://holosol.xyz)
+- [Live Proof (FTL)](https://ftl.holosol.xyz)
+- [Adapters GitHub](https://github.com/staccDOTsol/holosol-adapters)
+- [Core GitHub](https://github.com/staccDOTsol/holosol-iaas)
+</details>
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
