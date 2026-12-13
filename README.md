@@ -3589,6 +3589,26 @@ Claros is an AI personal shopper that finds you interesting products, and learns
 
 </details>
 
+## [ClawCall](https://clawcall.dev)
+AI voice calling agent and hosted OAuth 2.1 MCP server that places real US +1 phone calls on behalf of AI assistants.
+
+<details>
+
+### Category
+Personal assistant, Voice, Productivity, General purpose
+
+### Description
+- Places real outbound US +1 phone calls for ChatGPT, Claude, Cursor, OpenClaw, Hermes Agent, Pi, and custom agents via hosted Streamable HTTP MCP (`https://api.clawcall.dev/mcp`) with no Twilio or carrier account required.
+- Navigates IVR phone menus, waits on hold, speaks 25 languages, handles mid-call live delegation back to your AI, loops you in for decisions, and returns structured transcripts.
+- Offers a 30-call or 30-minute free trial with no credit card and flat-rate unlimited US calling plans.
+
+### Links
+- [Website](https://clawcall.dev)
+- [For AI Agents](https://clawcall.dev/for-agents)
+- [GitHub (Plugins & Skills)](https://github.com/ClawCall-Dev/ClawCall)
+
+</details>
+
 ## [Claygent](https://www.clay.com/learn/claygent)
 Agent that scrapes and summarize data from the web
 
