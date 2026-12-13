@@ -4730,6 +4730,26 @@ Productivity, Coding, Workflow automation
 
 </details>
 
+## [Mergehand](https://mergehand.com)
+Human-in-the-loop AI coding workflow from issue tracker to merge request on your own runner
+
+<details>
+
+![image](https://mergehand.com/brand/apple-touch-icon.png)
+
+### Category
+Software development, Coding agent, Code review
+
+### Description
+- Takes a ticket from GitHub Issues, GitLab Issues, Jira, YouTrack, Trello, or Forgejo Issues through plan approval, isolated implementation, independent review, and per-criterion testing to a merge request on GitHub, GitLab, Bitbucket Cloud, or Forgejo
+- Runs unmodified Claude Code, Google Antigravity CLI, and Cursor CLI on your own Docker runner or zero-install CI pipeline runner with your own AI account and zero token markup
+- Prepares merge request and pull request code reviews as private draft comments that only you see and publish under your own name, and never auto-merges
+
+### Links
+- [Web](https://mergehand.com)
+
+</details>
+
 ## [Minion AI](https://minion.ai/)
 By creator of GitHub Copilot, in waitlist stage
 <details>
