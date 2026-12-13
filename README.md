@@ -4443,6 +4443,26 @@ Build-your-own (agent-builing frameworks and platforms), Multi-agent
 </details>
 
 
+## [IteraBot](https://iteracompute.com/harness/)
+Local-first desktop AI agent harness with parallel workers, inline human approval gates, and BYOK multi-model API routing.
+
+<details>
+
+### Category
+Productivity, Coding, General purpose
+
+### Description
+- Local-first desktop AI assistant and agent harness built for Windows, macOS, and Linux.
+- Supports parallel worker sessions, persistent local workspace memory, and inline human approval before destructive actions.
+- Works with [IteraCompute](https://iteracompute.com/) or any OpenAI-/Anthropic-compatible API provider (BYOK).
+
+### Links
+- [Web](https://iteracompute.com/harness/)
+- [Microsoft Store](https://apps.microsoft.com/detail/9MT45W3LQC6N)
+- [API Platform](https://iteracompute.com/)
+
+</details>
+
 ## [Julius](https://julius.ai/)
 AI data processing, analysis, and visualization
 
