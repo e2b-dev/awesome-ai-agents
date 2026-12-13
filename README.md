@@ -2057,6 +2057,23 @@ MetaGPT is a multi-agent framework that, given one line requirement, returns PRD
 
 </details>
 
+## [MOSS](https://www.moss.online/go/nav)
+MOSS is an OpenAI/Anthropic-compatible API gateway for 42 production models under their real names.
+
+<details>
+
+### Category
+Infrastructure
+
+### Description
+One key for Claude Code, Cursor, Cline and other clients; cached input is billed at a lower rate, and request/response bodies are not persisted.
+
+### Links
+- [Website](https://www.moss.online/go/nav)
+- [Models and pricing](https://www.moss.online/v1/pricing)
+
+</details>
+
 ## [Mini AGI](https://github.com/muellerberndt/mini-agi)
 General-purpose agent based on GPT-3.5 / GPT-4
 
