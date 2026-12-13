@@ -4374,6 +4374,30 @@ Productivity, Daily life, Build-your-own (agent-builing frameworks and platforms
 
 </details>
 
+## [Incredible](https://www.incredible.one/)
+AI agents that run your business across Mac, Windows, and 3,000+ apps
+
+<details>
+
+![image](https://www.incredible.one/og)
+
+### Category
+Productivity, General purpose, Multi-agent
+
+### Description
+- Desktop AI agent platform for macOS and Windows that operates across your browser (built-in or Chrome/Edge extension), local files (Word, Excel, PowerPoint, PDF), and 3,000+ connected apps (Outlook, Gmail, Excel, Xero, QuickBooks, HubSpot, Notion, Slack).
+- Supports dedicated AI agents, scheduled routines, reusable skills, and custom MCP servers.
+- Stores company context in plain Markdown files on your computer and pauses for human approval before sending messages, submitting forms, paying, or deleting.
+- SOC 2 Type 2 audited and GDPR compliant, with zero training on user data.
+
+### Links
+- [Web](https://www.incredible.one/)
+- [Pricing](https://www.incredible.one/pricing)
+- [Trust & Security](https://trust.incredible.one/)
+- [LinkedIn](https://www.linkedin.com/company/incredible-one/)
+
+</details>
+
 ## [Input](https://useinput.com/)
 AI-powered teammate that can collaborate on code
 <details>
