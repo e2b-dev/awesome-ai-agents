@@ -2697,6 +2697,28 @@ Multi-agent, GUI Agent
 
 </details>
 
+## [urPal](https://github.com/Sh1fuIs/urPal)
+Free, open-source Windows assistant that does tasks on your PC from a Dynamic Island-style bar
+
+<details>
+
+![image](https://raw.githubusercontent.com/Sh1fuIs/urPal/main/docs/media/banner.png)
+
+### Category
+Productivity, GUI Agent, General purpose
+
+### Description
+- Type a task in plain English; urPal plans it and does it on your Windows PC: opens and clicks apps, types, attaches files and drafts messages.
+- Runs on Google Gemini with your own free API key. No account or subscription.
+- Asks before risky steps, checks its own work before it says "Done", and keeps a tamper-evident log of every step.
+- GPL-3.0, Python backend with a Next.js interface.
+
+### Links
+- [GitHub](https://github.com/Sh1fuIs/urPal)
+- [Download](https://github.com/Sh1fuIs/urPal/releases/latest)
+
+</details>
+
 ## [Vanna.AI](https://vanna.ai/)
 Python-based AI SQL agent trained on your schema
 
