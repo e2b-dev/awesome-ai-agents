@@ -2309,6 +2309,26 @@ Pezzo is a development toolkit designed to streamline prompt design, version man
 - [GitHub](https://github.com/pezzolabs/pezzo)
 </details>
 
+## [Pi Bot](https://pibot.space)
+Open-source, local-first AI agent team desktop app and headless runner with OS-level command sandboxing
+
+<details>
+
+### Category
+General Purpose, Multi-Agent, Coding
+
+### Description
+Pi Bot is an Apache-2.0 local-first AI agent team that runs on macOS, Windows, Linux, or a headless NAS/Raspberry Pi with zero telemetry.
+- OS-level command sandboxing via `@anthropic-ai/sandbox-runtime`, with explicit approval cards before risky commands or outward publishing (even in YOLO mode).
+- Runs external coding agents (Claude Code, Codex, Cursor, OpenCode, Antigravity) via ACP alongside built-in Bots, shared local SQLite memory, and group plans.
+- Check-first routines verify web pages, RSS feeds, link status, or sandboxed commands in code first (0 tokens spent when nothing changed).
+- Full MCP client support, browser automation with Take over / Hand back control, and E2E-encrypted iOS & Android mobile approvals.
+
+### Links
+- [Website](https://pibot.space)
+- [GitHub](https://github.com/w01fb0ss/PiBot)
+</details>
+
 ## [Private GPT](https://www.privategpt.io/)
 Tool for private interaction with your documents
 
