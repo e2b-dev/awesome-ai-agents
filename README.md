@@ -2309,6 +2309,26 @@ Pezzo is a development toolkit designed to streamline prompt design, version man
 - [GitHub](https://github.com/pezzolabs/pezzo)
 </details>
 
+## [PokerPilot](https://github.com/agentmonger/PokerPilot)
+Planning poker facilitated by a locally-running AI Scrum Master
+
+<details>
+
+### Category
+Productivity
+
+### Description
+- Planning-poker web app where a local Llama model (Ollama, LangGraph ReAct agent) acts as the Scrum Master
+- Facilitates the session: moderates ticket discussion with cards hidden, captures requested ticket edits for human review, analyzes the vote spread, proposes a consensus estimate
+- Every write to Jira requires human approval — the agent facilitates, people decide
+- Runs 100% locally via Ollama — the backlog never leaves your machine
+- `docker compose up` spins up a full demo with a seeded backlog, no Jira account needed
+
+### Links
+- [GitHub](https://github.com/agentmonger/PokerPilot)
+- [Demo video (v0.1.0)](https://github.com/agentmonger/PokerPilot/releases/tag/v0.1.0)
+</details>
+
 ## [Private GPT](https://www.privategpt.io/)
 Tool for private interaction with your documents
 
