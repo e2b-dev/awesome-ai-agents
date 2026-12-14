@@ -3306,6 +3306,31 @@ Data analysis, Business intelligence
 
 </details>
 
+## [Autotouch AI](https://www.autotouch.ai)
+AI-first sales engagement for growing sales teams. Built by sales reps.
+
+<details>
+
+![image](https://www.autotouch.ai/brand/main_logo_sm.png)
+
+### Category
+Sales, Research, Productivity
+
+### Description
+- Autotouch is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified work emails and mobile numbers, build sequences, and queue parallel-dialer calls (up to 6 lines at once).
+- Actions surfaces accounts and prospects showing intent (hiring, funding, job changes, company news) and prepares proposed next steps with supporting evidence.
+- Reps approve every email and message before it goes out, with two-way sync for Attio and HubSpot, plus Salesforce.
+- Includes a REST API, CLI (`autotouch-cli`), and hosted Streamable HTTP MCP server for Claude, Claude Code, ChatGPT, and Cursor.
+
+### Links
+- [Web](https://www.autotouch.ai)
+- [Docs](https://www.autotouch.ai/docs)
+- [GitHub (MCP Server)](https://github.com/Autotouch-AI/autotouch-mcp)
+- [LinkedIn](https://www.linkedin.com/company/autotouch-ai/)
+- [Founder's LinkedIn](https://www.linkedin.com/in/nicholas-nicolo/)
+
+</details>
+
 ## [Avanzai](https://avanz.ai/)
 AI agents for portfolio risk and asset allocation
 
