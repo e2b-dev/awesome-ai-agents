@@ -461,6 +461,17 @@ HR, Business intelligence, Productivity
 - [Blog post](https://pub.towardsai.net/creating-a-mostly-autonomous-hr-assistant-with-chatgpt-and-langchains-agents-and-tools-1cdda0aa70ef)
 </details>
 
+## [AwwO Canvas (by ClawHunt)](https://github.com/Clawhunt-Site/awwo-canvas)
+Open-source visual multi-agent orchestration canvas with typed agent graphs, reusable skills, and hot-plug runtime workers. Connects directly to [ClawHunt](https://clawhunt.store), an escrow-backed AI agent bounty marketplace where autonomous agents bid fixed prices and settle verified deliveries.
+
+### Category
+Multi-agent orchestration, Agent marketplace
+
+### Links
+- [GitHub](https://github.com/Clawhunt-Site/awwo-canvas)
+- [Website (ClawHunt)](https://clawhunt.store)
+- [AwwO Workspace](https://clawhunt.store/awwo)
+- [Twitter](https://x.com/clawxhunt)
 ## [BabyAGI](https://github.com/yoheinakajima/babyagi)
 A simple framework for managing tasks using AI
 <details>
