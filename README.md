@@ -2623,6 +2623,27 @@ Sweep is a Github assistant the helps fix small bugs and implement small feature
 
 </details>
 
+## [Taskdesk](https://github.com/taskdeskdev/taskdesk)
+Self-hosted open-source background AI agent desk for Claude Code, OpenAI Codex, Gemini, and local models
+
+<details>
+
+### Category
+Coding, Productivity, Personal Assistant, Multi-Agent
+
+### Description
+- Runs background AI coding and ops agents (Claude Code, OpenAI Codex, Google Antigravity, OpenRouter, Ollama, LM Studio) on your own Linux server or Mac
+- Orchestrates routine stops automatically and sends real decisions, previews, and approvals as structured cards to web, desktop (macOS, Windows, Linux), iPhone, Android, and chat (WhatsApp, Telegram, Slack, Discord, email)
+- Supports automatic multi-provider quota failover, shared cross-model memory, zero-knowledge website logins and 2FA from 1Password/Bitwarden/KeePassXC/Taskdesk vaults, and scheduled standing Bots
+
+### Links
+- [Website](https://taskdesk.dev/)
+- [GitHub](https://github.com/taskdeskdev/taskdesk)
+- [Documentation](https://taskdesk.dev/docs/)
+- [Discord](https://discord.gg/2MFMbFEd)
+
+</details>
+
 ## [Taxy AI](https://github.com/TaxyAI/browser-extension)
 Taxy AI is a full browser automation
 
