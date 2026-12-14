@@ -3927,6 +3927,28 @@ Data analysis, Business intelligence
 
 </details>
 
+## [Ducoro](https://ducoro.ai/)
+Local-first personal AI Chief of Staff for ongoing work and life goals
+
+<details>
+
+### Category
+Personal assistant, Productivity, Local-first workspace
+
+### Description
+- Local-first personal AI Chief of Staff that organizes each multi-week or multi-month goal inside its own local folder (Space) with files, recurring schedules, interactive HTML Boards, and auditable history.
+- Connects existing command-line coding subscriptions (Claude Code, Codex, Cursor, Antigravity, Grok Build, Kimi Code, Devin, Qoder CLI, and OpenCode, including 7 engines via the open Agent Client Protocol / ACP), BYOK/local models, or optional hosted models.
+- Runs as a desktop app on Apple silicon Mac or a background service on macOS, Windows, and Linux, with end-to-end encrypted mobile browser access (`app.ducoro.ai`) and explicit Inbox approval boundaries.
+
+### Links
+- [Website](https://ducoro.ai/)
+- [Docs](https://ducoro.ai/docs/)
+- [GitHub](https://github.com/ducoro)
+- [X](https://x.com/ducoro_ai)
+- [Discord](https://discord.gg/kykymVANZe)
+
+</details>
+
 ## [Duckie AI](https://duckie.ai/)
 Team of AI SW development companions (Ducklings)
 
