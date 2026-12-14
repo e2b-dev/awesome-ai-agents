@@ -1639,6 +1639,22 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [HeyCC](https://heycc.fun/)
+
+### Category
+Personal assistant, Mobile AI agent, Multi-agent
+
+### Description
+HeyCC is a native direct-to-provider BYOK (Bring Your Own Key) mobile AI agent for iOS, iPadOS, macOS, and Android. Connect 172+ LLM providers (Claude, GPT, Gemini, DeepSeek, OpenRouter, or custom LAN Ollama/vLLM endpoints) with zero relay servers, run remote MCP tools (Streamable HTTP & SSE) with explicit human confirmation, turn voice recordings into action plans and Markdown Library deliverables, and use an Android Power Edition with off-screen VirtualDisplay automation and an offline Ubuntu sandbox.
+
+### Links
+- [Website](https://heycc.fun/)
+- [GitHub Community & Releases](https://github.com/Heycc-app/Heycc-community)
+- [Mobile MCP Client Guide](https://heycc.fun/mcp-client-mobile/)
+- [Direct BYOK Privacy Architecture](https://heycc.fun/byok-ai-privacy/)
+
+---
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
