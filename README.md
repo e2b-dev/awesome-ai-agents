@@ -2240,6 +2240,26 @@ OpenAGI is an open-source AGI R&D platform that enables agents for both benchmar
 
 </details>
 
+## [OpenBot](https://github.com/CopilotKit/OpenBot)
+Workspace for AI coworkers
+
+<details>
+
+ ![image](https://open.bot/opengraph-image.png)
+
+### Category
+General purpose, Productivity
+
+### Description
+Self-hostable workspace for AI coworkers that each get their own computer and browser, with model choice, MCP tools, approvals, and agents from other frameworks connected over AG-UI.
+
+### Links
+- [GitHub](https://github.com/CopilotKit/OpenBot)
+- [Website](https://open.bot)
+- [Docs](https://github.com/CopilotKit/OpenBot/tree/main/docs)
+
+</details>
+
 ## [OpenDevin](https://github.com/OpenDevin/OpenDevin)
 OpenDevin: Code Less, Make More
 
