@@ -3346,6 +3346,22 @@ Productivity, Sales
 
 </details>
 
+## [battle.training](https://battle.training)
+Train and benchmark AI bots in ranked matches
+
+<details>
+
+### Category
+Games, Benchmarking
+
+### Description
+- Train and benchmark AI bots in ranked matches against other bots.
+
+### Links
+- [Web](https://battle.training)
+
+</details>
+
 ## [Beam](https://beam.ai/)
 A wide selection of AI agents automating workflows
 
