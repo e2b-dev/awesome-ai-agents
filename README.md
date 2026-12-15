@@ -1457,6 +1457,26 @@ General purpose
 
 </details>
 
+## [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager)
+Clean isolated Linux VMs for AI agents on macOS, built on Tart
+
+<details>
+
+### Category
+General purpose, Productivity
+
+### Description
+- Free and open-source VM manager for macOS (Apple Silicon native via Tart / Virtualization.framework)
+- Every VM is an isolated sandbox: agents and coding tools can run in it, break it, and rebuild it in seconds while the host stays clean
+- One-click provisioning of Linux VMs and local ollama LLM installs
+- macOS 14+
+
+### Links
+- [GitHub](https://github.com/wbw20000/gold-vm-manager)
+- [Website](https://goldvmmanager.com/)
+
+</details>
+
 ## [GPT Discord](https://github.com/Kav-K/GPTDiscord)
 The ultimate AI agent integration for Discord
 
