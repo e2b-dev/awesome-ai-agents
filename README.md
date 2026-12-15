@@ -4208,6 +4208,25 @@ GoCharlie is a multimodal content creation autonomous agent.
 </details>
 
 
+## [Gonka Code](https://github.com/mustafa8907-png/gonka-code)
+AI coding agent powered by the Gonka decentralized GPU network
+
+<details>
+
+### Category
+Coding
+
+### Description
+- Open-source terminal coding agent (Rust TUI) that reads, patches, and runs code in a local checkout, with inline diff approvals, checkpoints, sessions, and parallel sub-agents
+- Runs on models served by Gonka decentralized GPU network brokers with a bring-your-own-key setup, and also supports Anthropic, OpenAI, Gemini, or any OpenAI-compatible endpoint
+
+### Links
+- [GitHub](https://github.com/mustafa8907-png/gonka-code)
+- Author: [mustafa8907-png](https://github.com/mustafa8907-png)
+
+</details>
+
+
 ## [Graphlit](https://www.graphlit.com/)
 API-first data platform for building apps with AI
 
