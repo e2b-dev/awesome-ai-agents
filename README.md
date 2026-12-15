@@ -1385,6 +1385,25 @@ Build-your-own (agent-builing frameworks and platforms)
 </details>
 
 
+## [Flux](https://github.com/flux-systems-dev/flux)
+Single-binary Rust durable execution engine for AI agents and Temporal workflows
+
+<details>
+
+### Category
+Build-your-own (agent-building frameworks and platforms), SDK for AI apps, Multi-agent, Supports open-source models
+
+### Description
+- Single-binary Rust durable execution server (`fluxd`) with 1-line Python and TypeScript AI agent auto-instrumentation: records every LLM and tool call into an embedded append-only WAL so crashed agent runs resume from the exact failed step without re-running finished calls or burning duplicate tokens.
+- Supports live copy-on-write workflow forking (`fork(N)`) to branch an agent mid-run across parallel strategies/models, native 64 MiB content-addressed payloads (no S3 workarounds for large context/DOM snapshots), built-in Web Console (`:9090/ui/`), and full wire compatibility with all 7 official Temporal SDKs.
+
+### Links
+- [GitHub](https://github.com/flux-systems-dev/flux)
+- [Web & Live Agent Trace](https://tryflux.dev/#agents)
+- [Docs](https://tryflux.dev/docs)
+
+</details>
+
 ## [Friday](https://github.com/amirrezasalimi/friday/)
 AI developer assistant for Node.js
 
