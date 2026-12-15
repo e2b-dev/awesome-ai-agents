@@ -2183,6 +2183,27 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OAra Prometheus](https://github.com/OAraLabs/Prometheus)
+Local-first AI agent daemon and native desktop cockpit (OAra Beacon) for hardware you own
+<details>
+
+### Category
+General purpose, Coding, Personal assistant
+
+### Description
+OAra Prometheus is an MIT-licensed, local-first AI agent daemon built for running on your own hardware (llama.cpp, Ollama, LM Studio, vLLM, or cloud keys) with a native Electron/React desktop cockpit ([OAra Beacon](https://github.com/OAraLabs/Beacon)).
+- Model Adapter Layer that repairs and constrains tool calls for open/local models (including GBNF grammar constraints on llama.cpp)
+- Durable SQLite lossless context management, human-readable `MEMORY.md`/`USER.md`, and an Obsidian-compatible compiled wiki
+- Security gate with explicit approval queues, Linux AppArmor/bubblewrap & macOS Seatbelt floors, and optional OpenShell sandbox containment
+- OAuth 2.1 + PKCE remote MCP server support, offline zero-network interactive HTML artifacts (with PNG/PDF/HTML export), SkillForge workflow recording, and sandboxed iterate-to-green coding runs
+
+### Links
+- [GitHub (Prometheus Daemon)](https://github.com/OAraLabs/Prometheus)
+- [GitHub (Beacon Desktop Cockpit)](https://github.com/OAraLabs/Beacon)
+- [Website](https://oara.ai)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
