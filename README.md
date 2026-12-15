@@ -2395,6 +2395,25 @@ Coding
 
 </details>
 
+## [RunbookPilot](https://github.com/yuzhang-zhong/runbookpilot)
+Incident investigation and recovery verification in a sandbox
+<details>
+
+### Category
+DevOps and incident response
+
+### Description
+- Qwen uses read-only MCP tools to examine deployments, metrics and logs.
+- A human reviews the proposed change before the sandbox applies it. A separate health check verifies recovery.
+- The hosted walkthrough uses preset data. Running the model-backed workflow requires the local API.
+
+### Links
+- [Source code and setup](https://github.com/yuzhang-zhong/runbookpilot)
+- [Interactive walkthrough](https://yuzhang-zhong.github.io/runbookpilot/)
+- [Architecture](https://github.com/yuzhang-zhong/runbookpilot/blob/main/docs/architecture.md)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
