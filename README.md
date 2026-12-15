@@ -1639,6 +1639,19 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [IncoDesk](https://incodesk.com/)
+
+### Category
+Supply chain, trade compliance, MCP server
+
+### Description
+Local-first international trade workstation and deterministic Model Context Protocol (MCP) server built by ChinaBrandPath (Jinhua Wozan Technology Co., Ltd.) for AI agents handling 18-digit China USCC supplier entity verification, WCO 6-digit HS tariff lookups, and DDP/CIF/FOB landed-cost modeling.
+
+### Links
+- [Website](https://incodesk.com/)
+- [GitHub MCP Server](https://github.com/yinghang815-create/incodesk-mcp)
+- [Free Browser Importer Workbench](https://tools.chinabrandpath.com/)
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
