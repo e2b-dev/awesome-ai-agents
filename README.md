@@ -1023,6 +1023,24 @@ An AI code assistant from Sourcegraph that writes code and answers questions for
 
 </details>
 
+## [computer-use-mini](https://github.com/joenayer/computer-use-mini)
+Single zero-`unsafe` Rust binary giving AI agents full local desktop and signed-in Chrome control over one HTTPS MCP URL
+
+<details>
+
+### Category
+Computer Use, Productivity, Coding
+
+### Description
+- Single zero-`unsafe` Rust binary (~8 MB idle RAM, 21 tools, <5k schema tokens) giving Gemini, Claude, ChatGPT, Cursor, and VS Code full local desktop and signed-in Chrome control over one HTTPS MCP URL.
+- Cross-platform support across Windows, Linux, and macOS with zero Docker required.
+- MIT / Apache-2.0 dual-licensed (latest release: v0.10.27).
+
+### Links
+- [GitHub](https://github.com/joenayer/computer-use-mini)
+
+</details>
+
 ## [Continue](https://continue.dev/)
 Open-source autopilot for software development
 
