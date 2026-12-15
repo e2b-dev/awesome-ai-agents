@@ -1953,6 +1953,24 @@ Magick is an AIDE for creating, deploying, scaling, and monetizing useful AI age
 
 </details>
 
+## [MeetSpot](https://github.com/calderbuild/MeetSpot)
+Fair multi-person meeting point AI agent combining geometric center optimization with LLM constraint parsing.
+
+<details>
+
+### Category
+Personal assistant, Multi-agent, Recommendation
+
+### Description
+MeetSpot resolves group meeting location selection by combining geometric center calculation with LLM constraint parsing across participants' locations, commute preferences, and venue filters. Built with Python and FastAPI, it won 2nd Prize at the Soul App Agent Hackathon Final and runs open-source under MIT.
+
+### Links
+- [GitHub](https://github.com/calderbuild/MeetSpot)
+- [Live Demo](https://meetspot-irq2.onrender.com/)
+- [Author Website](https://calderbuild.github.io/)
+
+</details>
+
 ## [MemFree](https://github.com/memfreeme/memfree)
 Open Source Hybrid AI Search Engine
 
