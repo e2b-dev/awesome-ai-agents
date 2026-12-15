@@ -2309,6 +2309,29 @@ Pezzo is a development toolkit designed to streamline prompt design, version man
 - [GitHub](https://github.com/pezzolabs/pezzo)
 </details>
 
+## [Pilot](https://github.com/yunjianmanbu/pilot)
+Open-source desktop AI coding agent that works inside a local workspace folder
+
+<details>
+
+ ![image](https://raw.githubusercontent.com/yunjianmanbu/pilot/main/build/icon.png)
+
+### Category
+Coding
+
+### Description
+Pilot is an open-source desktop AI coding agent (Electron) that works inside a local workspace folder: it reads, searches and edits files with precise patches, runs whitelisted commands, shows unified diffs with per-file undo, and saves checkpoints you can roll back to.
+- Four permission modes: all-auto, read-only auto, approve each tool, and plan
+- The agent loop runs in the main process; chat, mobile takeover (Pilot Link) and `pilot serve` are extra surfaces onto the same loop
+- Memory, scheduled tasks, plugins and skills, plus a stdio MCP client
+- Native DeepSeek-V4 support (deepseek-v4-pro / deepseek-flash, 1M context), plus OpenAI, Anthropic, Gemini, Qwen and other providers
+
+### Links
+- [GitHub](https://github.com/yunjianmanbu/pilot)
+- [Website](https://pilot.medpilot.cc)
+
+</details>
+
 ## [Private GPT](https://www.privategpt.io/)
 Tool for private interaction with your documents
 
