@@ -2309,6 +2309,27 @@ Pezzo is a development toolkit designed to streamline prompt design, version man
 - [GitHub](https://github.com/pezzolabs/pezzo)
 </details>
 
+## [PodGents](https://podgents.com)
+Self-hosted multi-agent workspace turning 30+ coding CLIs into a team that ships
+
+<details>
+
+### Category
+Coding, Multi-agent, DevOps
+
+### Description
+PodGents is a source-available, self-hosted workspace powered by a single Go binary and PostgreSQL 16 (no Redis or Kafka) that brings humans and 30+ native coding CLIs together.
+- Bring your own CLI subscriptions (Claude Code, Codex, Gemini CLI, Cursor Agent, Pi, OpenCode, and more) with local Skills, MCP servers, and zero token markup
+- Free multi-agent discussions with full tool-trace visibility
+- Spatial Console, one-click multi-cluster Kubernetes delivery with atomic rollback, and 24/7 Auto-Ops
+
+### Links
+- [Website](https://podgents.com)
+- [Documentation](https://podgents.com/docs)
+- [GitHub](https://github.com/podgents/podgents)
+- [Discord](https://discord.gg/pbvfu7vTm)
+</details>
+
 ## [Private GPT](https://www.privategpt.io/)
 Tool for private interaction with your documents
 
