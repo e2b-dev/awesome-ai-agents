@@ -874,6 +874,30 @@ Exploration of Large Scale Language Model Society](https://ghli.org/camel.pdf)
 
 </details>
 
+## [Chase](https://github.com/iglm/chase)
+A lightweight personal agent in a single Go binary that does frequent work locally at 0 tokens
+
+<details>
+
+![Chase on a Colombian coffee farm](https://raw.githubusercontent.com/iglm/chase/main/docs/assets/hero-chase.webp)
+
+### Category
+General purpose, Personal assistant
+
+### Description
+- Chase is a personal agent by Lucas Mateo Tabares Franco, named after his Shih Tzu. It runs as one Go binary on desktop, server, Termux or Android, and through Telegram or WhatsApp.
+- Frequent work is handled by deterministic local tools and Markdown brain memory at 0 tokens. The model is called last, under a hard budget, only for open questions or synthesis.
+- It works complete and alone, offline for frequent work, with no server required. Provider choice is a dropdown (7API preset, OpenRouter, local 9Router, OmniRouter.app, OmniRoute, Ollama and other OpenAI-compatible APIs).
+- Evidence in the repo includes a measured 772-token task versus 15,565 for a heavier agent on the same job, plus 1,000 offline tests.
+
+### Links
+- [GitHub](https://github.com/iglm/chase)
+- [Releases](https://github.com/iglm/chase/releases)
+- [Providers](https://github.com/iglm/chase/blob/main/docs/proveedores.en.md)
+- Author: Lucas Mateo Tabares Franco
+
+</details>
+
 ## [ChatArena](https://www.chatarena.org/)
 A chat tool for multi agent interaction
 
