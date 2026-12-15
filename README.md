@@ -4975,6 +4975,26 @@ Build-your-own, no-code, web UI
 
 </details>
 
+## [Proofile](https://proofile.ai/)
+Autonomous OSINT & public-records due diligence AI agent
+
+<details>
+
+### Category
+Research, Security, Business intelligence, OSINT
+
+### Description
+- Runs parallel public-records, corporate-registry, litigation, Wayback Machine, and cross-platform social searches in ~60 seconds with zero subject notification.
+- Includes a 100% free zero-signup Website Scam, Domain-Age (RDAP) & Username Checker (`https://proofile.ai/scam-checker`) with an open no-key CORS JSON API (`GET https://proofile.ai/api/quick-check?q=<domain|@handle>`).
+- Offers strictly one-time personal verification dossiers (`$4.99`) and B2B counterparty/vendor due diligence Executive PDFs (`$49`) with zero recurring subscriptions.
+
+### Links
+- [Web](https://proofile.ai/)
+- [Business Due Diligence](https://proofile.ai/diligence)
+- [Free Scam Checker & Public API](https://proofile.ai/scam-checker)
+
+</details>
+
 ## [Q, ChatGPT for Slack](https://q-bot.suchica.com/)
 AI workforce on Slack for under-resourced SMEs
 
