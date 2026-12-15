@@ -1049,6 +1049,28 @@ Coding
 
 </details>
 
+## [CoreMan](https://github.com/wxkingstar/CoreMan)
+Self-hosted AI teammates for Feishu/Lark and WeCom, powered by Claude Code and Codex
+<details>
+
+### Category
+Productivity, Coding, Multi-agent
+
+### Description
+- Open-source (MIT), self-hosted platform that runs coding agents (Claude Code, Codex CLI, OpenCode) as AI teammates inside Feishu/Lark and WeCom chats
+- Features:
+	- Create a chat bot by scanning a QR code, no public IP needed
+	- Every request runs with the asking person's own permissions; write actions go through confirmation cards
+	- Internal systems are connected through a catalog and platform proxy, with in-flow authorization
+	- Dispatcher and task board that assigns work to agents and follows it to completion
+	- Runs on your own machines, with automatic seat/quota switching between runtimes
+
+### Links
+- [GitHub](https://github.com/wxkingstar/CoreMan)
+- [Releases](https://github.com/wxkingstar/CoreMan/releases)
+
+</details>
+
 ## [CrewAI](https://github.com/joaomdmoura/crewai)
 Framework for orchestrating role-playing agents
 <details>
