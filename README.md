@@ -946,6 +946,31 @@ Science, Chemistry
 
 </details>
 
+## [Clayrune](https://github.com/clayrune-io/clayrune)
+Local dashboard for running many AI coding agents across projects
+
+<details>
+
+![Image](https://github.com/clayrune-io/clayrune/raw/master/docs/assets/demo.gif)
+
+### Category
+Coding, Multi-agent
+
+### Description
+
+- Runs Claude Code, Codex, Gemini CLI and Qwen Code agents in parallel across many projects from one board
+- Flags the agents that are waiting on a human answer
+- Scheduler (once, daily, interval, cron) and standing briefs for unattended runs
+- Per-project memory that agents read before they start
+- Phone companion over a secure tunnel; Windows, macOS and Linux; MIT
+
+### Links
+- [GitHub](https://github.com/clayrune-io/clayrune)
+- [Website](https://clayrune.io)
+- [Live demo](https://clayrune.io/demo)
+
+</details>
+
 ## [Clippy](https://github.com/ennucore/clippy/)
 Agent that can plan, write, debug, and test code
 
