@@ -2902,6 +2902,29 @@ XAgent is an open-source experimental Large Language Model (LLM) driven autonomo
 
 </details>
 
+## [xopc](https://github.com/xopcai/xopc)
+Open-source, local-first personal AI agent with governed memory and live browser takeover
+
+<details>
+
+### Category
+Personal Assistant, General purpose
+
+### Description
+- **Governed memory**: Confirmed facts and unconfirmed inferences are kept separate, traceable to evidence and editable; deleted items are tombstone-protected so they are not silently re-learned.
+- **Delegation with verifiable delivery**: Hand off multi-step work with explicit acceptance criteria, steer running tasks, and check the actual files and checks on the Task card.
+- **Live browser and Computer Use**: Watch the agent work in the built-in browser or desktop Computer Use (macOS and Windows x64 preview), approve high-impact actions, and take over or hand back control in one click.
+- **Local-first**: Core state stays on your machine under `~/.xopc/`; bring your own API keys or use local models (Ollama, LM Studio, vLLM).
+- **Every surface**: Desktop, web, terminal, mobile, and 7 messaging channels (WeChat, Feishu/Lark, DingTalk, WeCom, Telegram, Slack, Discord).
+- **Open ecosystem**: Skills and bidirectional MCP; can run Codex, Claude Code, or Antigravity alongside its native agent. MIT licensed.
+
+### Links
+- [Website](https://xopc.ai)
+- [Documentation](https://xopcai.github.io/xopc/)
+- [GitHub](https://github.com/xopcai/xopc)
+- [npm](https://www.npmjs.com/package/@xopcai/xopc)
+</details>
+
 ## [yAgents](https://github.com/yeagerai/yeagerai-agent)
 Capable of designing, coding and debugging tools
 
