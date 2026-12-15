@@ -321,25 +321,25 @@ General purpose, Personal assistant, Productivity
 </details>
 
 ## [Anti-Amnesiac Agent](https://github.com/srimworks/anti-amnesiac-agent)
+Zero-dependency coding-agent memory skill & lifecycle hooks eliminating cross-session and post-compaction amnesia
+<details>
 
-<p>
-<a href="https://github.com/srimworks/anti-amnesiac-agent"><img src="https://img.shields.io/github/stars/srimworks/anti-amnesiac-agent?style=social" alt="GitHub stars"></a>
-</p>
-
-Zero-dependency Python agent skill & lifecycle-hook architecture (`v7.2-OSS`, MIT) that eliminates cross-session AI coding agent context loss and post-compaction amnesia across Antigravity, Claude Code, Cursor, OpenAI Codex, and GitHub Copilot. Combines Turn-1 Shift-Change Workset Batons (`~343` tokens), KV-cache preservation (`98.8%` zero-byte turns, `49.5 ms` p50), pure-Python SHA-256 `[STALE_CHECK]` file guards, prompt-injection quarantine, and an optional PostgreSQL 16 + `pgvector` Research Vault `$0` Shield.
+![Anti-Amnesiac Agent Architecture](https://raw.githubusercontent.com/srimworks/anti-amnesiac-agent/main/assets/fig1_architecture_workflow.png)
 
 ### Category
 Coding, Memory, Productivity, Build your own
 
 ### Description
-Audited across 93 live engineering chats (1,705 explicit user turns, 14,565 hook calls) with 0 human reminder turns (95% CI [0.000%, 0.225%]), 99.23% repo-bound Turn-1 delivery, 0 hook errors, and 8.6x–14.2x net token ROI. Works in 100% Local-Only Mode (`npx skills add srimworks/anti-amnesiac-agent`).
+- Zero-dependency Python stdlib lifecycle hooks (`SessionStart` / `PreInvocation` / `Stop`) and universal installable skill (`npx skills add srimworks/anti-amnesiac-agent`) for Antigravity, Claude Code, Cursor, OpenAI Codex, and GitHub Copilot.
+- Turn-1 Shift-Change Workset Batons (`~343` tokens) with KV-cache preservation (`98.8%` zero-byte turns, `49.5 ms` p50), pure-Python SHA-256 `[STALE_CHECK]` file guards, prompt-injection quarantine, and optional PostgreSQL 16 + `pgvector` Research Vault.
+- Audited across `93` live engineering chats (`1,705` user turns, `14,565` hook calls) with `0` reminder turns (95% CI `[0.000%, 0.225%]`), `99.23%` repo-bound Turn-1 delivery, and `8.6x–14.2x` net token ROI.
 
 ### Links
 - [GitHub](https://github.com/srimworks/anti-amnesiac-agent)
-- [Technical White Paper (PDF)](https://github.com/srimworks/anti-amnesiac-agent/releases/download/v1.1.0/zero_amnesia_agentic_engineering.pdf)
-- [Engineering Blog](https://srimworks.com/blogs/zero-amnesia-agentic-engineering/)
+- [Technical Blog](https://srimworks.com/blogs/zero-amnesia-agentic-engineering/)
+- [White Paper (PDF)](https://github.com/srimworks/anti-amnesiac-agent/releases/download/v1.1.0/zero_amnesia_agentic_engineering.pdf)
 
----
+</details>
 
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
