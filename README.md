@@ -95,6 +95,23 @@ General purpose, Build your own, Multi-agent
 - [GitHub](https://github.com/HumanSignal/Adala)
 </details>
 
+## [AEGIS-Evidence Protocol](https://github.com/zopair/AEGIS-Evidence)
+Cryptographic execution receipts for AI agent tool calls
+<details>
+
+### Category
+Infrastructure, Tooling, Auditing
+
+### Description
+- **Signed receipts**: `wrapTool(toolName, fn, signer)` wraps any agent tool; each call emits an ECDSA P-256 receipt over the SHA-256 hashes of its input and output, and payloads never enter the receipt.
+- **Hash chain**: every receipt carries the previous receipt's hash, so one altered character breaks verification at that step and the verifier names the position.
+- **Offline verifier**: CLI (exits non-zero on tamper) plus a browser verifier and `#proof=` links, no backend.
+
+### Links
+- [GitHub](https://github.com/zopair/AEGIS-Evidence)
+- [Live verifier](https://zopair.github.io/AEGIS-Evidence/proof/)
+</details>
+
 ## [Agent4Rec](https://github.com/LehengTHU/Agent4Rec)
 Recommender system simulator with 1,000 agents
 
