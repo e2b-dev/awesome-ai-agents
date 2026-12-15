@@ -4847,6 +4847,27 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [OpeningsFirst](https://openingsfirst.com/ai)
+Job search agent for ChatGPT and Claude
+
+<details>
+
+### Category
+Productivity
+
+### Description
+- Reads 150,000+ employers' own career pages in the US and India, so new jobs show up the day they are posted
+- Approved app in the ChatGPT app directory; remote MCP server (OAuth) for Claude and other MCP clients
+- Finds jobs by role, level, place, pay and company; checks visa sponsors; tailors a résumé to a job and prepares applications, with the user approving each step
+- Remembers the user's search: résumé, target roles, saved jobs, applications and follow-ups
+
+### Links
+- [Website](https://openingsfirst.com)
+- [MCP server docs](https://github.com/arpitpatel25/openingsfirst-mcp)
+
+</details>
+
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
