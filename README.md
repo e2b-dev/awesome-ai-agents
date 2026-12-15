@@ -946,6 +946,30 @@ Science, Chemistry
 
 </details>
 
+## [Clatterforge](https://github.com/mwhobrey/clatterforge)
+Local-first forge for coding agents: you approve the scope, a separate verifier checks the result
+
+<details>
+
+![Image](https://raw.githubusercontent.com/mwhobrey/clatterforge/main/site/shots/review.png)
+
+### Category
+Coding
+
+### Description
+- Local-first desktop app, CLI, HTTP API and MCP server for supervised coding agents. Alpha.
+- You approve one assignment (scope, worker, verifier and limits). Supported coding CLIs, such as Codex and Cursor, work in an isolated Git worktree.
+- A separate verifier decides pass or fail. What the agent claims about its own work is recorded, not treated as proof.
+- An accepted change is applied as unstaged edits, or delivered as a commit on a new branch (optionally pushed as a pull request). Neither happens automatically.
+- Optional local model (Ollama) for planning. Apache-2.0. Windows, macOS and Linux.
+
+### Links
+- [GitHub](https://github.com/mwhobrey/clatterforge)
+- [Web](https://mwhobrey.github.io/clatterforge/)
+- [Latest release](https://github.com/mwhobrey/clatterforge/releases/latest)
+
+</details>
+
 ## [Clippy](https://github.com/ennucore/clippy/)
 Agent that can plan, write, debug, and test code
 
