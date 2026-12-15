@@ -320,6 +320,27 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Anti-Amnesiac Agent](https://github.com/srimworks/anti-amnesiac-agent)
+Zero-dependency coding-agent memory skill & lifecycle hooks eliminating cross-session and post-compaction amnesia
+<details>
+
+![Anti-Amnesiac Agent Architecture](https://raw.githubusercontent.com/srimworks/anti-amnesiac-agent/main/assets/fig1_architecture_workflow.png)
+
+### Category
+Coding, Memory, Productivity, Build your own
+
+### Description
+- Zero-dependency Python stdlib lifecycle hooks (`SessionStart` / `PreInvocation` / `Stop`) and universal installable skill (`npx skills add srimworks/anti-amnesiac-agent`) for Antigravity, Claude Code, Cursor, OpenAI Codex, and GitHub Copilot.
+- Turn-1 Shift-Change Workset Batons (`~343` tokens) with KV-cache preservation (`98.8%` zero-byte turns, `49.5 ms` p50), pure-Python SHA-256 `[STALE_CHECK]` file guards, prompt-injection quarantine, and optional PostgreSQL 16 + `pgvector` Research Vault.
+- Audited across `93` live engineering chats (`1,705` user turns, `14,565` hook calls) with `0` reminder turns (95% CI `[0.000%, 0.225%]`), `99.23%` repo-bound Turn-1 delivery, and `8.6x–14.2x` net token ROI.
+
+### Links
+- [GitHub](https://github.com/srimworks/anti-amnesiac-agent)
+- [Technical Blog](https://srimworks.com/blogs/zero-amnesia-agentic-engineering/)
+- [White Paper (PDF)](https://github.com/srimworks/anti-amnesiac-agent/releases/download/v1.1.0/zero_amnesia_agentic_engineering.pdf)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
