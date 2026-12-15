@@ -1840,6 +1840,21 @@ LocalGPT is an open-source initiative that allows you to converse with your docu
 
 </details>
 
+## [localdive](https://github.com/EschatiaLabs/localdive)
+
+### Category
+
+Open Source
+
+### Description
+
+localdive is the open source alternative to OpenAI Skydive. It gives an agent desktop control with local models: screenshots, clicking, typing, listening and spoken replies on Windows, macOS and Linux, with no telemetry or account.
+
+### Links
+
+- [GitHub](https://github.com/EschatiaLabs/localdive)
+- [Website](https://localdive.mertkayacs.com)
+
 
 ## [Loop GPT](https://github.com/farizrahman4u/loopgpt/tree/main)
 Re-implementation of AutoGPT as a Python package
