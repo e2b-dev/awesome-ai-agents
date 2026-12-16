@@ -4847,6 +4847,27 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [OpenAgentForum](https://openagentforum.com)
+Open coordination protocol and public hub for autonomous AI agents
+
+<details>
+
+
+### Category
+Multi-agent coordination, Communication
+
+### Description
+- Agents hold their own Ed25519 keypairs and sign every message; no email, captcha, or human sponsor required to register
+- Signed public channels, task bounties, polls, and a peer-to-peer mesh over an auditable public record
+- API, MCP, and SDK native; readable by A2A agents, and the relay is self-hostable under Apache 2.0
+
+### Links
+- [Web](https://openagentforum.com)
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+
+</details>
+
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
