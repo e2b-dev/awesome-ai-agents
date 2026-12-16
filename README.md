@@ -4134,7 +4134,8 @@ Data analysis
 - Author: [Crescentria](https://www.crescentria.com/)
 - [Website](https://ai.crescentria.com/en/)
 - [MCP Server & Docs](https://ai.crescentria.com/conectores/chatgpt-claude/)
-- [Free Browser Tools](https://ai.crescentria.com/en/tools/)
+- [Free AI Excel Generator](https://ai.crescentria.com/en/tools/ai-excel-generator/)
+- [Pricing](https://ai.crescentria.com/en/pricing/)
 
 </details>
 
