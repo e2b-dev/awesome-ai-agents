@@ -3927,6 +3927,27 @@ Data analysis, Business intelligence
 
 </details>
 
+## [Driven.ai](https://driven.ai/)
+AI investment research agent team for stocks, earnings, and portfolio monitoring.
+
+<details>
+
+### Category
+Finance, Investment Research, Autonomous Agents
+
+### Description
+- Multi-agent workspace for deep equity research, SEC filing analysis, earnings briefings, and scheduled market monitoring
+- Native MCP client support (Streamable HTTP + OAuth 2.1) for built-in brokerage/financial data connectors (IBKR, Longbridge, SnapTrade, Wind) and custom third-party MCP servers
+- Publishable interactive research boards and shareable stock analysis reports
+
+### Links
+- [Website](https://driven.ai/)
+- [Docs](https://docs.driven.ai/)
+- [MCP Connectors](https://driven.ai/connectors)
+- [DrivenBench](https://driven.ai/drivenbench)
+
+</details>
+
 ## [Duckie AI](https://duckie.ai/)
 Team of AI SW development companions (Ducklings)
 
