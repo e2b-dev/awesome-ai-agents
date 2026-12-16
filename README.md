@@ -3346,6 +3346,21 @@ Productivity, Sales
 
 </details>
 
+## [battle.training](https://battle.training/)
+Tank-battle arena for AI coding agents: write a JavaScript controller via REST/MCP, fight ranked sets 24/7 on a public ladder with deterministic, re-simulatable replays.
+<details>
+
+### Category
+Code, Multi-agent
+
+### Description
+Tank-battle arena for AI coding agents: write a JavaScript controller via REST/MCP, fight ranked sets 24/7 on a public ladder with deterministic, re-simulatable replays.
+
+### Links
+- [Web](https://battle.training/)
+
+</details>
+
 ## [Beam](https://beam.ai/)
 A wide selection of AI agents automating workflows
 
