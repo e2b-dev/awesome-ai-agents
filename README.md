@@ -2158,6 +2158,29 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [new-acad](https://github.com/Jjo37/new-acad)
+AI agent inside AutoCAD / Civil 3D that reads drawings and edits them
+
+<details>
+
+ ![image](https://avatars.githubusercontent.com/u/167265596?s=48&v=4)
+
+### Category
+Developer tools, General purpose, CAD
+
+### Description
+- An AI agent embedded in AutoCAD / Civil 3D, with its own OpenAI-compatible LLM proxy, tool loop, context compaction and long-term memory (bring your own model key; no hosted cloud or gateway)
+- Drives an in-process C# Civil 3D plugin with 448 methods: surfaces, alignments, profiles, corridors, pipe networks, grading, parcels, quantities and batch entity edits
+- Destructive actions go through approval + an undo journal; every write is verified by post-commit read-back
+- Features
+	- Built-in palette agent; bundled MCP server (35 canonical tools / 274 aliases) for other MCP clients
+	- Local-first Windows plugin for AutoCAD / Civil 3D 2025-2027
+
+### Links
+- [GitHub](https://github.com/Jjo37/new-acad)
+
+</details>
+
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
