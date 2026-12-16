@@ -345,6 +345,27 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [ARC Open Governance](https://github.com/arc-open-governance/arc-standard-library)
+Open Alignment Standard Library (350 case-derived Open Alignment Values, 110 portable agent skills, and zero-auth Ed25519 receipt verification)
+
+<details>
+
+### Category
+Security, Verification, Governance, Multi-agent
+
+### Description
+
+- **350 Open Alignment Values**: Case-derived computational alignment principles grounded in examined consequential agent failures.
+- **110 Portable Skills**: Drop-in offline verification, payment/wallet guards, MCP permission audits, and stdlib-only Python checkers (`npx skills add arc-open-governance/arc-standard-library`).
+- **Zero-Auth Examination Doors**: Recomputable Ed25519 receipts (`https://noetica-public.fly.dev/v1/check`) and 9-tool Remote MCP (`https://noetica-public.fly.dev/mcp`) with in-browser verification.
+
+### Links
+- [GitHub](https://github.com/arc-open-governance/arc-standard-library)
+- [Website](https://arcopengovernance.org/library/open-alignment-values)
+- [ClawHub](https://clawhub.ai/arc-open-governance)
+
+</details>
+
 ## [AutoGPT](https://agpt.co/?utm_source=awesome-ai-agents)
 Team of AI experts for research, content and sales
 
