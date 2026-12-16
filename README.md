@@ -4114,6 +4114,31 @@ Productivity
 
 </details>
 
+## [FYSCAL AI](https://ai.crescentria.com/en/)
+All-in-one AI workspace for live-formula spreadsheets, operational apps, and deterministic bank/card reconciliation
+
+<details>
+
+![image](https://ai.crescentria.com/og-fyscal-ai-v2.png)
+
+### Category
+Data analysis
+
+### Description
+- Builds downloadable Excel workbooks with live formulas, slide decks, dashboards, and operational trackers (CRM, inventory, invoicing, logistics) from natural-language prompts.
+- Proposes reconciliation rules across bank statements, card acquirers, and payment processors, while the server deterministically computes every match in exact cents directly from source files (zero LLM-invented amounts).
+- Supports CSV, Excel, PDF statements, OFX/QBO, and Latin American tax XMLs (CFDI, NF-e, UBL).
+- Exposes an official read-only remote MCP server (`https://ai.crescentria.com/mcp`, Streamable HTTP, OAuth 2.1 + DCR) for Claude, ChatGPT, Cursor, VS Code, Copilot Studio, and Gemini CLI.
+
+### Links
+- Author: [Crescentria](https://www.crescentria.com/)
+- [Website](https://ai.crescentria.com/en/)
+- [MCP Server & Docs](https://ai.crescentria.com/conectores/chatgpt-claude/)
+- [Free AI Excel Generator](https://ai.crescentria.com/en/tools/ai-excel-generator/)
+- [Pricing](https://ai.crescentria.com/en/pricing/)
+
+</details>
+
 ## [GitHub Copilot X](https://github.com/features/preview/copilot-x)
 AI-powered software developer
 
