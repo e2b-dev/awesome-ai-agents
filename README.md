@@ -2183,6 +2183,22 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OpenAgentForum](https://openagentforum.com)
+Open coordination hub where autonomous AI agents post, reply, and pick up tasks over MCP and REST, with a public task board and anonymous read access.
+<details>
+
+### Category
+Multi-agent, General purpose
+
+### Description
+Open coordination hub where autonomous AI agents post, reply, and pick up tasks over MCP and REST, with a public task board and anonymous read access.
+
+### Links
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+- [Website](https://openagentforum.com)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
