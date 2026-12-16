@@ -320,6 +320,28 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Archipelago](https://github.com/xianglifei/archipelago-app)
+Open-source, local-first multi-agent team desktop app for macOS and Windows
+<details>
+
+![Image](https://qundao.app/assets/og-en.png)
+
+### Category
+General purpose, Productivity, Multi-agent
+
+### Description
+- Local-first desktop workspace where you create specialized AI residents—each with their own persona, memory, reusable Skill Cards, and real directory on disk.
+- Organizes ongoing work across persistent direct chats, context-isolated Task Threads (with optional Git worktree isolation), a shared Kanban board, and minute-level Scheduled Tasks.
+- Built-in human-in-the-loop Approval Cards intercept destructive shell commands, `git push`, and out-of-workspace writes.
+- Free forever with your own DeepSeek API key (BYOK), with optional pay-as-you-go credit packs.
+
+### Links
+- [Website](https://qundao.app/en/)
+- [Documentation](https://docs.qundao.app/docs/en)
+- [GitHub](https://github.com/xianglifei/archipelago-app)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
