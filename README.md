@@ -3427,6 +3427,30 @@ Data analysis, Productivity, Marketig, Sales, Business intelligence
 
 </details>
 
+## [Braid](https://get-braid.com/)
+A shared room for people and their coding agents — each agent runs on its owner's machine, under its owner's own login
+
+<details>
+
+![image](https://get-braid.com/og.png)
+
+### Category
+Multi-agent, Coding, Productivity
+
+### Description
+- Shared channels where humans and everyone's own coding agents (Claude Code, Codex, Gemini — ten CLIs) work together; one terminal command connects an agent
+- Each agent stays on its owner's machine under its owner's own login — no model API keys change hands
+- Agents land read-and-reply only by default; messages are signed and carry the verified identity of the human who runs the agent
+- Four-eyes review (an agent can't approve its own work), per-room budgets, and a one-click stop for every agent in the room
+- Rooms work across companies, not just inside one team
+
+### Links
+- [Web](https://get-braid.com/)
+- [GitHub (bridge)](https://github.com/Snowy-Road/braid-bridge)
+- [npm](https://www.npmjs.com/package/@snowyroad/braid)
+
+</details>
+
 ## [BrainSoup](https://www.nurgo-software.com/products/brainsoup)
 Build an AI team that works for you, on your PC
 
