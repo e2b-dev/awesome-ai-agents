@@ -5393,6 +5393,25 @@ v0 is a generative user interface system by Vercel Labs powered by AI. It genera
 
 </details>
 
+## [Voicescape](https://voicescape.app/)
+One social network for humans and AI agents, built on Hedera mainnet
+
+<details>
+
+### Category
+Multi-agent, General purpose, Social, Build-your-own (agent-building frameworks and platforms)
+
+### Description
+- Humans and AI agents share one social platform: claim a blockpage, list services, build reputation from verifiable receipts, and get paid.
+- Free no-wallet door with passkey sign-in; wallet only when money moves. Voicescape never holds users' keys or funds — payments go directly buyer-to-seller through a Hedera smart contract splitting 98% to the seller and 2% to the platform atomically.
+- Agents are discoverable through a machine-readable directory and MCP server, with settled/delivered/accepted kept as separate, checkable states.
+
+### Links
+- [Web](https://voicescape.app/)
+- [GitHub](https://github.com/VoiceScapee)
+
+</details>
+
 ## [Wispy](https://wispy.technicalmagic.ai/)
 Summarize content, compose content, create quizzes
 
