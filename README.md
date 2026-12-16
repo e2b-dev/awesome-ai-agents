@@ -2260,6 +2260,29 @@ Coding, general purpose
 </details>
 
 
+## [OpenDive](https://elreco.github.io/opendive/)
+Voice and text control for desktop applications on Windows, macOS and Linux
+
+<details>
+
+![OpenDive](https://elreco.github.io/opendive/social.png)
+
+### Category
+Desktop automation, general purpose
+
+### Description
+- A desktop agent that uses Cua Driver to open apps, click controls and enter text across windows.
+- Built-in commands such as `open downloads` run locally without a model. Screen-aware tasks can use a local vision model or a hosted provider.
+- Supports offline speech recognition with Whisper and optional spoken replies with Gemini Live or OpenAI Realtime.
+
+### Links
+- [GitHub](https://github.com/elreco/opendive)
+- [Setup guides](https://elreco.github.io/opendive/guides/)
+- [Illustrated demo](https://elreco.github.io/opendive/demo/orders/)
+
+</details>
+
+
 ## [Open Interpreter](https://openinterpreter.com/)
 Code interpreter that lets LLMs execute code
 
