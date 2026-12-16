@@ -2676,6 +2676,17 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [Turaen](https://github.com/DogusTech/turaen)
+Local-first coding agent for Windows
+
+<details>
+
+- Runs local models through Ollama and executes commands in PowerShell.
+- Shows the repository diff so the developer can review multi-file edits.
+- [Website](https://turaen.com)
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
