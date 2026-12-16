@@ -2283,6 +2283,23 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Open Poke](https://github.com/Mail-0/open-poke)
+Self-hosted personal assistant you can text over iMessage
+
+<details>
+
+### Category
+Personal assistant
+
+### Description
+Open Poke remembers notes, answers questions and sends proactive reminders over a connected Keiki iMessage line. You host the agent and supply your own model key.
+
+### Links
+- [GitHub](https://github.com/Mail-0/open-poke)
+- [Setup guide](https://onkeiki.com/templates/open-poke)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
