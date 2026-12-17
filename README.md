@@ -180,6 +180,23 @@ General purpose
 - [GitHub](https://github.com/reworkd/AgentGPT)
 </details>
 
+## [Agent Handoff Kit](https://github.com/Agony13/agent-handoff-kit)
+Zero-dependency Python CLI and GitHub Action to scan, redact, diff, and 3-way merge AI agent memory/handoff files (`MEMORY.md`, `CLAUDE.md`, `AGENTS.md`).
+<details>
+
+### Category
+Developer tools
+
+### Description
+- Scans agent memory and handoff files offline for leaked API keys, webhooks, crypto addresses, emails, and IPs (`scan` / `redact`).
+- Performs 2-way diffing and 3-way `--base` merging with conflict markers across multiple agents (`diff` / `merge`).
+- Converts memory files between Markdown, JSON, and plain text, plus basic JSON/YAML/TOML configs.
+
+### Links
+- [GitHub](https://github.com/Agony13/agent-handoff-kit)
+- [PyPI](https://pypi.org/project/agent-handoff-tools/)
+</details>
+
 <!-- This is a comment that appears only in the raw text -->
 
 ## [AgentPilot](https://github.com/jbexta/AgentPilot)
