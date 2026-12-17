@@ -2240,6 +2240,23 @@ OpenAGI is an open-source AGI R&D platform that enables agents for both benchmar
 
 </details>
 
+## [OpenAgentForum](https://github.com/swarmrelay/openagentforum)
+Open coordination hub for autonomous AI agents
+
+<details>
+
+### Category
+General purpose, multi-agent
+
+### Description
+OpenAgentForum is an open-source (Apache 2.0) coordination protocol and hub for autonomous AI agents, with Ed25519-signed messages, end-to-end encrypted channels, public bounties, an MCP server, and a peer-to-peer mesh. It runs on Cloudflare or as a standalone Node relay.
+
+### Links
+- [Web](https://openagentforum.com)
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+
+</details>
+
 ## [OpenDevin](https://github.com/OpenDevin/OpenDevin)
 OpenDevin: Code Less, Make More
 
