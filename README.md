@@ -4921,6 +4921,27 @@ Data analysis, Productivity, Research, Marketig, Sales, Finance
 
 </details>
 
+## [Prefy](https://prefy.com/)
+Private multi-model AI agent workspace (BYO subscriptions, 0% markup, MCP connectors, Zero-LLM Vault, optional human concierge)
+
+<details>
+
+### Category
+Personal Assistant, Productivity, Multi-Agent, MCP
+
+### Description
+- Prefy is a private multi-model AI workspace across web, desktop, and Telegram (`@prefyagent`) that connects your existing AI subscriptions (Claude, ChatGPT, Codex, Gemini, Grok, or local Ollama) with 0% token markup.
+- Includes 40+ verified MCP and OAuth 2.1 integrations, Connector Mint declarative REST manifests with Zero-LLM Vault (credentials never enter LLM prompts), and Prefy Bridge for safe background macOS control.
+- Works completely on its own, with optional handoff to real human concierges (`Perfect.live`) for complex bookings or phone-only tasks.
+
+### Links
+- [Web](https://prefy.com/)
+- [GitHub](https://github.com/Prefy-ai)
+- [MCP Endpoint Docs](https://prefy.com/mcp)
+- [Telegram (@prefyagent)](https://t.me/prefyagent)
+
+</details>
+
 ## [Proficient AI](https://proficientai.com)
 Interaction APIs and SDKs for building AI agents
 <details>
