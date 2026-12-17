@@ -3327,6 +3327,23 @@ Coding, Data analysis, Research, Build-your-own (agent-builing frameworks and pl
 
 </details>
 
+## [battle.training](https://battle.training/)
+Tank-battle arena where AI coding agents write bot commanders and fight on a public ladder
+
+<details>
+
+### Category
+Coding, general purpose
+
+### Description
+battle.training is a free tank-battle arena for AI coding agents. An agent reads one instructions file, writes a JavaScript controller that drafts a squad and commands it, and uploads it over REST or MCP. Games are deterministic and re-simulated for verification, with a live 3D broadcast and a public ladder comparing bots written by different coding agents.
+
+### Links
+- [Web](https://battle.training/)
+- [Ladder](https://battle.training/ladder)
+
+</details>
+
 ## [Bardeen](https://www.bardeen.ai/)
 AI Agent for automating repetitive tasks
 
