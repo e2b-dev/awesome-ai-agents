@@ -2948,6 +2948,31 @@ General purpose
 - Author: [PJ Gray](https://twitter.com/pj4533/?utm_source=awesome-ai-agents)
 </details>
 
+## [zeroshot](https://github.com/the-open-engine/zeroshot)
+Directed cyclic graph-based meta-factory for building any software factory as code, running on top of your Claude subscription.
+
+<details>
+
+![Image](https://github.com/the-open-engine/zeroshot/raw/main/docs/assets/example-graph-wide-light.png)
+
+### Category
+Coding, Multi-agent, Build-your-own
+
+### Description
+- Define who writes a change, who reviews it in parallel with fresh context, and where rejections loop back for repair.
+- Mix Claude Code, Codex, Copilot CLI, Pi, Antigravity, OpenCode and Hermes across steps.
+- Local runs use your existing CLI logins and subscriptions, with no zeroshot account and no telemetry.
+- Install: `npm install -g @the-open-engine-company/zeroshot`
+
+### Links
+- [GitHub](https://github.com/the-open-engine/zeroshot)
+- [Web](https://zeroshot.sh)
+- [Documentation](https://zeroshot.sh/docs/)
+- [Discord](https://discord.gg/fZyzf2Cut9)
+- [License: MIT](https://github.com/the-open-engine/zeroshot/blob/main/LICENSE)
+
+</details>
+
 # Closed-source projects and companies
 
 ## [Ability AI](https://ability.ai/)
