@@ -4114,6 +4114,26 @@ Productivity
 
 </details>
 
+## [GiftAnalyzer](https://giftanalyzer.com/)
+AI gift finder agent, Agent Skill, and remote MCP / HTTP x402 server
+
+<details>
+
+### Category
+Productivity, Research, Ecommerce
+
+### Description
+- Analyzes public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and recipient notes to infer gift ideas and exclusions.
+- Curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines.
+- Accessible via web app, Agent Skill (`npx skills add theguysaccount/giftanalyzer-mcp`), remote Streamable HTTP MCP server (`https://giftanalyzer.com/mcp`), and HTTP x402 Base Mainnet USDC API.
+
+### Links
+- [Web](https://giftanalyzer.com/)
+- [MCP & API Docs](https://giftanalyzer.com/mcp-server)
+- [GitHub](https://github.com/theguysaccount/giftanalyzer-mcp)
+
+</details>
+
 ## [GitHub Copilot X](https://github.com/features/preview/copilot-x)
 AI-powered software developer
 
