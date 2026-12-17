@@ -768,6 +768,29 @@ Coding
 
 </details>
 
+## [Bob the Notchling](https://github.com/Souravdey777/notchling)
+Open-source AI companion in the MacBook notch that uses your Mac, watches Claude Code and takes dictation
+
+<details>
+
+![Image](https://raw.githubusercontent.com/Souravdey777/notchling/main/docs/images/working.webp)
+
+### Category
+General purpose, Productivity
+
+### Description
+- Does tasks in your Mac apps with its own cursor and asks Allow or Cancel before anything consequential
+- Shows the state of each Claude Code session in the notch
+- Talk hands-free (Shift-Command-Space) or hold Fn to dictate into any app
+- Runs on Claude or Gemini with your own API key, or on a local model in Ollama or LM Studio
+- MIT licensed
+
+### Links
+- [GitHub](https://github.com/Souravdey777/notchling)
+- [Website](https://notchling.souravdey.space)
+</details>
+
+
 ## [BondAI](https://bondai.dev/)
 Code interpreter with CLI & RESTful/WebSocket API
 
