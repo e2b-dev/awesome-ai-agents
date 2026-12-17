@@ -4283,6 +4283,27 @@ Productivity, data analysis, general purpose, marketing, legal, sales, HR, finan
 
 </details>
 
+## [HachiNeo](https://github.com/chenshi723/hachineo)
+Pure-native 144Hz Android AI coding workstation running official Google Antigravity CLI (`agy`), Gemini, and 329 no-root local Linux tools on-device.
+
+<details>
+
+### Category
+Coding, Mobile, Developer tools
+
+### Description
+- Turns an Android 8.0+ (`arm64`) phone or tablet into a local AI coding workstation with no root, no proot, and no cloud sandbox.
+- Drives the official unmodified Google Antigravity CLI (`agy`) via Google OAuth, Gemini API keys, or custom Gemini-compatible endpoints across up to 16 parallel chats and alarm-scheduled autonomous cron runs.
+- Ships 19 modular no-root Termux toolkits (329 official Linux packages: `clang 21`, Python 3.14, Node 26, OpenJDK 21, Go 1.27, Rust, hardware `ffmpeg 9`, `git`, `aapt2`/`d8`/`apksigner`) to build signed APKs directly on-device, plus 1-tap Ed25519-verified Chromium, Blender, Godot, LibreOffice, and `llama.cpp`.
+- Pure-Java zero-Gradle 144Hz UI (`p50 3.67 ms` / 270+Hz headroom, 3-pane tablet workspace with offline Eruda), universal Android 16+ native Work Island (Live Updates with zero overlay permissions), optional biometric-gated Device Tools MCP (hard-blocked on banking/2FA apps), and 304 Lean 4 verified security/state-machine theorems.
+- Closed-source freeware (zero ads, zero first-party telemetry).
+
+### Links
+- [GitHub](https://github.com/chenshi723/hachineo)
+- [Releases](https://github.com/chenshi723/hachineo/releases/latest)
+
+</details>
+
 ## [Heights Platform](https://www.heightsplatform.com/)
 For course creators, community builders & coaches
 
