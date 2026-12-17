@@ -2445,6 +2445,28 @@ Smol is your own junior developer. [Deployed in few seconds via e2b](https://app
 
 </details>
 
+## [SoftOS](https://github.com/theguysaccount/softos)
+Open-source local personal AI OS with versioned fact memory, SHA-256 deletion lineage, overnight Apple Silicon MLX LoRA consolidation, fail-closed Ring 2 Privacy Shield, AES-256-GCM P2P Flashdrive sync, and a 12-tool stdio MCP server.
+
+<details>
+
+### Category
+General purpose, Productivity
+
+### Description
+- Open-source (MIT) local personal AI OS built in Python 3.10+, cross-platform with a native Apple Silicon MLX backend
+- Versioned fact memory with SHA-256 deletion lineage
+- Overnight Apple Silicon MLX LoRA consolidation
+- Fail-closed Ring 2 Privacy Shield
+- AES-256-GCM P2P Flashdrive sync
+- 12-tool stdio MCP server
+
+### Links
+- [Website](https://softos.org)
+- [GitHub](https://github.com/theguysaccount/softos)
+
+</details>
+
 ## [Stackwise](https://github.com/stackwiseai/stackwise)
 VSCode extension that writes nodejs functions
 
