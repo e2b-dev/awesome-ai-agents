@@ -2081,6 +2081,31 @@ General purpose
 </details>
 
 
+## [Monobot](https://github.com/anas12bs-arch/monobot?utm_source=awesome-ai-agents)
+Self-hosted multi-agent workspace for Meta Muse
+
+<details>
+
+ ![image](https://raw.githubusercontent.com/anas12bs-arch/monobot/main/docs/images/01_hero_workspace.png)
+
+### Category
+General purpose, Multi-agent
+
+### Description
+- Monobot is a self-hosted web UI for running several specialist bots ("dream teams") on a user's existing Meta Muse account
+- FastAPI + SQLite backend; Muse picks up work by long-polling the server
+- Three-layer permission model (chat Ask/Allow, per-connector policy, per-bot Read/Write); every new specialist bot starts Read-only per connector, and unauthorized writes are blocked server-side before reaching any external app
+- Connects 1,500+ apps through Composio OAuth, plus custom remote MCP servers, APIs and webhooks
+- Imports public Grok Bot Marketplace bot links as native bots
+- Installable mobile PWA with Web Push notifications
+
+### Links
+- [GitHub](https://github.com/anas12bs-arch/monobot?utm_source=awesome-ai-agents)
+- [License: MIT](https://github.com/anas12bs-arch/monobot/blob/main/LICENSE?utm_source=awesome-ai-agents)
+
+</details>
+
+
 ## [Multiagent Debate](https://github.com/composable-models/llm_multiagent_debate)
 Implementation of a paper on Multiagent Debate
 
