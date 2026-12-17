@@ -4296,7 +4296,7 @@ Coding, Mobile, Developer tools
 - Drives the official unmodified Google Antigravity CLI (`agy`) via Google OAuth, Gemini API keys, or custom Gemini-compatible endpoints across up to 16 parallel chats and alarm-scheduled autonomous cron runs.
 - Ships 19 modular no-root Termux toolkits (329 official Linux packages: `clang 21`, Python 3.14, Node 26, OpenJDK 21, Go 1.27, Rust, hardware `ffmpeg 9`, `git`, `aapt2`/`d8`/`apksigner`) to build signed APKs directly on-device, plus 1-tap Ed25519-verified Chromium, Blender, Godot, LibreOffice, and `llama.cpp`.
 - Pure-Java zero-Gradle 144Hz UI (`p50 3.67 ms` / 270+Hz headroom, 3-pane tablet workspace with offline Eruda), universal Android 16+ native Work Island (Live Updates with zero overlay permissions), optional biometric-gated Device Tools MCP (hard-blocked on banking/2FA apps), and 304 Lean 4 verified security/state-machine theorems.
-- Freeware (zero ads, zero first-party telemetry; derived from the Apache-2.0 `hachimia` baseline).
+- Closed-source freeware (zero ads, zero first-party telemetry).
 
 ### Links
 - [GitHub](https://github.com/chenshi723/hachineo)
