@@ -1192,6 +1192,25 @@ Coding, Multi-agent
 
 </details>
 
+## [Diting](https://github.com/yinnho/diting)
+
+<br>
+
+### Category
+
+Browser Automation, Web Retrieval, Open Source
+
+### Description
+
+Single-binary Rust + V8 web & information engine built for AI agents — zero Chromium, zero Docker, zero Node.js. Provides tiered HTTP/V8 Markdown & structured RAG extraction, drop-in Firecrawl v1/v2 APIs, 21-engine meta-search, stateful interactive sessions with stealth TLS fingerprints, CDP support for Playwright, native WebMCP, and a built-in 15-tool MCP stdio server (`diting mcp`). Apache-2.0.
+
+### Links
+
+- [GitHub](https://github.com/yinnho/diting)
+- [Website](https://diting.aginx.net/)
+
+<br>
+
 ## [Devika](https://github.com/stitionai/devika)
 Agentic AI Software Engineer
 
