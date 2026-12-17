@@ -188,7 +188,7 @@ Zero-dependency CLI to scan, redact, diff, and 3-way merge AI agent handoff and 
 Coding, Multi-agent, Productivity
 
 ### Description
-- Scans `MEMORY.md`, `CLAUDE.md`, `AGENTS.md`, and `.orca-handoff/` trees offline to catch leaked API keys, webhooks, JWTs, private keys, and wallet addresses before handoff.
+- Scans `MEMORY.md`, `CLAUDE.md`, `AGENTS.md`, and custom handoff directories offline to catch leaked API keys, webhooks, JWTs, private keys, and wallet addresses before handoff.
 - Provides a deterministic 3-way section merge (`merge`) for agent memory files without overwriting parallel edits.
 - Ships as a zero-dependency Python CLI (`pip install agent-handoff-tools`) and composite GitHub Action for PR checks.
 
