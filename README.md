@@ -320,6 +320,25 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Ailin¹](https://github.com/ailinone/collective-intelligence)
+Open-source collective intelligence engine coordinating tens of thousands of AI models
+
+<details>
+
+### Category
+General purpose, Build your own, Multi-agent
+
+### Description
+- Open-source collective intelligence engine where tens of thousands of AI models collaborate through dozens of coordination strategies with verifiable, auditable results.
+- Every request carries a full decision audit trail, so outcomes can be checked against the source before anyone acts on them.
+- On open-ended creative work, a single strong model is the right tool, and the system routes that way by design.
+
+### Links
+- [Website](https://ailin.one)
+- [Documentation](https://ailin.guide)
+- [GitHub](https://github.com/ailinone/collective-intelligence)
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
