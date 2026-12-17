@@ -320,6 +320,24 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [ArsiDesk](https://github.com/mikilezen/arsidesk)
+Windows AI agent for automating tasks across desktop applications
+<details>
+
+### Category
+GUI Agent, Productivity
+
+### Description
+- Controls Windows apps such as Word, Excel, PowerPoint, and File Explorer from natural-language instructions.
+- Checks permissions, requires approval for sensitive actions, and verifies each result.
+
+### Links
+- [Website](https://mikilezen.github.io/arsidesk-web/)
+- [GitHub](https://github.com/mikilezen/arsidesk)
+- [License: MIT](https://github.com/mikilezen/arsidesk/blob/main/LICENSE)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
