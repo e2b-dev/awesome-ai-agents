@@ -2029,6 +2029,27 @@ Unlike Copilot, Mentat coordinates edits across multiple locations and files. An
 </details>
 
 
+## [Meridian](https://github.com/jaredlh33/meridian)
+Second brain + six-seat coding team that runs on free keys, locally, or pay-per-answer vouchers
+
+<details>
+
+### Category
+Multi-agent, Coding, Personal assistant
+
+### Description
+Meridian combines a second brain (chat + notes-to-wiki with contradiction detection) with a six-seat coding team (plan, code, tune, research, write, review), each seat reading the previous seat's output.
+- Three lanes: claim-your-own free API keys, fully local via Ollama, or pay-per-answer vouchers in SOL/USDC (off-chain tab core with signed, hash-chained receipts; on-chain settlement not yet deployed)
+- Seat routing scored on quality/cost/latency with an offline eval harness
+- Memory layer extracts claims with citations and flags contradictions across wiki pages
+- Live demo at https://meridian-slm-e395.vercel.app/
+
+### Links
+- [GitHub](https://github.com/jaredlh33/meridian)
+- [Website](https://meridian-slm-e395.vercel.app/)
+
+</details>
+
 ## [MetaGPT](https://github.com/geekan/MetaGPT)
 Agent framework returning Design, Tasks, or Repo
 
