@@ -2240,6 +2240,24 @@ OpenAGI is an open-source AGI R&D platform that enables agents for both benchmar
 
 </details>
 
+## [OpenBrowserGrid](https://github.com/Abhaii11/open-browsergrid)
+Self-hosted cloud browser infrastructure over CDP for `browser-use`, Playwright, Puppeteer, and `crawl4ai`, with live screencasting, stealth, `/api/scrape`, and `/a11y` tree snapshots.
+
+<details>
+
+	### Category
+	Browser, Infrastructure, Tools, Open-source
+	
+	### Description
+	- Self-hosted cloud browser infrastructure over CDP for `browser-use`, Playwright, Puppeteer, and `crawl4ai`.
+	- Live screencast dashboard, stealth profiles, proxy rotation, persistent sessions, `/api/scrape`, `/a11y` tree snapshots, and HAR capture.
+	
+	### Links
+	- [GitHub](https://github.com/Abhaii11/open-browsergrid)
+	
+	</details>
+	
+	
 ## [OpenDevin](https://github.com/OpenDevin/OpenDevin)
 OpenDevin: Code Less, Make More
 
