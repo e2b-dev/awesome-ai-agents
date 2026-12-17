@@ -3565,6 +3565,28 @@ Data analysis, Content creation, Productivity, Research, Marketig, Sales, Busine
 
 </details>
 
+## [Cherry Blossom](https://www.trycherryblossom.com)
+AI-native PCB design (EDA) package with Sakura, its AI agent
+
+<details>
+
+![image](https://www.trycherryblossom.com/seo/og.png)
+
+### Category
+Hardware, PCB design
+
+### Description
+- Sakura finds real parts, draws and wires the schematic, places and routes the board and runs the design checks, while you see, edit or roll back every change.
+- Harness made for enterprise and professionals, with the same core tools as the big EDA packages. Opens KiCad, Altium and EAGLE designs.
+- The editor is open source (AGPL-3.0); bring your own AI over MCP on the free plan.
+
+### Links
+- [Website](https://www.trycherryblossom.com)
+- [GitHub](https://github.com/cherryblossomhq/pcb-editor)
+- [MCP docs](https://www.trycherryblossom.com/docs/mcp)
+
+</details>
+
 ## [Claros AI Shopper](https://www.claros.so/)
 AI shopper that finds products for your taste
 <details>
