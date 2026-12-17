@@ -1696,6 +1696,26 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
+## [Jeeves](https://github.com/ChrisVip001/Jeeves)
+Two agents on one open-source Rust engine: Studio for projects and documents, Jeeves Personal for preferences and commitments
+
+<details>
+
+![Image](https://github.com/ChrisVip001/Jeeves/raw/main/docs/assets/social-preview.png)
+
+### Category
+General purpose, Productivity, Personal assistant
+
+### Description
+- **Two products, one engine**: Studio is a general-purpose agent for projects, sessions and document revisions; Jeeves Personal tracks confirmed preferences, commitments and attention. Their data and sessions stay separate.
+- **Failure semantics in the engine**: approvals, pause/resume after process death, duplicate-delivery protection, delivery receipts and result verification are handled by the shared Rust engine, not by prompts.
+- **Local-first and model-agnostic**: self-hosted, works with frontier models or a local model via Ollama.
+- **Try it without a key**: a standalone example needs no model API key — the process dies, the same answer arrives twice, and exactly one receipt is produced. A public 95-case benchmark is included.
+
+### Links
+- [GitHub](https://github.com/ChrisVip001/Jeeves)
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
