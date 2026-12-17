@@ -2469,6 +2469,32 @@ Stackwise is a VS Code extension that writes and imports nodejs functions so tha
 
 </details>
 
+## [Starfall](https://theskyfall.site/)
+Open-source desktop app that lets your AI operate the apps on Windows and macOS
+<details>
+
+![image](https://theskyfall.site/opengraph-image.jpg)
+
+### Category
+General purpose, Productivity
+
+### Description
+Starfall operates the apps on your computer by voice or text, with the real pointer and keyboard
+- Native app written in Rust, for Windows 11 and macOS 13 or later
+- Reads the names and states of controls through the accessibility APIs, as text, and takes a picture only when text is not enough
+- Uses the AI you already have: Claude through Claude Code, ChatGPT through Codex, an API key, or a local model through Ollama or LM Studio
+- Recognizes speech on the device
+- Asks before it pays, and before it sends or deletes anything you did not ask it to
+- Apache 2.0
+
+### Links
+- [Website](https://theskyfall.site/)
+- [GitHub](https://github.com/isonlycoolie/starfall)
+- Author: [Denisi Valence Mbuya](https://github.com/isonlycoolie)
+
+</details>
+
+
 ## [Superagent](https://www.superagent.sh/)</details>
 Tool that allows creating agents without coding
 
