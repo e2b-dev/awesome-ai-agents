@@ -2330,6 +2330,26 @@ Private GPT is A tool for private interaction with documents, without a need for
 
 </details>
 
+## [Praxi-Bot](https://github.com/emreocell/Praxi-Bot)
+Local-first AI agent platform built with Rust and Tauri
+
+<details>
+
+### Category
+General purpose
+
+### Description
+Praxi-Bot is a self-hosted, open-source AI agent that runs on your own computer. You create bots, give each one a model and a permission level, and chat with them from a desktop app, the `bot` command line or Telegram.
+- A bot can read and edit files, run commands, drive a browser and operate desktop apps; a local Rust daemon checks every action against your permissions first
+- Works with cloud APIs, local models (Ollama, LM Studio) or an installed coding CLI, and supports MCP servers
+- No Praxi account and no telemetry by design
+
+### Links
+- [GitHub](https://github.com/emreocell/Praxi-Bot)
+- [Website](https://emreocel.com/projeler/praxi-bot/)
+
+</details>
+
 ## [PromethAI](https://github.com/topoteretes/PromethAI-Backend)
 AI agent that helps with nutrition and other goals
 
