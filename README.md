@@ -2623,6 +2623,26 @@ Sweep is a Github assistant the helps fix small bugs and implement small feature
 
 </details>
 
+## [Tai'e AIOS](https://github.com/TangGee/taie-aios)
+Open-source custom AOSP 15 AI-native mobile operating system with virtual display background automation and on-device Debian ARM64 coding agents
+
+<details>
+
+### Category
+Mobile OS, Coding, General purpose, Productivity
+
+### Description
+- Integrates AI agents directly into the Android 15 OS layer instead of relying on fragile foreground Accessibility overlays
+- Runs background Android app automation concurrently inside an isolated Virtual Workspace Display via patched `InputDispatcher` native `InputEvent` injection with window-stack touch guarding (`CodexTouchGuard`)
+- Ships a built-in Debian Bookworm ARM64 Linux runtime (read-only EROFS + persistent `/home/codex` and `/usr/local`, UID `7501`, SELinux Enforcing) running Codex, Kimi Code, DeepSeek, ARTEMIS, and OpenGCUA locally on the phone
+- Includes 14 MCP phone-control tools, Pixel AoC hardware low-power wakeword with in-place logit threshold tuning, and one-tap live floating preview / manual handoff
+
+### Links
+- [GitHub](https://github.com/TangGee/taie-aios)
+- [AOSP 15 Multi-Device Porting Guide](https://github.com/TangGee/taie-aios/blob/main/docs/usage/porting-aosp15.md)
+
+</details>
+
 ## [Taxy AI](https://github.com/TaxyAI/browser-extension)
 Taxy AI is a full browser automation
 
