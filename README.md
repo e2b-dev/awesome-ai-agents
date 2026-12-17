@@ -4348,6 +4348,29 @@ Productivity
 
 </details>
 
+## [Human Calls](https://humancalls.ai/)
+Real phone calls for AI agents, placed by a human caller
+
+<details>
+
+![image](https://humancalls.ai/brand/og.png)
+
+### Category
+Productivity, Business intelligence
+
+### Description
+- Lets AI agents place real phone calls through a human caller via a REST API or an MCP server
+- Callers work the phone menu, wait on hold and return a reviewed summary, structured answers, and the recording and transcript
+- Covers US and Canada phone numbers, available 24/7
+- $1 per connected minute, with 10 free minutes for new workspaces
+
+### Links
+- [Web](https://humancalls.ai/)
+- [API docs](https://humancalls.ai/docs)
+- [MCP server (GitHub)](https://github.com/Hire-Overseas/humancalls-mcp)
+
+</details>
+
 ## [iMean.AI](https://www.imean.ai/)
 AI personal assistant that automates browser task
 
