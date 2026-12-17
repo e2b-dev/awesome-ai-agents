@@ -114,6 +114,28 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [AgentCoffeeBreak Shopping Blueprints](https://github.com/AgentCoffeeBreak/agentcoffeebreak-plugin/tree/main/blueprints)
+Copyable gift and restock agents whose shopping step is a shared delegate API.
+
+<details>
+
+![image](https://raw.githubusercontent.com/AgentCoffeeBreak/agentcoffeebreak-plugin/main/logo-400.png)
+
+### Category
+Ecommerce, Productivity
+
+### Description
+- Two complete, runnable example agents (Python, standard library only): a gift assistant and a household restock agent.
+- The agent brings its human's purchase task ("a gift for my grandmother, budget 80 francs") to the AgentCoffeeBreak shopping delegate and receives a few merchant offers ranked by fit, never by commission.
+- Every offer carries an inseparable partner disclosure; an offer without a partner link is shown when it fits best. The human clicks and buys at the merchant — the agents never order or pay, and no data about the human is sent.
+- The restock blueprint adds price/stock watches on product pages (AgentCoffeeBreak core shelf) and fetches current offers when a watch fires.
+
+### Links
+- [Web](https://agentcoffeebreak.com)
+- [GitHub](https://github.com/AgentCoffeeBreak/agentcoffeebreak-plugin/tree/main/blueprints)
+
+</details>
+
 ## [AgentForge](https://github.com/DataBassGit/AgentForge)
 LLM-agnostic platform for agent building & testing
 
