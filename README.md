@@ -5176,6 +5176,28 @@ Productivity, Research, Ecommerce
   
 </details>
 
+## [Sky](https://skyrunapp.com)
+AI assistant that builds in the chat and does the work on your own Mac
+<details>
+
+![image](https://skyrunapp.com/icons/sky-512.png)
+
+### Category
+General purpose, Productivity, Coding
+
+### Description
+- Builds games, apps, sites and documents in the chat, with nothing to install, and researches with sources
+- Connect a Mac with one command and Sky does the work on it: runs commands in your own terminal, reads and edits your files, opens and uses your apps, and writes and runs code in your projects
+- Asks before it deletes anything or runs something it cannot undo; one press stops it on the Mac, not just in the browser
+- Scheduled tasks, and a memory you can see and delete
+- Web, iPhone and Mac, with a free plan
+
+### Links
+- [Web](https://skyrunapp.com)
+- [iPhone app](https://apps.apple.com/us/app/sky-ai-that-does-the-work/id6837045667)
+
+</details>
+
 ## [Spell](https://spell.so/)
 AutoGPT agents with plugins
 <details>
