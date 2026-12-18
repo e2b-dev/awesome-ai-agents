@@ -2948,6 +2948,29 @@ General purpose
 - Author: [PJ Gray](https://twitter.com/pj4533/?utm_source=awesome-ai-agents)
 </details>
 
+## [Zumpo AI Growth Agent](https://github.com/Zumpo/ai-growth-agent)
+Open-source marketing and growth operations agent with mandatory human-in-the-loop approvals
+
+<details>
+
+### Category
+Marketing, Productivity
+
+### Description
+Zumpo AI Growth Agent is an MIT-licensed autonomous marketing and growth operations agent built with the Vercel AI SDK (Claude or GPT) and Zumpo's SDK and hosted Streamable HTTP MCP server.
+- **Weekly Multi-Platform Publishing**: Reads connected social accounts and recent post history, drafts a coordinated multi-platform schedule across Instagram, LinkedIn, X/Twitter, Threads, Bluesky, Facebook, and TikTok, and stages posts in draft/approval mode after explicit operator confirmation.
+- **Meta & Google Ads ROAS Watchdog**: Audits active ad campaigns and insights across Meta Ads and Google Ads, flags underperforming campaigns below your target ROAS, and requires explicit human approval before pausing any campaign.
+- **Unified Inbox Triage**: Reviews open cross-channel conversations across Instagram, WhatsApp, X, LinkedIn, and Telegram, generates context-aware suggested replies, and sends outbound replies only after operator approval.
+- **Safety & Dry-Run Mode**: Every state-changing write prints a full JSON payload preview and waits for `[y/N]` confirmation (with `--dry-run` read-only mode supported); also available via Zumpo's OAuth 2.1 Remote MCP server with Draft-and-Confirm approval links.
+
+### Links
+- [GitHub](https://github.com/Zumpo/ai-growth-agent)
+- [Website](https://zumpo.io/agents)
+- [MCP Server Docs](https://docs.zumpo.io/mcp-server)
+- [License: MIT](https://github.com/Zumpo/ai-growth-agent/blob/main/LICENSE)
+
+</details>
+
 # Closed-source projects and companies
 
 ## [Ability AI](https://ability.ai/)
