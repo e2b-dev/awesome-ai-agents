@@ -3144,6 +3144,30 @@ Coding, General purpose
 </details>
 
 
+## [Alcoven](https://alcoven.co)
+Shared git-backed project memory open across Claude, Claude Code, Codex, Cursor, and ChatGPT Business over MCP
+
+<details>
+
+### Category
+Productivity, Multi-agent, General purpose
+
+### Description
+- Keeps one git-backed project (overview, documents, tasks, notes, and settled decisions on record) open to people and AI agents together over a hosted MCP endpoint (`https://app.alcoven.co/mcp`) or `git clone`.
+- Exposes 32 live MCP tools and 5 prompts with OAuth 2.1 sign-in, per-edit provenance (`Asked:`, `Did:`, `Read:`), and explicit confirmation before changing existing documents or pushing to linked GitHub repositories.
+- Deterministic BM25 and graph retrieval with exact `§` citations and no vector database, plus `ACCESS.md` client-safe folder controls on Solo and Team plans.
+- Includes MIT open-source tooling for local plain-file scaffolding (`npx github:alcoven/init`), a Claude Code plugin (`alcoven/claude-code-plugin`), and 20 MIT Agent Skills (`alcoven/skills`).
+
+### Links
+- [Web](https://alcoven.co)
+- [Interactive Demo](https://alcoven.co/demo)
+- [MCP Setup Docs](https://alcoven.co/connect)
+- [GitHub (@alcoven/init MIT CLI)](https://github.com/alcoven/init)
+- [GitHub (Claude Code Plugin)](https://github.com/alcoven/claude-code-plugin)
+- [GitHub (MIT Skills Pack)](https://github.com/alcoven/skills)
+
+</details>
+
 ## [Aomni](https://www.aomni.com/?utm_source=awesome-ai-agents)
 AI agent designed for business intelligence
 
