@@ -1075,6 +1075,26 @@ Build-your-own, SDK for agents, Multi-agent
 
 </details>
 
+## [CrossDive](https://github.com/yoligehude14753/crossdive)
+GUI agent that clicks by element id on desktop and Android
+
+<details>
+
+### Category
+General purpose, Productivity
+
+### Description
+- Reads a numbered accessibility tree and acts on elements by id instead of pixel coordinates, on macOS, Windows and Linux.
+- Drives an Android phone inside a background virtual display over adb, so the phone's main screen stays usable while an agent works.
+- Click-through overlay window that never takes focus; runs with local or hosted models; MIT licensed.
+
+### Links
+- [GitHub](https://github.com/yoligehude14753/crossdive)
+- [npm](https://www.npmjs.com/package/crossdive)
+- [Website](https://crossdive.yoliyoli.uk)
+
+</details>
+
 ## [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)
 AI-driven research from data to human-verifiable research papers
 <details>
