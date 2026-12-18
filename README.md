@@ -2497,6 +2497,29 @@ Superagent is not a single agent, but a tool that allows creating agents without
 </details>
 
 
+## [Sunfield](https://sunfield.dev)
+Cloud 3D runtime & sandboxed headless Blender 5.2 GPU MCP for AI agents ("E2B for Blender")
+
+<details>
+
+### Category
+Tool for agents, 3D / Creative, Infrastructure
+
+### Description
+- Warm, zero-egress headless Blender 5.2.5 LTS GPU sandboxes (NVIDIA RTX 3090, Cycles OptiX + EEVEE EGL) over Remote Streamable HTTP MCP (`https://sunfield.dev/mcp`, OAuth 2.1, 18 tools) and Python SDK (`sunfield`).
+- Persistent stateful `bpy` execution with sub-second crash recovery, `fork()` scene branching, multi-view RGB/depth/normals + `BVHTree` collision telemetry, 149 CC0 Poly Haven assets, and `.blend`/`.glb`/`.fbx`/`.usdz` export.
+- Usage-based micro-USD billing (`$0.00040/GPU-s` Cycles, `$1.00` free starter credit, hard `max_cost_usd` guardrails).
+
+### Links
+- [Web](https://sunfield.dev)
+- [GitHub (MIT SDK & MCP)](https://github.com/Strange-Metal/sunfield-sdk)
+- [Hosted MCP Docs](https://sunfield.dev/mcp-server)
+- [Hugging Face Interactive Demo](https://huggingface.co/spaces/christianengel/sunfield-3d-to-real-demo)
+
+</details>
+
+---
+
 ## [SuperAGI](https://superagi.com/)
 Framework to develop and deploy AI agents
 <details>
