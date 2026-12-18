@@ -1696,6 +1696,28 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
+## [Koru](https://www.koru.do)
+Free, open-source desktop workspace where you create bots that run on your own computer with Claude Code or Codex
+
+<details>
+
+### Category
+Productivity, Build your own, Multi-agent
+
+### Description
+
+- Give each bot a job, the context it needs and the limits you set, and decide what waits for your approval
+- Bots run on your own computer with the coding-agent subscription you bring (such as Claude Code or Codex)
+- Available now in the Koru app on Windows and Apple-silicon Macs
+- Koru is a free, open-source (MPL-2.0) notes and documents app written in Rust
+
+### Links
+- [Website](https://www.koru.do)
+- [Bots](https://www.koru.do/en/bots)
+- [GitHub](https://github.com/koruworks/mono)
+
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
