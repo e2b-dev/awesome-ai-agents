@@ -2134,6 +2134,26 @@ General purpose
 
 </details>
 
+## [Muse Phone Relay](https://github.com/zhang1564253869/phone-relay)
+Lets an AI agent operate your Android phone from a chat session, no root required
+
+<details>
+
+ ![image](https://raw.githubusercontent.com/zhang1564253869/phone-relay/main/assets/social-preview.png)
+
+### Category
+Productivity, General purpose
+
+### Description
+Muse Phone Relay lets an AI agent read the screen, tap, swipe, type, launch apps, and take screenshots on a real Android phone. It uses the Android accessibility UI tree for semantic element targeting instead of screenshot guessing, and the phone only makes outbound HTTPS long-polling connections to a self-hosted relay (Cloudflare Workers or Node.js), so it never exposes a port. A floating button lets the phone owner stop the agent at any time.
+
+### Links
+- [GitHub](https://github.com/zhang1564253869/phone-relay)
+- [Release / APK](https://github.com/zhang1564253869/phone-relay/releases/tag/v1.6)
+
+</details>
+
+
 ## [MutahunterAI](https://github.com/codeintegrity-ai/mutahunter)
 MutahunterAI: Accelerate developer productivity and code security with our open-source AI
 
