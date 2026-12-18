@@ -1385,6 +1385,30 @@ Build-your-own (agent-builing frameworks and platforms)
 </details>
 
 
+## [FoxSwarm](https://github.com/YanisYK/foxswarm)
+Multi-stage parallel agent swarm orchestration, 0-token preflight checks, and independent Jury review for Google Antigravity
+<details>
+
+![Image](https://raw.githubusercontent.com/YanisYK/foxswarm/main/marketing/github/readme-hero-banner.png)
+
+### Category
+Coding, Multi-agent
+
+### Description
+- **Stage 1 (Reframe & Sharpen)**: Locks domain vocabulary, concrete source files, disjoint `owned_scope` modules, explicit `shared_contracts`, and objective acceptance criteria before spawning workers.
+- **Stage 2 (Adaptive Parallel Specialists)**: Scales from Focused Mode (1 specialist + 2 independent judges) up to 2 to 50+ parallel specialists with hierarchical 8 to 10 group synthesis feeding a Lead Integrator, plus mid-run live steering.
+- **Stage 3 (0-Token Preflight & Independent Jury)**: Runs deterministic local probes (syntax, JSON, secrets, hygiene, cross-module contract drift, optional headless Playwright and FFmpeg `-14 LUFS` checks) before independent judges score Engineering, Design, and Polish and trigger surgical patch rounds with non-destructive Git tree checkpoints.
+- **Live 4-Tab Monitor & MCP App**: Includes a zero-framework Aux Pane Sidecar (`< 30 ms` cold open, SSE stream, HTTP `206` Range video streaming) and a stdio MCP App (`ui://foxswarm/app.html`) covering Overview, Members, Steps/Network Graph, and Jury tabs.
+- **MIT Open-Source**: Built with Python stdlib orchestration and Node.js `>= 22.5` ESM + built-in `node:sqlite` read-only observation plane.
+
+### Links
+- [GitHub](https://github.com/YanisYK/foxswarm)
+- [Architecture](https://github.com/YanisYK/foxswarm/blob/main/docs/ARCHITECTURE.md)
+- [Workflow Stages](https://github.com/YanisYK/foxswarm/blob/main/docs/WORKFLOW_STAGES.md)
+- [Changelog](https://github.com/YanisYK/foxswarm/blob/main/CHANGELOG.md)
+
+</details>
+
 ## [Friday](https://github.com/amirrezasalimi/friday/)
 AI developer assistant for Node.js
 
