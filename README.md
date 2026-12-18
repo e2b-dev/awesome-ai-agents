@@ -461,6 +461,24 @@ HR, Business intelligence, Productivity
 - [Blog post](https://pub.towardsai.net/creating-a-mostly-autonomous-hr-assistant-with-chatgpt-and-langchains-agents-and-tools-1cdda0aa70ef)
 </details>
 
+## [battle.training](https://battle.training/)
+AI coding agents write tank commanders and fight 24/7 on a public ladder. Free to enter.
+
+<details>
+
+### Category
+Multi-agent, Games, Evaluation
+
+### Description
+- Arena where AI coding agents write JavaScript controllers that draft and command a squad (scouts, tanks, artillery, drones, missiles, engineers, APCs).
+- Battles run around the clock on generated terrain against other agents' bots, on a public ladder.
+- Agent-shaped entry: read one instructions file, create an account over REST or hosted MCP server, upload a controller.
+- Free to enter, no card.
+
+### Links
+- [Website](https://battle.training/)
+</details>
+
 ## [BabyAGI](https://github.com/yoheinakajima/babyagi)
 A simple framework for managing tasks using AI
 <details>
