@@ -4065,6 +4065,27 @@ With an intuitive UI/UX and rapid API deployment, FineTuner.ai simplifies AI dev
 - [Author](https://twitter.com/0xAlbert_S3)
 </details>
 
+## [FirstSales](https://firstsales.io/)
+AI SDR agents for B2B cold email
+
+<details>
+
+### Category
+Sales, Productivity
+
+- Agents find leads, verify each email address and draft a personal email for each prospect
+- A person reviews drafts before they are sent; follow-ups run until someone replies
+- Sends from unlimited connected mailboxes with a 21-day warm-up and a health grade per mailbox
+- Manual mode for teams that write their own sequences
+- REST API, CLI (`@firstsales.io/cli`) and a hosted MCP server for AI agents
+
+### Links
+- [Website](https://firstsales.io/)
+- [Developer docs](https://developer.firstsales.io/)
+- [MCP server docs](https://developer.firstsales.io/agents/mcp-server)
+- [X](https://x.com/firstsalesio)
+</details>
+
 ## [Fixie](https://www.fixie.ai/)
 Platform for creating LLM-powered AI apps
 
