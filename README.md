@@ -2158,6 +2158,26 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [Muse Hub](https://github.com/Mengv0320/muse-hub)
+Self-hosted multi-agent workspace for a team of Meta Muse agents
+
+<details>
+
+![image](https://raw.githubusercontent.com/Mengv0320/muse-hub/main/docs/screenshots/desktop-workspace.png)
+
+### Category
+Multi-agent, General purpose, Build your own, Productivity
+
+### Description
+- Team workspace for running multiple Meta Muse agents in shared group chats with per-agent memory and native SOUL files.
+- Includes a shared task board, browser/VM live takeover, reusable role cards, and an OpenAI-compatible LLM gateway.
+- Deployable self-hosted with Docker.
+
+### Links
+- [GitHub](https://github.com/Mengv0320/muse-hub)
+- [Documentation](https://github.com/Mengv0320/muse-hub#readme)
+
+</details>
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
