@@ -207,6 +207,16 @@ General purpose
   
 </details>
 
+## [AgentQubit](https://github.com/yss787976-ai/agentqubit-v2)
+### Category
+DeFi / Autonomous Trading / MCP / x402
+### Description
+Quantum-Safe (`ML-DSA-65` + `ML-KEM-768`) autonomous trading execution router, zero-auth Base Mainnet honeypot simulator, live Uniswap V3 `QuoterV2`, x402 USDC paid Deep Trade Audit (`/api/audit/deep`), 24/7 serverless Cron Keeper, and 7-tool MCP server (`npx -y @aqb-foundation/trade-mcp`).
+### Links
+- [GitHub](https://github.com/yss787976-ai/agentqubit-v2)
+- [npm (`@aqb-foundation/trade-mcp`)](https://www.npmjs.com/package/@aqb-foundation/trade-mcp)
+- [OpenAPI 3.1 + x402 Discovery](https://agentqubit-beacon-v2.aqb-foundation.workers.dev/openapi.json)
+
 ## [Agents](https://github.com/aiwaves-cn/agents)
 
 Library/framework for building language agents
