@@ -3860,6 +3860,24 @@ Design, Content creation
 
 </details>
 
+## [Dockazor](https://www.dockazor.com/)
+Mac app for a few coding agents at once
+
+<details>
+
+![image](https://www.dockazor.com/apple-touch-icon.png)
+
+### Category
+Coding
+
+### Description
+Mac app. Each task gets its own git worktree, and the session is that agent's own CLI, on your login. You get a notice when a session is waiting.
+
+### Links
+- [Web](https://www.dockazor.com/)
+
+</details>
+
 ## [Docket AI](https://docketai.net/)
 AI Sales Engineer for somplex B2B sales
 
