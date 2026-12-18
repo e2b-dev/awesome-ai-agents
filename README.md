@@ -5093,6 +5093,29 @@ Content creation, Productivity, Research, Build-your-own (agent-builing framewor
 
 </details>
 
+## [ReviewRouter](https://github.com/777genius/review-router-ai)
+Free-to-start, self-hostable AI code review with a dashboard
+
+<details>
+
+### Category
+Coding, Developer Tools
+
+### Description
+- Reviews pull requests up to 9.5x faster and with 14.7x fewer tokens than a general-purpose agent (upstream OpenCodeReview benchmark)
+- Dashboard to manage reviews: memory, skills, MCP tools and statistics
+- Free to start and self-hostable
+- Features
+	- Inline review comments on pull requests
+	- Parallel reviewers across many AI providers and models
+	- Reusable team memory and versioned review skills
+
+### Links
+- [Website](https://reviewrouter.org)
+- [Repository](https://github.com/777genius/review-router-ai)
+
+</details>
+
 ## [Saga](https://saga.so/ai)
 Digital AI assistant for notes, tasks, and tools
 <details>
