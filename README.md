@@ -95,6 +95,27 @@ General purpose, Build your own, Multi-agent
 - [GitHub](https://github.com/HumanSignal/Adala)
 </details>
 
+## [Agent Cost Audit (Norynta Runtime)](https://github.com/norynta/agent-cost-audit)
+MIT-licensed, zero-dependency runtime proxy & trace auditor for OpenAI, Anthropic, and MCP agents.
+
+<details>
+
+### Category
+Agent Infrastructure, Cost Control, Security, Observability
+
+### Description
+
+- **Hard USD spend caps**: In-line reverse proxy enforcing global and per-session USD limits (HTTP 429) before runaway agent loops burn API budget.
+- **Retry-loop circuit breaker**: Detects and stops identical tool/prompt retry loops in real time.
+- **MCP & LLM tool firewall**: Glob-based blocking (`--block-tools`) on Anthropic `tool_use`, OpenAI tool calls, and MCP `tools/call` (HTTP 403).
+- **Cryptographic receipts**: Writes SHA-256 JSONL audit logs for every request and includes a 60-second OTel/LangSmith trace analyzer.
+
+### Links
+- [GitHub](https://github.com/norynta/agent-cost-audit)
+- [Live Browser Demo](https://norynta.github.io/agent-cost-audit/)
+- [MCPGate Scanner](https://mcpgate.norynta.com)
+</details>
+
 ## [Agent4Rec](https://github.com/LehengTHU/Agent4Rec)
 Recommender system simulator with 1,000 agents
 
