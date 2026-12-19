@@ -3529,6 +3529,26 @@ Personal assistant, Business intelligence, Productivity, Data analysis
 
 </details>
 
+## [CareJobs.Now Healthcare Jobs Agent](https://carejobs.now/apps?utm_source=github&utm_medium=awesome-ai-agents)
+Public A2A and MCP agent for live US healthcare jobs, posted clinical pay, BLS benchmarks, and FY2027 GSA travel nurse stipends
+
+<details>
+
+### Category
+Healthcare, Recruiting, Job Search
+
+### Description
+- Free, unauthenticated A2A (JSON-RPC 1.0 & 0.3) and Streamable HTTP MCP agent covering 649,000+ live US nursing, LPN, travel RN, therapy, imaging, and allied-health job postings refreshed daily from employer career sites
+- 12 read-only tools for live job search, posted hourly pay vs BLS OEWS state wages, FY2027 GSA travel nurse stipend calculations, NLC compact licensure pay comparisons, Q1 2027 clinical pay hubs, and US DOL visa sponsorship records
+
+### Links
+- [Web](https://carejobs.now/?utm_source=github&utm_medium=awesome-ai-agents)
+- [MCP & A2A Docs](https://carejobs.now/apps?utm_source=github&utm_medium=awesome-ai-agents)
+- [AgentCard](https://carejobs.now/.well-known/agent-card.json)
+- [GitHub (MCP)](https://github.com/founden-bot/carejobs-mcp)
+
+</details>
+
 ## [ChatHelp](https://chathelp.ai/)
 AI-powered Business, Work, Study Assistant
 
