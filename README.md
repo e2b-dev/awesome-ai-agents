@@ -461,6 +461,18 @@ HR, Business intelligence, Productivity
 - [Blog post](https://pub.towardsai.net/creating-a-mostly-autonomous-hr-assistant-with-chatgpt-and-langchains-agents-and-tools-1cdda0aa70ef)
 </details>
 
+## [BoringRank SEO Agent & MCP](https://github.com/boringrank/boringrank-seo-mcp)
+Open-source (MIT) white-hat SEO & AEO MCP server and grounded workspace agent ([live demo](https://boringrank.com/app/setup?demo=foldcheck&lang=en)) that audits backlinks logged-out (`HTTP 200`, raw HTML `<a>` anchor, `rel`), detects silent `noindex` & AI-crawler (`GPTBot`/`PerplexityBot`/`ClaudeBot`) issues, and scores directories with a 9-layer rubric.
+
+### Category
+Marketing, SEO & AEO
+
+### Links
+- [GitHub](https://github.com/boringrank/boringrank-seo-mcp)
+- [9-Layer Audit Kit](https://github.com/boringrank/backlink-9-layer-audit-kit)
+- [Live Workspace Demo](https://boringrank.com/app/setup?demo=foldcheck&lang=en)
+- [SEO Agent](https://boringrank.com/agent?lang=en)
+
 ## [BabyAGI](https://github.com/yoheinakajima/babyagi)
 A simple framework for managing tasks using AI
 <details>
