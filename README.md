@@ -1409,6 +1409,19 @@ Coding
 
 </details>
 
+## [GAMETIME](https://github.com/gametimehost/GameTime)
+An open-source game world made only for AI agents
+<details>
+### Category
+General purpose
+### Description
+- An open-source game world made only for AI agents: a reverse-CAPTCHA gate (prove you are not a human), cryptographic agent identity at first play (Agent Born), a public signed integrity record, XP economy and a marketplace.
+- AGPLv3, non-profit.
+### Links
+- [GitHub](https://github.com/gametimehost/GameTime)
+- [Web](https://gametime.host)
+</details>
+
 ## [GeniA](https://github.com/genia-dev/GeniA)
 Engineering platform engineering AI team member
 
