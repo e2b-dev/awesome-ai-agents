@@ -2082,7 +2082,7 @@ General purpose
 
 
 ## [MTGA Coach](https://github.com/josharmour/mtgacoach)
-Real-time spoken AI coach, MCP server, and local-LLM benchmark companion for Magic: The Gathering Arena
+Real-time spoken AI coach and local-LLM benchmark companion for Magic: The Gathering Arena
 
 <details>
 
@@ -2092,7 +2092,7 @@ Gaming, Voice assistant, Local LLM
 ### Description
 - Tails *Magic: The Gathering Arena*'s local `Player.log` (read-only) to reconstruct live game state across hand, battlefield, stack, mana, and combat
 - Combines deterministic combat solvers, multi-turn line search, 17Lands draft data, and Scryfall/Oracle rules lookup with local LLMs via Ollama or oMLX (Qwen, Gemma, Llama, DeepSeek)
-- Speaks concise tactical & strategic coaching aloud via local Kokoro TTS and exposes a FastMCP server for external agents
+- Speaks concise tactical & strategic coaching aloud via local Kokoro TTS across Windows, macOS Apple Silicon, and Linux
 
 ### Links
 - [GitHub](https://github.com/josharmour/mtgacoach)
