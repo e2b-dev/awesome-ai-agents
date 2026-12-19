@@ -2359,6 +2359,27 @@ Productivity, General purpose
 </details>
 
 
+## [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify)
+MIT-licensed offline deterministic verification CLI (paired with a free public Streamable HTTP MCP server) for release evidence, ERP/SQL cutovers, and agent output verification.
+
+<details>
+
+### Category
+Verification, Data Engineering, Developer Tools
+
+### Description
+- Deterministic, zero-LLM MIT offline CLI (`quorumproof-verify`) for verifying release artifacts, ERP/SQL cutovers, and agent-generated data changes locally with zero network calls.
+- Detects silent half-cent rounding divergence between C#/.NET (`MidpointRounding.ToEven`) and SQL Server `ROUND`, plus duplicate-row swaps missed by standard SQL `EXCEPT`.
+- Verifies SHA-256 `MANIFEST.sha256` evidence bundles offline using the Python standard library (with optional Ed25519 signature verification via the `cryptography` extra).
+- Provides a free public zero-signup Streamable HTTP MCP server (`com.quorumproof/quorumproof-mcp`) alongside the MIT open-source CLI.
+
+### Links
+- [GitHub](https://github.com/Quorum-Proof/quorumproof-verify)
+- [Documentation](https://quorumproof.com/docs/)
+- [Website](https://quorumproof.com/)
+
+</details>
+
 ## [React Agent](https://reactagent.io/)
 Open-source React.js Autonomous LLM Agent
 <details>
