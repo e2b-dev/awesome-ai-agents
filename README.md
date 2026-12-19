@@ -278,6 +278,30 @@ Multi-agent, Build-your-own
 - [Twitter](https://twitter.com/dysmemic)
 </details>
 
+## [Agav](https://github.com/prapaa-ai/agav)
+Open-source, single-binary terminal coding agent with multi-provider support and MCP integration
+
+<details>
+
+
+### Category
+Coding, CLI
+
+### Description
+- Agav is an open-source, single-binary terminal coding agent that runs across Anthropic, OpenAI, Gemini, Vertex AI, OpenRouter, NVIDIA NIM, and local models via Ollama—built to stop wasting tokens without sacrificing frontier performance.
+- Multi-provider support with mid-session model switching (/model, /fast, /deep)
+- Native Ollama + OpenAI-compatible local models (llama.cpp, LM Studio, MLX)
+- Unified cost observability and 97% prompt cache reuse
+- OS-level per-tool sandboxing (Seatbelt, Bubblewrap, Windows Restricted Token)
+- Self-contained binary (no Node.js required)
+- Scriptable CI/pipelines with JSON Schema output
+
+### Links
+- [GitHub](https://github.com/prapaa-ai/agav)
+- [Website](https://www.agav.dev)
+
+</details>
+
 ## [Aider](https://github.com/paul-gauthier/aider)
 Use command line to edit code in your local repo
 
