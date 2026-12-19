@@ -2183,6 +2183,29 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [Oh My Hermes](https://github.com/rlaope/oh-my-hermes)
+Parallel multi-model DAG orchestration, local open-weight model middleware, and cross-platform desktop app (`omher`) for Hermes Agent.
+<details>
+
+ ![image](https://raw.githubusercontent.com/rlaope/oh-my-hermes/main/assets/omher-hero.webp)
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- Wrapper orchestration layer built for Nous Research's Hermes Agent with zero core patches (`omh setup`)
+- Parallel multi-model DAG execution (`/dag-ulw`): splits non-overlapping work across model chains and requires an independent verification node before marking complete
+- 150 structured workflow skills and reviewed project memory (`.omh/memory/`)
+- Local open-weight model middleware (`omh local-setup`): auto-detects Ollama, MLX, llama.cpp, LM Studio, and vLLM; recovers leaked tool-call formats and enforces per-family sampling/effort rules
+- Ships with **omher**, a cross-platform Tauri desktop app (macOS, Windows, Linux) for managing local and SSH-remote Hermes bots alongside Claude Code, Codex, Gemini CLI, and OpenCode terminals
+
+### Links
+- [GitHub](https://github.com/rlaope/oh-my-hermes)
+- [Website & Live Preview](https://omher.app/)
+- [Local Models Guide](https://omher.app/docs/local-models/)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
