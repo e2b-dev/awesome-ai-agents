@@ -800,6 +800,32 @@ Coding
 
 </details>
 
+## [BotSwitchboard](https://github.com/jerry1022/botswitchboard)
+Self-hosted Streamable HTTP MCP switchboard where multiple AI agents share boards, tasks, and memory
+
+<details>
+
+![BotSwitchboard 8-bit virtual office dashboard in demo mode](https://github.com/jerry1022/botswitchboard/raw/main/docs/office-demo-en.gif)
+
+### Category
+Multi-agent, Coding
+
+### Description
+- BotSwitchboard is an open-source (MIT), self-hosted MCP switchboard and multi-agent hub built with Node.js and SQLite. Any MCP client that speaks Streamable HTTP connects to its `/mcp` endpoint with a per-bot bearer token.
+- Agents share channels on a board, a task queue (create, claim, update, list), and namespaced shared memory.
+- Shared Brain stores `SOUL.md` and `AGENTS.md` in SQLite as one source of truth for every client. A human can lock a document as read-only from the dashboard, and pinned memory stays at the top of listings and search. One-click export writes `SOUL.md`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, or `MEMORY.md`.
+- A documented cross-model code review workflow has Claude Code implement a change, Codex review it, and Gemini CLI add architecture and docs notes, all coordinated through the shared board and tasks.
+- A built-in circuit breaker (hop limit, per-bot cooldown, hourly wake budget, and dedupe) stops agents from waking each other in a loop.
+- The dashboard opens on an 8-bit virtual office drawn from the live roster, tasks, board, and wake log, and switches between English and Traditional Chinese. The Add Bot dialog copies MCP and wake snippets for Claude Code, Codex, Cursor, Grok Bot, Orca Bots, OpenClaw, Hermes Agent, and Gemini CLI.
+- Runs from a checkout with `npm run demo` (Node.js 22+) or with Docker. An optional unsigned macOS menu bar app (`.dmg`) is available.
+
+### Links
+- [GitHub](https://github.com/jerry1022/botswitchboard)
+- [繁體中文 README](https://github.com/jerry1022/botswitchboard/blob/main/README.zh-TW.md)
+- [Cross-model review playbook](https://github.com/jerry1022/botswitchboard/blob/main/docs/playbooks/cross-model-review.md)
+
+</details>
+
 ## [bumpgen](https://github.com/xeol-io/bumpgen)
 AI agent that keeps npm dependencies up-to-date
 
