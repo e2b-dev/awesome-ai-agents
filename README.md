@@ -2240,6 +2240,30 @@ OpenAGI is an open-source AGI R&D platform that enables agents for both benchmar
 
 </details>
 
+## [OpenClicky](https://openclicky.org/)
+Voice and screen assistant that points at the answer on your screen
+
+<details>
+
+ ![image](https://raw.githubusercontent.com/prasanthsasikumar/openclicky/main/docs/media/demo.gif)
+
+### Category
+Personal assistant, Productivity
+
+### Description
+OpenClicky is a free, open-source (MIT) desktop assistant for Mac, Windows and Linux that you talk to about what is on your screen
+- Hold a shortcut and ask out loud: a pointer flies to the answer on screen while it is spoken
+- Clicks, scrolls and types when told, and can draw an explanation over the screen
+- Dictates into any app, offline by default
+- Hands longer jobs to a Codex agent
+- Works with your own model key (Claude, OpenAI, Gemini, OpenRouter and others), a ChatGPT or Claude plan, or a free account
+
+### Links
+- [Web](https://openclicky.org/)
+- [GitHub](https://github.com/prasanthsasikumar/openclicky)
+
+</details>
+
 ## [OpenDevin](https://github.com/OpenDevin/OpenDevin)
 OpenDevin: Code Less, Make More
 
