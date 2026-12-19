@@ -1902,6 +1902,24 @@ L2MAC is a multi-agent generation framework that, a single input prompt can gene
 </details>
 
 
+## [Lamsa Agent](https://github.com/atr7a/Lamsa)
+Open-source AI phone agent and mobile coding workspace for Android with no-root Accessibility & Shizuku automation.
+
+<details>
+
+### Category
+Personal Assistant, Autonomous Agent, Coding, Mobile
+
+### Description
+Lamsa Agent is an open-source AI phone agent and mobile coding workspace built for Android. It lets you control your device and automate daily tasks without root access using Android Accessibility and Shizuku. Beyond phone automation, Lamsa includes dedicated Plan and Build modes for working on code directly from your phone, plus support for bring-your-own API keys (BYOK) and Model Context Protocol (MCP) connectors to integrate external tools. Designed with a fast native Kotlin interface, it supports both Arabic RTL and English and is released under the MIT license.
+
+### Links
+- [GitHub](https://github.com/atr7a/Lamsa)
+- [Website](https://www.lamsa-agent.cv)
+- [Releases](https://github.com/atr7a/Lamsa/releases/latest)
+
+</details>
+
 ## [Maige](https://maige.app)
 Natural-language workflows for your GitHub repo.
 
