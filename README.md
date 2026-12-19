@@ -1075,6 +1075,25 @@ Build-your-own, SDK for agents, Multi-agent
 
 </details>
 
+## [CyberSlots](https://github.com/seeyaSisyphus/cyberslots)
+MIT open-source desktop + mobile PWA client orchestrating 8 local coding CLIs
+<details>
+
+![Image](https://raw.githubusercontent.com/seeyaSisyphus/cyberslots/main/resources/icon.png)
+
+### Category
+Coding, Multi-agent
+
+### Description
+- MIT open-source desktop + mobile PWA client orchestrating 8 local coding CLIs (Claude Code, Codex, Kimi Code, opencode, Oh My Pi, Pi, DeepSeek Harness, Antigravity) with zero API proxy.
+- Mid-chat engine switching preserves context; cross-engine subagents dispatch via MCP.
+- Adversarial multi-agent planning/critique/audit racing and a built-in dev browser.
+
+### Links
+- [GitHub](https://github.com/seeyaSisyphus/cyberslots)
+
+</details>
+
 ## [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)
 AI-driven research from data to human-verifiable research papers
 <details>
