@@ -1853,7 +1853,7 @@ The #1 fully local, free and open source alternative to OpenAI Skydive. It gives
 ### Links
 
 - [GitHub](https://github.com/EschatiaLabs/localdive)
-- [Website](https://localdive.mertkayacs.com)
+- [Website](https://localdive.info)
 
 
 ## [Loop GPT](https://github.com/farizrahman4u/loopgpt/tree/main)
