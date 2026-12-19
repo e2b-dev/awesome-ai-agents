@@ -997,6 +997,27 @@ Coding
 
 </details>
 
+## [codex go](https://github.com/chongyangzhang92-hub/codex-go)
+On-device Codex CLI for Android (10–17, ARM64) with a built-in Skydive-class background virtual-screen engine — no PC, no cloud VM, no root.
+
+<details>
+
+### Category
+Personal assistant, Productivity, Coding, Mobile GUI Agent
+
+### Description
+- Runs Codex CLI natively on Android alongside a built-in, on-device Skydive-class virtual-screen execution engine (`VirtualDisplay` PiP + Set-of-Mark vision grounding) so tasks operate real Android apps in the background while your main screen stays free.
+- Dual-engine 1-tap setup supporting official Shizuku (`13.1.5`) or built-in self-healing Wireless ADB across Android 10–17.
+- Live BYOK model switcher across OpenAI, Anthropic, Gemini, DeepSeek, and custom/local endpoints without restarting sessions.
+- Published source under Apache 2.0 (independently distributed by Chongyang; unaffiliated with OpenAI).
+
+### Links
+- [GitHub](https://github.com/chongyangzhang92-hub/codex-go)
+- [Website & Live Demos](https://solnext.app/demo.html)
+- [52s Real-Phone Demo (EN/ZH)](https://solnext.app/media/v038/demo-v038-codex-skydive-global-reel.mp4)
+
+</details>
+
 ## [Cody by ajhous44](https://github.com/ajhous44/cody)
 Query and navigate your codebase
 
@@ -5187,26 +5208,6 @@ Productivity, Research, Ecommerce
 ### Links
 - [Web](https://shoppal.ai)
   
-</details>
-
-## [Sol Next](https://solnext.app)
-On-device autonomous AI agent for Android 10–16+ running up to 4 concurrent background virtual phones.
-
-<details>
-
-### Category
-Personal assistant, Productivity, General purpose
-
-### Description
-- Autonomous on-device Android 10–16+ productivity agent with a Rust 2024 core and Kotlin client.
-- Runs real Android apps and games across up to 4 concurrent background 1080p virtual phones while keeping the main display and keyboard untouched.
-- Supports Bring Your Own Key (BYOK) models, 36 languages, local ADB virtual-display automation, and built-in payment confirmation guards.
-- Free for personal use and public source inspection under the Sol Next Source-Available License v1.0 (not an OSI open-source license).
-
-### Links
-- [Website](https://solnext.app)
-- [GitHub](https://github.com/chongyangzhang92-hub/Sol-Next)
-
 </details>
 
 ## [Spell](https://spell.so/)
