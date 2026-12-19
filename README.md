@@ -2469,6 +2469,24 @@ Stackwise is a VS Code extension that writes and imports nodejs functions so tha
 
 </details>
 
+## [StarPort](https://github.com/dacapo468/StarPort)
+Desktop coding assistant that lets agents from different providers plan, implement and review a task together.
+
+<details>
+
+### Category
+Coding
+
+### Description
+StarPort connects to locally installed agents such as Codex and Claude Code. You can hand a conversation to another agent or assign separate planning, implementation and review roles. The desktop app keeps the conversation and task history in a local SQLite database.
+
+### Links
+- [GitHub](https://github.com/dacapo468/StarPort)
+- [Setup](https://github.com/dacapo468/StarPort/blob/main/docs/install.md)
+- [Demo](https://youtu.be/eS-rAGF47p0)
+
+</details>
+
 ## [Superagent](https://www.superagent.sh/)</details>
 Tool that allows creating agents without coding
 
