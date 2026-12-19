@@ -1302,6 +1302,25 @@ Build-your-own (agent-builing frameworks and platforms), SDK for AI apps
 ## [English Compiler](https://github.com/uilicious/english-compiler)
 Converting markdown specs into functional code
 
+## [Ergo](https://github.com/tudor-22/Ergo)
+Local-first desktop AI workspace for chat, coding and browser automation
+
+<details>
+
+### Category
+General purpose, Personal assistant, Coding, Productivity
+
+### Description
+- Ergo is a local-first desktop AI workspace for chat, coding, deep research and browser automation.
+- Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or connect cloud providers.
+- Built-in computer use, persistent memory and MCP support.
+- macOS, open source under Apache-2.0.
+
+### Links
+- [GitHub](https://github.com/tudor-22/Ergo)
+
+</details>
+
 <details>
 
 ![Image](https://github.com/uilicious/english-compiler/raw/main/notes/imgs/EnglishCommand-CLI-help.png)
