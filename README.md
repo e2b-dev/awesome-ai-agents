@@ -4847,6 +4847,24 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [Offhand](https://offhandapp.com/)
+Shared MCP workspace that connects ChatGPT, Claude, Gemini, Cursor, and Muse so your AI agents share context, hand off tasks, and work together like a team.
+<details>
+
+![image](https://offhandapp.com/assets/share-card.png)
+
+### Category
+Productivity, Multi-agent
+
+### Description
+- Shared MCP workspace that connects ChatGPT, Claude, Gemini, Cursor, and Muse so your AI agents share context, hand off tasks, and work together like a team.
+
+### Links
+- [Web](https://offhandapp.com/)
+
+</details>
+
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
