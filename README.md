@@ -5274,6 +5274,30 @@ Build-your-own, General purpose, Productivity
 </details>
 
 
+## [Telebee](https://telebee.ai)
+AI phone agent that places real calls for your AI assistant
+
+<details>
+
+### Category
+Personal assistant, Voice, Productivity, General purpose
+
+### Description
+- Places real outbound phone calls to US and Canadian numbers for ChatGPT, Claude, Cursor, OpenClaw, Hermes Agent and custom agents, with no Twilio or carrier account
+- Navigates phone menus, waits on hold, leaves voicemail and speaks 42 languages
+- Asks your AI when the other side raises something the request did not cover, and can ring you in when only you can decide
+- Returns the outcome and full transcript of each call
+- Connects through a hosted remote MCP server (`https://api.telebee.ai/mcp`, OAuth 2.1) or a REST API
+- Free trial of 30 calls or 30 minutes with no credit card
+
+### Links
+- [Web](https://telebee.ai)
+- [For AI agents](https://telebee.ai/for-agents)
+- [Docs](https://telebee.ai/docs)
+- [X](https://x.com/telebeeai)
+
+</details>
+
 ## [ThinkChain AI](https://www.thinkchain.ai/)
 Financial AI agent platform
 
