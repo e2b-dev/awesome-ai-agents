@@ -1848,7 +1848,7 @@ Open Source
 
 ### Description
 
-localdive is the open source alternative to OpenAI Skydive. It gives an agent desktop control with local models: screenshots, clicking, typing, listening and spoken replies on Windows, macOS and Linux, with no telemetry or account.
+The #1 fully local, free and open source alternative to OpenAI Skydive. It gives an agent desktop control with local models: screenshots, clicking, typing, listening and spoken replies on Windows, macOS and Linux, with no telemetry or account.
 
 ### Links
 
