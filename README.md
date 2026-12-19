@@ -2623,6 +2623,25 @@ Sweep is a Github assistant the helps fix small bugs and implement small feature
 
 </details>
 
+## [traxy](https://traxy.ai)
+
+AI GTM engine and remote MCP server for B2B lead discovery, buying-signal monitoring, and LinkedIn/email outbound drafting.
+
+<details>
+
+### Category
+Sales, Marketing, B2B Outbound, MCP Server
+
+### Description
+traxy helps B2B teams find people who match their ideal customer profile, monitor buying signals, and draft LinkedIn and email outbound campaigns with user approval. Ships an open-source Claude Code plugin (`https://github.com/traxy-ai/traxy-plugin`) and a hosted remote MCP server at `https://api.traxy.ai/api/v1/mcp`.
+
+### Links
+- [Website](https://traxy.ai)
+- [MCP Docs](https://traxy.ai/linkedin-mcp)
+- [GitHub Plugin](https://github.com/traxy-ai/traxy-plugin)
+
+</details>
+
 ## [Taxy AI](https://github.com/TaxyAI/browser-extension)
 Taxy AI is a full browser automation
 
