@@ -2081,6 +2081,26 @@ General purpose
 </details>
 
 
+## [MTGA Coach](https://github.com/josharmour/mtgacoach)
+Real-time spoken AI coach and local-LLM benchmark companion for Magic: The Gathering Arena
+
+<details>
+
+### Category
+Gaming, Voice assistant, Local LLM
+
+### Description
+- Tails *Magic: The Gathering Arena*'s local `Player.log` (read-only) to reconstruct live game state across hand, battlefield, stack, mana, and combat
+- Combines deterministic combat solvers, multi-turn line search, 17Lands draft data, and Scryfall/Oracle rules lookup with local LLMs via Ollama or oMLX (Qwen, Gemma, Llama, DeepSeek)
+- Speaks concise tactical & strategic coaching aloud via local Kokoro TTS across Windows, macOS Apple Silicon, and Linux
+
+### Links
+- [GitHub](https://github.com/josharmour/mtgacoach)
+- [Website](https://mtgacoach.com)
+
+</details>
+
+
 ## [Multiagent Debate](https://github.com/composable-models/llm_multiagent_debate)
 Implementation of a paper on Multiagent Debate
 
