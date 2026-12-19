@@ -2445,6 +2445,22 @@ Smol is your own junior developer. [Deployed in few seconds via e2b](https://app
 
 </details>
 
+## [Stack-Plus](https://github.com/nazeeh111/Stack-Plus)
+Open-source workspace for orchestrating multi-agent coding, verification, and research workflows with local state and reproducible runs.
+
+<details>
+
+### Category
+General purpose, Build your own, Multi-agent
+
+### Description
+- Open-source workspace for orchestrating multi-agent coding, verification, and research workflows with local state and reproducible runs.
+
+### Links
+- [GitHub](https://github.com/nazeeh111/Stack-Plus)
+
+</details>
+
 ## [Stackwise](https://github.com/stackwiseai/stackwise)
 VSCode extension that writes nodejs functions
 
