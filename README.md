@@ -5080,7 +5080,7 @@ Content creation, Productivity, Research, Build-your-own (agent-builing framewor
 
 </details>
 
-## [Rush](https://getrush.ai)
+## [Rush](https://getrush.ai/?utm_source=e2b-awesome-ai-agents)
 The platform companies build their own agents on
 
 <details>
@@ -5096,9 +5096,9 @@ Coding, Build-your-own, Productivity, General purpose, GitHub
 - Free trial; paid plans are listed on the pricing page.
 
 ### Links
-- [Web](https://getrush.ai)
-- [Docs](https://getrush.ai/docs/)
-- [Pricing](https://getrush.ai/pricing/)
+- [Web](https://getrush.ai/?utm_source=e2b-awesome-ai-agents)
+- [Docs](https://getrush.ai/docs/?utm_source=e2b-awesome-ai-agents)
+- [Pricing](https://getrush.ai/pricing/?utm_source=e2b-awesome-ai-agents)
 - [GitHub](https://github.com/phnx-labs/rush-mcp)
 
 </details>
