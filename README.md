@@ -1758,6 +1758,27 @@ Lemon agent is a Plan-Validate-Solve (PVS) Agent for accurate, reliable and repr
 
 </details>
 
+## [LiteLLM](https://github.com/BerriAI/litellm)
+Open-source (MIT) AI Gateway with a Rust core and MCP Gateway for routing AI agents across 140+ LLM providers
+
+<details>
+
+### Category
+Infrastructure, Build your own
+
+### Description
+LiteLLM is an open-source (MIT) AI Gateway with a Rust core and Python SDK that gives AI agents a single OpenAI-compatible endpoint across 140+ LLM providers, with virtual keys, budgets, retries/fallbacks, guardrails, and an MCP Gateway.
+- Unified OpenAI- and Anthropic-compatible API across 140+ providers (OpenAI, Anthropic, Bedrock, Vertex AI, Azure, Ollama, vLLM, and more)
+- Built-in MCP Gateway for centralized tool discovery, auth, and governance across agents
+- Per-key and per-team spend tracking, rate limits, fallbacks, and guardrails
+
+### Links
+
+- [Documentation](https://docs.litellm.ai/?utm_source=awesome-list&utm_medium=curated-list&utm_campaign=bucket4-awesome-lists)
+- [GitHub](https://github.com/BerriAI/litellm)
+
+</details>
+
 ## [LLM Agents](https://github.com/mpaepper/llm_agents)
 Library for building agents, using tools, planning
 
