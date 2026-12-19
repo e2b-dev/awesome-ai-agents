@@ -5320,6 +5320,26 @@ Coding, Productivity, Debugging, Testing
     
 </details>
 
+## [TinCan](https://tincan.rdskills-lab.com/)
+Native Android AI agent workspace with swappable free, BYOK, OAuth and local models
+
+<details>
+
+### Category
+Coding, Personal assistant, Mobile
+
+### Description
+- Agent runs shell commands locally in an embedded Alpine Linux sandbox, or on remote servers over SSH with durable background jobs
+- Bring your own API keys, OAuth subscriptions, custom OpenAI-compatible endpoints, or offline local GGUF models — switchable mid-conversation in the same thread
+- MCP connections, subagents with their own models, cron-scheduled tasks, persistent Markdown memory, automatic context compaction, on-device Whisper speech-to-text
+- Free, Android 7.0+ ARM64, no account wall; conversations and keys stay on the device
+
+### Links
+- [Web](https://tincan.rdskills-lab.com/)
+- [GitHub Releases](https://github.com/radianceskills-dev/tincan-releases)
+
+</details>
+
 ## [Tusk](https://usetusk.ai/)
 AI engineer that pushes and tests code
 
