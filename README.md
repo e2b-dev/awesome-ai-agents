@@ -4899,6 +4899,26 @@ Coding, research
 
 </details>
 
+## [PlaceCall](https://github.com/voygr-tech/placecall)
+AI phone calls that book, confirm and reach US businesses for your agent
+
+<details>
+
+![image](https://raw.githubusercontent.com/voygr-tech/placecall/main/assets/icon.png)
+
+### Category
+Productivity, Personal assistant
+
+### Description
+- Calls US businesses to handle reservations, gather information and get quotes, and returns the outcome and a transcript
+- Works with Claude Code, Codex and Cursor through an MCP server; sign in with OAuth, an API key is optional
+
+### Links
+- [GitHub](https://github.com/voygr-tech/placecall)
+- [Web](https://voygr.tech)
+
+</details>
+
 ## [Powerdrill AI](https://powerdrill.ai/)
 AI agent that completes your data job 10x faster
 
