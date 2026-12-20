@@ -2283,6 +2283,29 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Orbital Foundry](https://github.com/AdnanSN/Orbital-Foundry)
+Nine AI agents run a faceless video channel from a pixel-art space station
+
+<details>
+
+![Image](https://github.com/AdnanSN/Orbital-Foundry/raw/main/docs/media/station-overview.png)
+
+### Category
+Multi-agent, Productivity
+
+### Description
+- A crew of nine agents with distinct roles (planner, trend researcher, two writers, video editor, thumbnail artist, QA inspector, bookkeeper and an asset smith) takes a video from a trend signal to a sourced script, voice-over, captions, render and thumbnail.
+- Each agent has a room on a pixel-art space station drawn live in Phaser 4: it types while a model call runs and walks to the café when a provider rate-limits it.
+- Posts go to YouTube, TikTok and Instagram through their official APIs, and only after the owner approves each one.
+- A model router built for free tiers: sandbox and live lanes, per-provider rate gates, circuit breakers and a log of every call.
+- TypeScript, Fastify, SQLite and WebSockets, under the MIT licence. A browser demo runs the crew on a local simulation with no keys.
+
+### Links
+- [GitHub](https://github.com/AdnanSN/Orbital-Foundry)
+- [Live demo](https://adnansn.github.io/Orbital-Foundry/demo/)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
