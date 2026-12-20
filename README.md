@@ -874,6 +874,21 @@ Exploration of Large Scale Language Model Society](https://ghli.org/camel.pdf)
 
 </details>
 
+## [certeza](https://github.com/gomez5757/certeza)
+
+### Category
+Developer tools, Coding, Memory
+
+### Description
+- Local-first memory engine and stdio MCP server for AI coding agents (Claude Code, Cursor, Codex, Windsurf) stored in plain Markdown, append-only JSONL decision chains, and SQLite FTS5.
+- 0 mandatory dependencies and 0 resident servers (~55 ms lexical CLI boot, <=12 KB agent boot budget), plus an optional local ONNX semantic layer (~340 MB RAM via mmap).
+- Abstention-first retrieval with reproducible benchmarks (91.3% no-deception on 345 adversarial traps, 96.6% R@5 on LongMemEval_S).
+
+### Links
+- [GitHub](https://github.com/gomez5757/certeza)
+- [PyPI](https://pypi.org/project/certeza/)
+- [Glama MCP](https://glama.ai/mcp/servers/gomez5757/certeza)
+
 ## [ChatArena](https://www.chatarena.org/)
 A chat tool for multi agent interaction
 
