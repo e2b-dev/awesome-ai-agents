@@ -5197,6 +5197,32 @@ General purpose
 
 </details>
 
+## [SuperBot](https://superbotapp.ai)
+AI customer support agent for websites and online stores
+
+<details>
+
+![image](https://superbotapp.ai/superbot-logo-v2.png)
+
+### Category
+Customer Support, E-commerce, Chatbots
+
+### Description
+- Customizable AI customer support agent grounded in approved website pages, FAQs, policies, and product catalogs.
+- Native apps and plugins for Shopify, Wix, WordPress/WooCommerce, Webflow, Framer, and Adobe Commerce, plus Squarespace, Square Online, BigCommerce, HubSpot, GoHighLevel, and Slack integrations.
+- Answers in 35 languages, handles read-only order tracking and lead capture, and hands off to humans in one shared inbox with full context.
+- Includes a remote MCP server (`https://superbotapp.ai/api/mcp`) so store owners can audit unanswered chats and train new answers from Claude, ChatGPT, or Cursor.
+- Flat workspace pricing with a free forever tier (200 conversations/month) and unlimited team seats.
+
+### Links
+- [Website](https://superbotapp.ai)
+- [MCP Docs](https://superbotapp.ai/docs/mcp)
+- [Shopify App Store](https://apps.shopify.com/superbot-ai)
+- [WordPress.org Plugin](https://wordpress.org/plugins/superbot/)
+- [Glama MCP Listing](https://glama.ai/mcp/connectors/ai.superbotapp/superbot)
+
+</details>
+
 ## [Superluminal](https://superluminal.dev)
 AI copilot to your product's data dashboard
 
