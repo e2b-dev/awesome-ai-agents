@@ -2189,7 +2189,7 @@ Science, Multimodal, Social, Multi-agent
 Multi-agent general purpose platform
 <details>
 
- ![image](https://github.com/xlng-ai/OpenAgents/raw/main/pics/openagents_overview.png)
+ ![image](https://github.com/xlang-ai/OpenAgents/raw/main/pics/openagents_overview.png)
 
 ### Category
 General purpose
