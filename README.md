@@ -4847,6 +4847,25 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [Orra](https://orraagent.com/)
+Multiplayer desktop app for running coding agents side by side
+
+<details>
+
+### Category
+Coding, Productivity
+
+### Description
+- Orra is a free, local-first desktop app for macOS, Windows, and Linux.
+- Runs Claude Code, Codex, and Grok side by side in one multiplayer group chat, so a team and several agents work in the same thread.
+- Uses the subscriptions you already have, with no token markup.
+
+### Links
+- [Website](https://orraagent.com/)
+- [Download](https://orraagent.com/download/)
+
+</details>
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
