@@ -1409,6 +1409,20 @@ Coding
 
 </details>
 
+## [fromfive](https://github.com/Sysruna/fromfive)
+
+### Category
+Personal assistant, Multi-agent
+
+### Description
+Open-source personal AI staff specification and workspace architecture designed around rhythmic daily automation, local-first privacy, and composable protocols (`rolemd` persona packs, `vestmd` portable memory, `agentapis` tool registry, and `ufq-id` cryptographic session auth).
+
+### Links
+- [GitHub](https://github.com/Sysruna/fromfive)
+- [Website](https://www.sysruna.com)
+
+---
+
 ## [GeniA](https://github.com/genia-dev/GeniA)
 Engineering platform engineering AI team member
 
