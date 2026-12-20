@@ -4975,6 +4975,25 @@ Build-your-own, no-code, web UI
 
 </details>
 
+## [PTALK](https://en.ptalkai.com/)
+AI voice hardware OEM/ODM platform and multilingual conversational smart devices
+
+<details>
+
+### Category
+Voice AI, Hardware, Multilingual Assistant
+
+### Description
+- Builds custom AI voice hardware and conversational agent devices across nine languages
+- Covers interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator
+
+### Links
+- [Web](https://en.ptalkai.com/)
+- [Yibobo 4G AI Pocket Translator](https://en.ptalkai.com/products/yibobo-4g-ai-translator)
+- [PTALKALLRUN AI Photo Frame](https://en.ptalkai.com/products/ptalkallrun-ai-photo-frame)
+
+</details>
+
 ## [Q, ChatGPT for Slack](https://q-bot.suchica.com/)
 AI workforce on Slack for under-resourced SMEs
 
