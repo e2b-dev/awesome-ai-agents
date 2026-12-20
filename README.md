@@ -4878,6 +4878,26 @@ Productivity, General purpose
 
 </details>
 
+## [Perfloop](https://perfloop.ai/)
+Autonomous engineering agent that finds bugs, security flaws, and performance regressions and proves each fix before opening a pull request
+
+<details>
+
+### Category
+Coding
+
+### Description
+- Investigates repositories continuously or on demand to find correctness bugs, concurrency issues, security flaws, and performance regressions
+- Proves every bug or security fix with a check that fails on the original code and passes after the change, and proves every performance fix with paired measurements
+- Runs an independent verifier before opening pull requests, and exposes an MCP server for Claude Code, Cursor, and Codex
+
+### Links
+- [Web](https://perfloop.ai/)
+- [Merged Open-Source Record](https://perfloop.ai/record)
+- [GitHub](https://github.com/perfloop)
+
+</details>
+
 ## [Phind](https://www.phind.com/)
 Personal programming and research AI assistant
 
