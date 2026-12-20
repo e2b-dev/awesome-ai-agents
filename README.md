@@ -4186,6 +4186,26 @@ Coding
 
 </details>
 
+## [GladPals](https://gladpals.com/)
+No-code 24/7 autonomous cloud AI agent teams with built-in Database, live browser, and 1-click approvals.
+
+<details>
+
+### Category
+General purpose, Productivity, Sales, Marketing, Research, Website Builder
+
+### Description
+- Describe a goal in plain English to launch a coordinated team of specialist AI agents (Finder, Builder, Writer, Sales, Tester) led by GladBoss.
+- Runs 24/7 on recurring cloud schedules (hourly, daily, weekly, custom) with zero-credit auto-pause.
+- Built-in Database with 1-click CSV export, live Cloud Chrome browser, website builder, and 1-click Approvals inbox before outbound actions send.
+
+### Links
+- [Web](https://gladpals.com/)
+- [Pricing](https://gladpals.com/pricing)
+- [Playbooks](https://gladpals.com/guides)
+
+</details>
+
 ## [GoCharlie](https://gocharlie.ai/)
 Multimodal content creation autonomous agent 
 <details>
