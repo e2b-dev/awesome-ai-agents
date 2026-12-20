@@ -8,7 +8,6 @@ A curated list of AI agents, categorized into open-source projects and closed-so
 
 - [Open-source Projects](#open-source)
 - [Closed-source Projects & Companies](#closed-source)
-- [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via a hosted OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`), and execute LinkedIn and email outbound with optional user approval.
 
 ## Open-source Projects
 
@@ -55,6 +54,7 @@ A curated list of AI agents, categorized into open-source projects and closed-so
 - [Giselle](https://github.com/giselles-ai/giselle) - AI for Agentic Workflows. Human-AI Collaboration. Open Source.
 - [GPTSwarm](https://gptswarm.org/) - Optimizable graph-based AI agents.
 - [Upsonic](https://github.com/Upsonic/Upsonic) - Reliable agent framework that support MCP.
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams with a hosted OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting, and execute LinkedIn and email outbound with optional user approval.
 
 ---
 
