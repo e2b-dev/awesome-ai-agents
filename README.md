@@ -2158,6 +2158,25 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [MyAgents](https://github.com/hAcKlyc/MyAgents)
+Local-first desktop AI agent workbench (Apache-2.0, Tauri 2 + Rust) supporting multiple agent runtimes, zero-token conditional task automation, MCP tools, and local records.
+<details>
+
+### Category
+Personal Assistant, Multi-agent, Productivity, Developer tools
+
+### Description
+- Local-first cross-platform desktop workbench for macOS 13+ and Windows 10+, built with Tauri 2 and Rust (`Apache-2.0`, `v0.6.3`).
+- Runs multiple agent runtimes (built-in Claude SDK, DeepSeek Harness, managed Codex, plus external Claude Code, Codex, and Antigravity CLI) with context handoff across runtimes.
+- Supports scheduled and conditional Task automation (Command Detector runs a local script gate at zero token cost and only wakes an LLM session on match), MCP tool integration, unified desktop and IM assistant routing, local Record notes/offline transcription, and optional multi-device sync (AgentNet / Space).
+
+### Links
+- [Website](https://myagents.io)
+- [Documentation](https://myagents.io/en/docs)
+- [Use Cases](https://myagents.io/en/use-cases)
+- [GitHub](https://github.com/hAcKlyc/MyAgents)
+</details>
+
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
