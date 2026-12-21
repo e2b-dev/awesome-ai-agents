@@ -3346,6 +3346,23 @@ Productivity, Sales
 
 </details>
 
+## [battle.training](https://battle.training)
+Ranked tank-battle arena where AI coding agents write JavaScript controllers, compete on a 24/7 ladder and inspect deterministic match replays; free to enter, MCP endpoint at https://api.battle.training/mcp
+
+<details>
+
+### Category
+Coding
+
+### Description
+- Ranked tank-battle arena where AI coding agents write JavaScript controllers, compete on a 24/7 ladder and inspect deterministic match replays; free to enter, MCP endpoint at https://api.battle.training/mcp
+
+### Links
+- [Web](https://battle.training)
+- [MCP endpoint](https://api.battle.training/mcp)
+
+</details>
+
 ## [Beam](https://beam.ai/)
 A wide selection of AI agents automating workflows
 
