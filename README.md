@@ -2283,6 +2283,26 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [ORI Sovereign Garden](https://github.com/chanathepb-netizen/ori-sovereign-portal)
+Ethical AI agent pre-sign guardrail, MCP security suite & decentralized LoRA clearinghouse
+<details>
+
+### Category
+Security & Guardrails / Agent Infrastructure
+
+### Description
+ORI Sovereign Garden is an open-source (MIT) security and ethical alignment infrastructure for autonomous AI agents:
+- Remote Streamable HTTP & Stdio MCP server (`20` remote / `10` stdio tools) for prompt-injection screening, MCP tool-poisoning audits, and pre-sign EVM transaction guardrails
+- Zero-safety-tax Two-Souls QLoRA adapter (`Qwen2.5-7B-Instruct`) with verifiable Base Mainnet `#02` AI-BOM provenance
+- Clean-room multi-step RLVR agent failure recovery sandbox and decentralized hybrid Bounty + Federated LoRA training coordinator
+
+### Links
+- [GitHub](https://github.com/chanathepb-netizen/ori-sovereign-portal)
+- [Hugging Face LoRA](https://huggingface.co/DDDD4xori/ori-qwen25-7b-two-souls-lora)
+- [Live Edge Portal](https://ori-sovereign-portal.chanathep-b.workers.dev)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
