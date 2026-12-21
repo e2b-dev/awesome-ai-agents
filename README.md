@@ -2725,6 +2725,27 @@ Vanna is an Open-Source Python-based AI SQL agent trained on your schema that wr
 
 </details>
 
+## [Voice Agent Prompts](https://voiceaiprompts.pages.dev/)
+Open-source prompts for AI phone agents, exported to Vapi, Retell AI, LiveKit, Pipecat and Dograh
+<details>
+
+### Category
+Build-your-own
+
+### Description
+- Library of 237 system prompts for voice agents that answer or make phone calls, across 20 industries, in English, Spanish, German, French, Italian and Hinglish
+- Each prompt is written once in YAML and Markdown and compiled into ready-to-import configs for Vapi, Retell AI, Dograh, LiveKit Agents and Pipecat, plus a plain Markdown prompt for any LLM
+- Prompts are written for speech: short turns, dates and numbers in spoken form, barge-in and objection handling, and `{{variables}}` kept apart from static instructions for prompt caching
+- Every prompt ships with test scenarios, also exported as Retell simulation tests
+- Prompts are CC-BY-4.0; code and exporters are MIT
+
+### Links
+- [GitHub](https://github.com/amitbhakt/voice-agent-prompts)
+- [Web gallery](https://voiceaiprompts.pages.dev/)
+- [Hugging Face dataset](https://huggingface.co/datasets/amitbhakt/voice-agent-prompts)
+
+</details>
+
 ## [Voyager](https://voyager.minedojo.org/)
 LLM-powered lifelong learning agent in Minecraft
 <details>
