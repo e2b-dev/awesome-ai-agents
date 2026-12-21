@@ -1873,6 +1873,21 @@ Loop GPT is a re-implementation of the popular Auto-GPT project as a proper pyth
 -->
 </details>
 
+## [Loupist](https://github.com/loupistai/loupist)
+
+<img src="https://raw.githubusercontent.com/loupistai/loupist/main/docs/assets/loupist-workspace-v030.webp" width="500"/>
+
+### Category
+Research, Finance, Desktop App
+
+### Description
+Local-first Agent Development Environment (ADE) for investment research (MIT). AI agents research global markets and continuously accumulate cited entities, supply-chain relationships, and reported figures in a local Rust/SQLite graph (`World`) and Markdown wiki (`Lens`) with deterministic 0-LLM exact-decimal checks. Agents can also build local Python/JS collectors (`My code`), custom chart indicators (`Chart Script`), and scheduled local briefs (`Automations`) using your existing AI provider (OpenAI Codex, Claude, Gemini, Grok, OpenCode) and custom MCP servers — with no Loupist account and zero telemetry.
+
+### Links
+- [GitHub](https://github.com/loupistai/loupist)
+- [Website](https://loupist.com)
+- [Docs](https://loupist.com/docs)
+
 ## [L2MAC](https://github.com/samholt/l2mac)
 Agent framework able to produce large complex codebases and entire books
 
