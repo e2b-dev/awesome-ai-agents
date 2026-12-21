@@ -2414,6 +2414,28 @@ Productivity, Research
 
 </details>
 
+## [SkyPilot](https://github.com/omarourrami0-droid/skypilot-android)
+Open-source, 100% on-device Android voice & vision AI phone pilot (Gemini Live, OpenAI Realtime, Claude, OpenRouter, local Ollama)
+
+<details>
+
+![image](https://omarourrami0-droid.github.io/skypilot-android/og-image.png)
+
+### Category
+Mobile, Voice, General Purpose
+
+### Description
+- Native Android 11–15+ AI phone pilot with zero PC tethering, zero cloud relay servers, and zero telemetry (MIT licensed).
+- Supports Google Gemini Live, OpenAI Realtime WebSocket, Anthropic Claude Vision, OpenRouter, and 100% local Ollama / LM Studio / vLLM over LAN.
+- 39 native OS tools + 0ms local instant commands via AccessibilityService (with optional Shizuku sub-25ms input mode).
+- Code-enforced security: indirect prompt-injection taint tracking, homoglyph-hardened risky-button floor, multi-window banking/2FA Privacy Shield, StrongBox TEE Keystore, Root-CA TLS pinning, and hardware-backed CryptoObject biometrics.
+
+### Links
+- [GitHub](https://github.com/omarourrami0-droid/skypilot-android)
+- [Website](https://omarourrami0-droid.github.io/skypilot-android/)
+
+</details>
+
 ## [Smol developer](https://github.com/smol-ai/developer)
 Your own junior AI developer, deployed via E2B UI
 
