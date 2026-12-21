@@ -2395,6 +2395,16 @@ Coding
 
 </details>
 
+## [Riwaq](https://github.com/Nabilkarem911/riwaq-agent)
+### Category
+Personal assistant / autonomous agent with human governance
+### Description
+Riwaq is a continuously living experimental agent with long-term semantic memory, a companion agent, dreams, a research lab, and an opportunity radar that verifies official sources, deadlines, and eligibility before drafting. It never submits, publishes, contacts people, or spends on its own: the owner approves and holds the key, enforced with Terminal 3 scoped delegation (own DID, one read-only function, no egress).
+### Links
+- [Repo](https://github.com/Nabilkarem911/riwaq-agent)
+- [Public world](https://muse.ai/s/lm-riwq-xhe70xkqxqnxoxdv/sCAwkaiJkI8djVKb7iOmgGs3eLJ7M3GCvQuDX9fjPuc)
+- [Write-up](https://dev.to/nabil_karem_6426b06b03f15/my-ai-agent-discovered-a-grant-verified-it-and-asked-me-before-applying-50m9)
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
