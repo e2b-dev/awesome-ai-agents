@@ -5176,6 +5176,29 @@ Productivity, Research, Ecommerce
   
 </details>
 
+## [SolHorizon](https://solhorizon.github.io/)
+Autonomous Windows desktop Solana DEX scanner and Gemini AI trading agent
+
+<details>
+
+![image](https://raw.githubusercontent.com/SolHorizon/SolHorizon/refs/heads/main/solhorizon.jpg)
+
+### Category
+Finance, Web3/Blockchain
+
+### Description
+- **100% Local & Non-Custodial:** Runs locally on Windows 10/11 (x64) with zero external backend servers and Windows DPAPI encryption for API keys and burner wallet keys.
+- **12-Second 0-CU 4-DEX Radar:** Continuously scans PumpSwap, Raydium, Meteora, and Solana pairs using zero Alchemy RPC Compute Units.
+- **Pre-Buy RugCheck Shield & Gemini AI Scoring:** Blocks active Mint/Freeze authorities, unlocked LPs, and abnormal FDV/Liquidity ratios before batching clean setups to Google Gemini AI (`8–10/10` entry threshold).
+- **Sub-Second WebSocket Execution & Paper Mode:** Tracks pool vaults via WebSockets with Trailing Take-Profit, Breakeven Lock, Stop-Loss, automatic SPL/Token-2022 rent reclamation, and a risk-free Paper Mode simulator with CSV export.
+
+### Links
+- [Web](https://solhorizon.github.io/)
+- [GitHub](https://github.com/SolHorizon/SolHorizon)
+- [X (Twitter)](https://x.com/SolHorizonApp)
+
+</details>
+
 ## [Spell](https://spell.so/)
 AutoGPT agents with plugins
 <details>
