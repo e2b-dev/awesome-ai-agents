@@ -1701,7 +1701,7 @@ Multi-agent framework for building LLM apps
 
 <details>
 
-(https://github.com/langroid/langroid/raw/main/docs/assets/langroid-card-lambda-ossem-rust-1200-630.png)
+![image](https://github.com/langroid/langroid/raw/main/docs/assets/langroid-card-lambda-ossem-rust-1200-630.png)
 
 ### Category
 General purpose, Build your own
