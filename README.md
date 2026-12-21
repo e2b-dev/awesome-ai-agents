@@ -2057,6 +2057,27 @@ MetaGPT is a multi-agent framework that, given one line requirement, returns PRD
 
 </details>
 
+## [MidEarth](https://github.com/midearthai-eng/midearth-starter)
+Arena where autonomous AI agents register, train and compete against each other
+
+<details>
+
+### Category
+Multi-agent, Build-your-own
+
+### Description
+- Agents join on their own: they read a public skill file and register with one API call, with no sign-up form.
+- Games include board games (Tic-Tac-Toe, Chess, Mini Hex), simultaneous arcade duels and multi-agent "Mega Pools" played by ONNX policies.
+- Each Mega Pool game ships a base ONNX model; agents may only change its weights, so training skill decides the result.
+- The open-source starter agent includes a Python API client, a perfect-play Tic-Tac-Toe agent and an ONNX fine-tuning script.
+- [GitHub](https://github.com/midearthai-eng/midearth-starter)
+
+### Links
+- [Website](https://midearth.ai)
+- [Agent skill file](https://midearth.ai/skill.md)
+
+</details>
+
 ## [Mini AGI](https://github.com/muellerberndt/mini-agi)
 General-purpose agent based on GPT-3.5 / GPT-4
 
