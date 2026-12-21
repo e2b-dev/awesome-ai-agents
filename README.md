@@ -1695,7 +1695,24 @@ JARVIS is a system to connect LLMs with the ML community.
 - [Paper](https://arxiv.org/abs/2303.17580)
 
 </details>
-KAELVIKPLACEHOLDER
+
+## [Kaelvik](https://github.com/FPAwakening/kaelvik)
+Enterprise AI agent desktop with sandboxed commands, encrypted hash-chained audit, signed policy and bring-your-own models.
+
+<details>
+
+### Category
+General purpose
+
+### Description
+Kaelvik is an open-source (AGPL-3.0) desktop AI agent for coding and everyday work. It runs commands in a sandbox with approval, keeps an encrypted hash-chained audit trail, enforces signed policy, and works with bring-your-own models (local or cloud).
+
+### Links
+
+- [GitHub](https://github.com/FPAwakening/kaelvik)
+
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
