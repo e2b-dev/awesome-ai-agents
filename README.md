@@ -4014,7 +4014,7 @@ Coding
 
 </details>
 
-## [Fine](https://www.fine.dev/)
+## [FetchX](https://fetchx.ai)Web scraping API and web unblocker for AI agents<details>### CategoryData, Web scraping### Description- FetchX is a web scraping API and web unblocker. Send a URL to POST /v1/fetch and get the body, markdown, text, links, metadata, JSON shaped by your own JSON Schema, or a screenshot.- With only a URL, FetchX starts with plain HTTP, moves to datacenter or residential proxies, and uses a real browser when a site needs it.- There is also a hosted MCP server for AI agents: https://fetchx.ai/docs/mcp### Links- [Docs](https://fetchx.ai/docs/fetch)- [MCP server](https://fetchx.ai/docs/mcp)- [AI agents use case](https://fetchx.ai/use-cases/ai-agents)</details>## [Fine](https://www.fine.dev/)
 Build Software with AI Agents
 
 <details>
