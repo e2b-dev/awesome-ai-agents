@@ -3189,6 +3189,30 @@ Productivity, Multi-agent, Coding
 
 </details>
 
+## [Apollo (ApolloX AI)](https://apollox.app/en)
+Local-first multi-model AI desktop workspace, personalized assistant, and coding agent platform
+
+<details>
+
+![image](https://apollox.app/brand/og-cover.png)
+
+### Category
+General purpose, Coding, Productivity
+
+### Description
+- Local-first desktop AI workspace for Windows and Linux combining a personalized AI assistant with local persistent memory (`@apollox/soul`) and multi-agent coding workflows (Git worktree isolation, Plan/Build modes, side-by-side diff review)
+- Unified access to 13 official platform model groups (GPT-6.3 Astra, Gemini 4 Neon, DeepSeek V4 Pro / Flash, GPT-Live 1.1, Veo 3.1) plus zero-markup 10-provider Cloud BYOK (including Anthropic Claude, OpenAI, Gemini/Vertex AI, Kimi, GLM)
+- 51-item plugin/skill marketplace and Remote OAuth 2.1 MCP client with cross-device token reuse and per-tool read/write controls
+- Enterprise seat governance and zero-training encrypted conversation compliance audit
+
+### Links
+- [Web](https://apollox.app/en)
+- [Download](https://apollox.app/en/download)
+- [Docs](https://apollox.app/en/docs)
+- [GitHub](https://github.com/apollox-app)
+
+</details>
+
 ## [Artisian AI](https://github.com/Artisan-AI)
 Agents for sales, e-mails, book keeping & more
 
