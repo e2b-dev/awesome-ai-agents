@@ -1255,6 +1255,37 @@ Welcome to the AI Driven Software Development Automation Solution, abbreviated a
 
 </details>
 
+## [Dost Agent](https://github.com/Kunal650/dost-agent)
+Free Hinglish personal AI agent with 500 skills that runs locally on Ollama
+<details>
+
+<br>
+<img src="https://raw.githubusercontent.com/Kunal650/dost-agent/main/docs/social-preview.png" width="400" align="center">
+<br>
+
+### Category
+Personal assistant, Local-first, Open source
+
+### Description
+Dost Agent is a free, open-source personal AI agent for Hinglish (Hindi + English) speakers.
+It runs an open model on your own computer via Ollama — no subscription and no API bill —
+with optional free-tier cloud fallback using your own keys. On every message it auto-matches
+the best of 500 built-in skills (25 categories: writing, video, freelance, coding, money,
+research and more) and loads that skill's steps and safety rules.
+
+It remembers things in plain Markdown files (`MEMORY.md` / `SOUL.md`), reads and writes files
+only inside its own workspace sandbox, and includes free web search (no API key), voice in the
+web chat, notes, reminders, todo, daily journal, chat history, backup export/import, a Hindi
+Devanagari/Roman helper and a calculator. The core is Python standard library only — nothing
+to `pip install` — with a CLI and a tiny local web chat.
+
+### Links
+- [GitHub](https://github.com/Kunal650/dost-agent)
+- [Website](https://kunal650.github.io/dost-agent/)
+- [Release v0.5.0](https://github.com/Kunal650/dost-agent/releases/tag/v0.5.0)
+
+</details>
+
 ## [dotagent](https://github.com/dot-agent/dotagent)
 Deploy agents on cloud, PCs, or mobile devices
 
