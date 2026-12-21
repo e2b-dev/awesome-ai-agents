@@ -1673,6 +1673,16 @@ the design of agents, chains, tools, retrieval functions, and collaborative work
 </details>
 
 
+## [Image to Excel](https://imagetoexcel.io/)
+### Category
+Productivity, Document & Table OCR
+### Description
+Layout-aware AI OCR web agent and companion MCP workflow that extracts structured Excel (`.xlsx`) and CSV tables from screenshots, receipts, invoices, and multi-page scanned PDFs without column drift.
+### Links
+- [Website](https://imagetoexcel.io/)
+- [Online OCR](https://imagetoexcel.io/online-ocr)
+- [GitHub MCP Companion](https://github.com/wumuzi918-del/ocr-table-audit-mcp)
+
 ## [JARVIS](https://github.com/microsoft/JARVIS)
 System that connects LLMs with the ML community
 
