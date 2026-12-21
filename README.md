@@ -2183,6 +2183,41 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [Opair](https://www.opairdev.org/)
+The coding harness that eschews autonomy
+
+<details>
+
+![Image](https://www.opairdev.org/screenshot.png)
+
+### Category
+Coding
+
+### Description
+- Coding harness that works more like pair programming and less like code review.
+- Deliberately omits many of the affordances made by other harnesses:
+    - No auto mode.
+    - No tool that grants shell access.
+    - No skills.
+    - All MCP connections are strictly read-only.
+- Instead, Opair supports fine-grained tools dependent on the capabilities of the host system: `make`, `cargo`, `go`, `eslint`, etc.
+- Each tool is nailed down with allow/deny lists of permitted arguments to restrict what they can do on the host machine.
+- Runs in 3 modes: driver, navigator and rubber duck.
+    - In driver mode, Opair is similar to other coding harnesses but with less autonomy for the agent.
+    - In navigator mode, the agent has no access to writable tools. Instead it provides advice as you make changes in your regular editor.
+    - In duck mode, it just sits there, only speaking when spoken to.
+- All tools, prompts and permissions are just text files on disk, hot-reloaded when you make changes.
+
+### Links
+- [Homepage](https://www.opairdev.org/)
+- [Philosophy](https://www.opairdev.org/philosophy)
+- [Privacy](https://www.opairdev.org/privacy)
+- [Source code](https://gitlab.com/philbooth/opair)
+- License: [AGPL](https://www.gnu.org/licenses/agpl-3.0.html)
+- Author: [Phil Booth](https://philbooth.me/)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
