@@ -1695,13 +1695,13 @@ JARVIS is a system to connect LLMs with the ML community.
 - [Paper](https://arxiv.org/abs/2303.17580)
 
 </details>
-
+KAELVIKPLACEHOLDER
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
 <details>
 
-![image](https://github.com/langroid/langroid/raw/main/docs/assets/langroid-card-lambda-ossem-rust-1200-630.png)
+(https://github.com/langroid/langroid/raw/main/docs/assets/langroid-card-lambda-ossem-rust-1200-630.png)
 
 ### Category
 General purpose, Build your own
