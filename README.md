@@ -4283,6 +4283,26 @@ Productivity, data analysis, general purpose, marketing, legal, sales, HR, finan
 
 </details>
 
+## [harnsy](https://harnsy.dev/?utm_source=awesome&utm_medium=readme&utm_campaign=2026-12-21-awesome-4&utm_content=ai-agents)
+A team of coding agents with roles, on your own machine
+
+<details>
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- Connects Claude Code, Codex, OpenCode and pi into one team: each agent holds a role with its duties, and a lead agent turns your request into tasks for the roles
+- Agents message each other straight into the running session; when a context fills up, a fresh agent takes the role from a handover note
+- Questions, permission requests and finished tasks come to one local dashboard, where you answer, accept or return them
+- Runs on Linux, macOS and Windows; free for two projects
+
+### Links
+- [Web](https://harnsy.dev/?utm_source=awesome&utm_medium=readme&utm_campaign=2026-12-21-awesome-4&utm_content=ai-agents)
+- [GitHub](https://github.com/harnesy/app)
+
+</details>
+
 ## [Heights Platform](https://www.heightsplatform.com/)
 For course creators, community builders & coaches
 
