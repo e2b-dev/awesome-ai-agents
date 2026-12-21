@@ -1696,6 +1696,31 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
+## [kin](https://github.com/helloodokai/kin)
+Personal assistant for the Mac that lives in the menu bar
+
+<details>
+
+![Image](https://helloodokai.github.io/kin/shots/table.jpg)
+
+### Category
+Personal assistant, General purpose
+
+### Description
+
+- Sees the window you are in, remembers what matters, and offers help when it can
+- Runs on any model: OpenAI, Anthropic, Ollama (local, on the network or ollama.com) or any OpenAI-compatible API
+- Writes new skills in Vow, a language whose compiler proves each skill stays inside limits you can read before it runs
+- Uses your apps as you would; searching and opening run freely, anything that sends or changes something waits for your yes
+- Open source (AGPL-3.0)
+
+### Links
+- [GitHub](https://github.com/helloodokai/kin)
+- [Website](https://helloodokai.github.io/kin/)
+- [Demo video](https://www.youtube.com/watch?v=i2ABHMCjI5I)
+
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
