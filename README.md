@@ -2359,6 +2359,28 @@ Productivity, General purpose
 </details>
 
 
+## [REAL (rea-life)](https://github.com/chatjesus/rea-life)
+Local-first deterministic physics, optics, and acoustics MCP server & CLI for AI agents.
+<details>
+
+![image](https://raw.githubusercontent.com/chatjesus/rea-life/main/docs/assets/social_preview_1280x640.png)
+
+### Category
+Tools, Science, Local-First MCP
+
+### Description
+- Gives Claude Code, Codex, Cursor, and local AI agents 15 deterministic physics, optics, and acoustics solvers (pure Python 3 stdlib + FFmpeg pipes, zero external API keys, ~224 ms mean CPU latency).
+- Progressive hot-cold MCP tool discovery cuts live stdio `tools/list` JSON wire bytes by 74.7% (24,040 B -> 6,088 B), loading solvers on demand via `notifications/tools/list_changed`.
+- Explicit `insufficient_signal` failure states and 16/16 cross-directory SHA-256 evidence provenance (`ev_<sha256>`).
+- Includes a zero-install interactive browser mic lab for testing the 3-sound -> 4th bounce prediction experiment (1.5 ms error).
+
+### Links
+- [GitHub](https://github.com/chatjesus/rea-life)
+- [Live Browser Lab](https://chatjesus.github.io/rea-life/)
+- [Hugging Face Space](https://huggingface.co/spaces/chatjesus/rea-life)
+
+</details>
+
 ## [React Agent](https://reactagent.io/)
 Open-source React.js Autonomous LLM Agent
 <details>
