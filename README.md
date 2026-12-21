@@ -946,6 +946,21 @@ Science, Chemistry
 
 </details>
 
+## [Chute](https://github.com/RJ-14/chute)
+Cross-platform (Windows, macOS, Linux) open-source desktop computer-use assistant with OS accessibility fast-path, free-model failover, local Ollama, and an Actor-Verifier steering loop.
+
+<details>
+
+### Category
+General purpose, Computer use, Desktop assistant
+
+### Description
+- **3 Speed Modes**: Switch live between Hybrid (OS Accessibility Tree + adaptive vision), Live Stream, and zero-video Fast-Path for local models.
+- **Free-Model Failover + Ollama**: Automatically cascades across free cloud tiers (Gemini, Groq, GitHub Models, OpenRouter) and local Ollama models (with built-in model downloader).
+- **Actor-Verifier Steering**: A separate verifier model checks the updated screen when the primary model claims completion and steers it until the goal is achieved.
+- **Links**: [GitHub](https://github.com/RJ-14/chute) | [Website](https://chute.omnisyncfi.nl)
+
+</details>
 ## [Clippy](https://github.com/ennucore/clippy/)
 Agent that can plan, write, debug, and test code
 
