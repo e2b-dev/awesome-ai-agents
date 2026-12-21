@@ -1430,6 +1430,26 @@ Coding
 
 </details>
 
+## [Glidepath](https://github.com/Treamz/glidepath)
+Native macOS agent that drives your computer through a language model
+
+<details>
+
+### Category
+Computer use, Desktop automation
+
+### Description
+
+- **Drives real apps**: opens them, types, clicks, reads the screen and finishes whole workflows, the way a person would.
+- **Native Swift**: runs on the Mac itself, no browser sandbox, no Electron.
+- **No account, no cloud**: MIT, bring your own model access, everything stays on the machine.
+
+### Links
+- [Website](https://treamz.me/blog/glidepath-computer-use-agent)
+- [GitHub](https://github.com/Treamz/glidepath)
+
+</details>
+
 ## [Godmode](https://godmode.space/)
 Inspired by AutoGPT and BabyAGI, with nice UI
 
