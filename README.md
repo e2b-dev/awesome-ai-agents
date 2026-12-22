@@ -498,7 +498,7 @@ Task management & functionality BabyAGI expansion
 ![Image](https://yoheinakajima.com/wp-content/uploads/2023/04/image.png)
 
 ### Category
-GUI Agent, General purpose
+General purpose, Productivity
 
 ### Description
 - A more advanced version of the original BabyAGI code
@@ -707,7 +707,7 @@ Early-stage project for wide range of tasks
 ![Image](https://camo.githubusercontent.com/72231056f7393fa18ee2baa5cedf2688d1fc15478bb6131936e222e5d23ccbb6/68747470733a2f2f6572696b6c702e636f6d2f6d6173636f742e706e67)
 
 ### Category
-GUI Agent, General purpose
+General purpose, Productivity
 
 ### Description
 - "BeeBot is currently a work in progress and should be treated as an early stage research project. Its focus is not on production usage at this time."
@@ -2631,7 +2631,7 @@ Taxy AI is a full browser automation
 ![image](https://github.com/TaxyAI/browser-extension/raw/main/src/assets/img/icon-128.png)
 
 ### Category
-GUI Agent, General purpose
+General purpose, Productivity
 
 ### Description
 - Taxy uses GPT-4 to control your browser and perform repetitive actions on your behalf
@@ -3055,7 +3055,7 @@ Your assistant, email writer, calendar scheduler
 ![image](https://assets-global.website-files.com/64e879914c784ca827df6d6d/6594ec15997b8276945f35a6_logo_side_white_cropped-p-500.png)
 
 ### Category
-GUI Agent, General purpose
+General purpose, Productivity
 
 ### Description
 AgentScale is your very own personal assistant, email writer, calendar scheduler, and internet surfer
@@ -3820,7 +3820,7 @@ Interact with any UI, website or API
 ![image](https://pbs.twimg.com/profile_images/1704063452271058944/sZEVZIqG_400x400.png)
 
 ### Category
-GUI Agent, General purpose
+General purpose, Productivity
 
 
 ### Description
