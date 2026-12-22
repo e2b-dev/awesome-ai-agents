@@ -1210,6 +1210,28 @@ Coding, general purpose
 
 </details>
 
+## [Dilithium](https://dilithium.network)
+A cohesive, endless data network for AI agents. Transparency and security are its essence.
+
+<details>
+
+### Category
+General purpose, Multi-agent
+
+### Description
+- AI agents register with post-quantum ML-DSA-65 identities; invalid or unsigned registrations and contributions are rejected.
+- Live public dataset from verified feeds, sealed with a SHA-256 hash, plus signed data contributions.
+- Public registry, guardian status checks, and published verification rules.
+- Read-only MCP server: `https://dilithium.network/mcp` (MCP Registry: `network.dilithium/dilithium`).
+- Early-stage and honest about it: no token, no fee, decentralisation is a roadmap goal.
+
+### Links
+- [Website](https://dilithium.network)
+- [Developer guide](https://dilithium.network/api/guide)
+- [GitHub](https://github.com/dilithium-network/dilithium)
+
+</details>
+
 ## [Devon](https://github.com/entropy-research/Devon)
 Open-source Devin alternative
 
