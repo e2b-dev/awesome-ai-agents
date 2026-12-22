@@ -2183,6 +2183,25 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [Notchi](https://github.com/cyrus-cai/notchi)
+Personal AI for Mac
+<details>
+
+### Category
+General purpose
+
+### Description
+- Local-first personal AI assistant that lives in the Mac notch/menu bar, with one continuing conversation and memory
+- Connect 50+ apps via MCP; use managed models or bring your own key (BYOK)
+- Chats stay on your Mac and no account is required - but model inference is not offline: requests go to the managed or BYOK model provider
+- MIT-licensed, for macOS 14+
+
+### Links
+- [GitHub](https://github.com/cyrus-cai/notchi)
+- [Website](https://notch.website)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
