@@ -3529,6 +3529,27 @@ Personal assistant, Business intelligence, Productivity, Data analysis
 
 </details>
 
+## [Cue by Sophon](https://heycue.io/)
+Signed desktop voice dictation, consent-first meeting notes, and reviewable AI agent for macOS & Windows (Sophon LLC, unrelated to manus.im)
+
+<details>
+
+### Category
+Productivity, Personal assistant
+
+### Description
+- Push-to-talk voice dictation in supported desktop apps with hybrid on-device Gemma 4 text polishing (featured in Google DeepMind Gemmaverse).
+- Consent-first, bot-free local meeting notes (explicit participant notice and consent required) and reviewable screen-context tasks.
+- Signed macOS 13+ (Apple-notarized) and Windows 10/11 (EV-signed) desktop releases by Sophon LLC; freemium with transparent pricing.
+
+### Links
+- [Web](https://heycue.io/)
+- [Security & Code Signing](https://heycue.io/security)
+- [Pricing](https://heycue.io/pricing)
+- [Google DeepMind Gemmaverse Case Study](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)
+
+</details>
+
 ## [ChatHelp](https://chathelp.ai/)
 AI-powered Business, Work, Study Assistant
 
