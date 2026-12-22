@@ -4730,6 +4730,24 @@ Productivity, Coding, Workflow automation
 
 </details>
 
+## [Manina AI](https://manina.ai/cli)
+An agent for tasks on a real iPhone or Android phone
+
+<details>
+
+### Category
+Mobile, Workflow automation
+
+### Description
+- Manina takes a task in plain language, reads the phone screen and chooses the next tap, swipe or text entry.
+- A Mac or Windows PC connects to an iPhone over Bluetooth and AirPlay or to Android over ADB. The CLI is source-available under BUSL-1.1. Hosted agent runs are billed per step.
+
+### Links
+- [CLI documentation](https://manina.ai/docs/manina-cli)
+- [GitHub](https://github.com/Manina-AI/manina)
+
+</details>
+
 ## [Minion AI](https://minion.ai/)
 By creator of GitHub Copilot, in waitlist stage
 <details>
