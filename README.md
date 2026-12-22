@@ -4604,6 +4604,29 @@ Productivity
 </details>
 
 
+## [LaunchMyStore](https://launchmystore.io/ai)
+Ecommerce platform with Nova, an AI agent that sets up and runs an online store from chat
+
+<details>
+
+![image](https://launchmystore.io/images/logos/logo2.png)
+
+### Category
+Productivity, Sales
+
+### Description
+- LaunchMyStore is a hosted ecommerce platform and online store builder; Nova is the AI agent built into its admin
+- Nova sets up and runs the store from chat, and can write or rewrite product descriptions for a whole catalog in one tone
+- A remote MCP server (`https://api.launchmystore.io/mcp`) lets Claude, ChatGPT, Cursor and other MCP clients work on the same store: products, orders, customers, themes and analytics
+- 7-day free trial, then paid plans; each plan includes monthly Nova credits
+
+### Links
+- [Web](https://launchmystore.io/ai)
+- [MCP docs](https://docs.launchmystore.io/mcp/overview)
+
+</details>
+
+
 ## [Lindy](https://www.lindy.ai/)
 AI assistant that can help with daily tasks
 
