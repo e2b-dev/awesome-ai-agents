@@ -2697,6 +2697,30 @@ Multi-agent, GUI Agent
 
 </details>
 
+## [Updraft](https://github.com/supunsandeepa97/updraft)
+Windows tray agent that does typed or spoken tasks in your desktop apps
+
+
+<details>
+
+![Image](https://updraft.sandeepagroup.us.ci/media/updraft-demo-poster.png)
+
+### Category
+GUI Agent, General purpose
+
+### Description
+
+- Press Ctrl+Space to type a task or Ctrl+Shift+Space to say it; it clicks, types and scrolls in the apps already on screen
+- Runs on the user's own Google Gemini API key, with no server of its own
+- Dry-run mode (shows what it would do), guide mode (you click), confirmation before anything is sent, deleted, paid or overwritten; Esc twice stops it
+- Single portable exe for Windows 10/11, written in Rust, MIT licensed, built on the open-source Freefall project
+
+### Links
+- [GitHub](https://github.com/supunsandeepa97/updraft)
+- [Website](https://updraft.sandeepagroup.us.ci)
+
+</details>
+
 ## [Vanna.AI](https://vanna.ai/)
 Python-based AI SQL agent trained on your schema
 
