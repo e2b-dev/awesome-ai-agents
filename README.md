@@ -5176,6 +5176,28 @@ Productivity, Research, Ecommerce
   
 </details>
 
+## [SleuthXBT](https://sleuthxbt.com)
+AI research assistant for onchain data, in chat or as an MCP server for other agents
+<details>
+
+![image](https://sleuthxbt.com/apple-icon.png)
+
+### Category
+Research, Finance, Crypto
+
+### Description
+- Answers plain-English questions about tokens, wallets and traders with live, structured onchain data from its own nodes and indexers
+- Token safety checks (honeypots, taxes, mint powers, holder concentration), wallet funding trails, Hyperliquid positions and liquidation risk, and perp funding rates across exchanges
+- Covers Ethereum, Solana, Base, Arbitrum, BNB Chain and Hyperliquid; every answer carries an `as_of` timestamp
+- Works in web chat, through a REST API, or as a remote MCP server for Claude, Cursor and other agents
+
+### Links
+- [Web](https://sleuthxbt.com)
+- [Docs](https://sleuthxbt.com/docs)
+- [X (Twitter)](https://x.com/SleuthXBTcom)
+
+</details>
+
 ## [Spell](https://spell.so/)
 AutoGPT agents with plugins
 <details>
