@@ -1385,6 +1385,28 @@ Build-your-own (agent-builing frameworks and platforms)
 </details>
 
 
+## [FreeJump](https://github.com/niko0xdev/freejump)
+Open-source Skydive alternative for macOS — lightweight floating pill, autonomous Fast GUI, voice input & 25 safe MCP Mac-control tools.
+
+<details>
+
+![FreeJump](https://raw.githubusercontent.com/niko0xdev/freejump/main/docs/assets/social-preview.png)
+
+### Category
+Personal assistant, Computer use, Multi-agent
+
+### Description
+- **Autonomous Fast GUI & local CLIs**: Run FreeJump's pure-Swift direct engine or drive `claude`, `codex`, `opencode`, `gemini`, and `pi` using your existing logins and local models (Ollama/LM Studio).
+- **25 guarded MCP tools**: Shortcuts, 12 vetted AppleScript templates, Safari/Chromium loopback CDP, scoped Accessibility, native GUI, shared SQLite memory, and opt-in external MCP server mode.
+- **Safety first**: `FreeJumpMCP` holds no Accessibility permission, password managers/auth agents are blocked, on-device Vision OCR scrubs sensitive data before screenshots leave the Mac, and irreversible actions show a 3-second confirmation countdown.
+- **Tiny native macOS app**: Pure Swift/SwiftUI/AppKit (~7 MB notarized DMGs, ~0.7% idle CPU), zero telemetry, Apache-2.0.
+
+### Links
+- [GitHub](https://github.com/niko0xdev/freejump)
+- [Releases](https://github.com/niko0xdev/freejump/releases/latest)
+- [Eval Baseline](https://github.com/niko0xdev/freejump/blob/main/docs/eval/baseline-v0.7.15.md)
+</details>
+
 ## [Friday](https://github.com/amirrezasalimi/friday/)
 AI developer assistant for Node.js
 
