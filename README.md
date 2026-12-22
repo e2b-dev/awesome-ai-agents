@@ -2950,6 +2950,27 @@ General purpose
 
 # Closed-source projects and companies
 
+## [CRM for Agents](https://crmforagents.ai/)
+AI-native CRM built for AI agents and B2B teams.
+
+<details>
+
+### Category
+CRM, Sales, RevOps, B2B
+
+### Description
+
+- **Per-agent permissions**: Give each AI agent its own key and scoped permissions for companies, contacts, deals, and tasks.
+- **Human-in-the-loop approvals**: Risky changes such as closing a deal or archiving a contact pause for human review with a field-by-field diff.
+- **Activity log and undo**: Full audit trail of who changed what and why, with rollback support.
+- **MCP server & REST API**: Connects to Claude and other MCP clients or any HTTP workflow.
+
+### Links
+
+- [Website](https://crmforagents.ai/)
+
+</details>
+
 ## [Ability AI](https://ability.ai/)
 Secure, People-Centric Autonomous AI Agents
 
