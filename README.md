@@ -4847,6 +4847,27 @@ Technical challenges of building AI products, Business/marketing challenges of b
 </details>
 
 
+## [Operate](https://operatex.dev/)
+Self-hosted AI agents that investigate production systems
+<details>
+
+### Category
+Debugging, Monitoring, Supports open-source models
+
+### Description
+- Enterprise AI platform for production systems; its agents run inside your own network
+- Watches production for performance, reliability, correctness, security, compliance and cost problems
+- Investigates with your code, logs and data, shows the evidence, and proposes fixes your team approves
+- Bring your own model: Anthropic, OpenAI or Gemini keys, or a self-hosted model (Ollama, vLLM)
+- Builds a knowledge library so each investigation makes the next one faster; ask it in Slack or Microsoft Teams
+- Commercial, no per-seat fees, 14-day free trial
+
+### Links
+- [Website](https://operatex.dev/)
+- [Self-hosted AI agents explained](https://operatex.dev/self-hosted-ai-agent)
+</details>
+
+
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
