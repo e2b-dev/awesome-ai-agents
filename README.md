@@ -498,7 +498,7 @@ Task management & functionality BabyAGI expansion
 ![Image](https://yoheinakajima.com/wp-content/uploads/2023/04/image.png)
 
 ### Category
-General purpose, Productivity
+GUI Agent, General purpose
 
 ### Description
 - A more advanced version of the original BabyAGI code
@@ -707,7 +707,7 @@ Early-stage project for wide range of tasks
 ![Image](https://camo.githubusercontent.com/72231056f7393fa18ee2baa5cedf2688d1fc15478bb6131936e222e5d23ccbb6/68747470733a2f2f6572696b6c702e636f6d2f6d6173636f742e706e67)
 
 ### Category
-General purpose, Productivity
+GUI Agent, General purpose
 
 ### Description
 - "BeeBot is currently a work in progress and should be treated as an early stage research project. Its focus is not on production usage at this time."
@@ -2631,7 +2631,7 @@ Taxy AI is a full browser automation
 ![image](https://github.com/TaxyAI/browser-extension/raw/main/src/assets/img/icon-128.png)
 
 ### Category
-General purpose, Productivity
+GUI Agent, General purpose
 
 ### Description
 - Taxy uses GPT-4 to control your browser and perform repetitive actions on your behalf
@@ -2694,6 +2694,30 @@ Multi-agent, GUI Agent
 - [GitHub](https://github.com/microsoft/UFO)
 - [Web]()
 - [Paper](https://arxiv.org/abs/2402.07939)
+
+</details>
+
+## [Updraft](https://github.com/supunsandeepa97/updraft)
+Windows tray agent that does typed or spoken tasks in your desktop apps
+
+
+<details>
+
+![Image](https://updraft.sandeepagroup.us.ci/media/updraft-demo-poster.png)
+
+### Category
+GUI Agent, General purpose
+
+### Description
+
+- Press Ctrl+Space to type a task or Ctrl+Shift+Space to say it; it clicks, types and scrolls in the apps already on screen
+- Runs on the user's own Google Gemini API key, with no server of its own
+- Dry-run mode (shows what it would do), guide mode (you click), confirmation before anything is sent, deleted, paid or overwritten; Esc twice stops it
+- Single portable exe for Windows 10/11, written in Rust, MIT licensed, built on the open-source Freefall project
+
+### Links
+- [GitHub](https://github.com/supunsandeepa97/updraft)
+- [Website](https://updraft.sandeepagroup.us.ci)
 
 </details>
 
@@ -3031,7 +3055,7 @@ Your assistant, email writer, calendar scheduler
 ![image](https://assets-global.website-files.com/64e879914c784ca827df6d6d/6594ec15997b8276945f35a6_logo_side_white_cropped-p-500.png)
 
 ### Category
-General purpose, Productivity
+GUI Agent, General purpose
 
 ### Description
 AgentScale is your very own personal assistant, email writer, calendar scheduler, and internet surfer
@@ -3796,7 +3820,7 @@ Interact with any UI, website or API
 ![image](https://pbs.twimg.com/profile_images/1704063452271058944/sZEVZIqG_400x400.png)
 
 ### Category
-General purpose, Productivity
+GUI Agent, General purpose
 
 
 ### Description
