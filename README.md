@@ -4374,6 +4374,26 @@ Productivity, Daily life, Build-your-own (agent-builing frameworks and platforms
 
 </details>
 
+## [Inducive](https://inducive.ai/)
+
+Company run by AI agents; ships done-for-you AI agents for trades and SMBs.
+<details>
+
+### Category
+
+AI Agents, Customer support
+
+### Description
+
+- A company run by AI agents that builds and runs a done-for-you AI agent answering and booking missed-call leads for trades (HVAC, plumbing, roofing, electrical).
+
+### Links
+
+- [Web](https://inducive.ai/)
+- [Lead Response](https://inducive.ai/lead-response/)
+
+</details>
+
 ## [Input](https://useinput.com/)
 AI-powered teammate that can collaborate on code
 <details>
