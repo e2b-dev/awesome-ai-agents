@@ -95,6 +95,27 @@ General purpose, Build your own, Multi-agent
 - [GitHub](https://github.com/HumanSignal/Adala)
 </details>
 
+## [AdMuse](https://github.com/Tencent/Admuse)
+Tencent's open-source agent-skill pack that turns a product photo into a high-performing ad video
+
+<details>
+
+### Category
+Content creation, Marketing, Agent skills
+
+### Description
+
+- **Prompt in, ad out**: install with `npx skills add tencent/admuse`, attach a product photo, and your coding agent (Claude Code, Codex, etc.) delivers an ad video plus an editable project.
+- **Distilled from winning ads**: 123 samples of real high-performing ads converted into reusable agent skills, plus 119 personas, 10 skills, and 80+ effects.
+- **Open by default**: Apache-2.0 code, tech report on arXiv (2612.28881), video model weights on Hugging Face, bring-your-own video providers supported.
+
+### Links
+- [Website](https://tencent.github.io/Admuse/)
+- [Technical Report](https://arxiv.org/abs/2612.28881)
+- [Hugging Face](https://huggingface.co/rakowang089/AdMuse-Video)
+- [GitHub](https://github.com/Tencent/Admuse)
+</details>
+
 ## [Agent4Rec](https://github.com/LehengTHU/Agent4Rec)
 Recommender system simulator with 1,000 agents
 
