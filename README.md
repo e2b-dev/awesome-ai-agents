@@ -3482,6 +3482,27 @@ Coding
 </details>
 
 
+## [BrowserPilot](https://github.com/answertsundere/browserpilot)
+Local-first Chrome side panel AI copilot that compiles runs into 0-token skills
+
+<details>
+
+![BrowserPilot](https://raw.githubusercontent.com/answertsundere/browserpilot/main/docs/screenshots/01-hero-takeover.png)
+
+### Category
+Browser automation, AI agents, Productivity, Local-first, Open-source
+
+### Description
+- Runs inside your own Chrome side panel on top of your existing signed-in browser sessions, without requiring separate cloud browser infrastructure.
+- Trace-to-Skill compiles a completed task into a deterministic workflow that replays with 0 LLM tokens; combines human-like DOM input, native CDP input, and passive webRequest-based API replay.
+- Includes anti-ban Stealth mode, a hard-risk cooldown lock that stops and hands control back to a human instead of bypassing verification challenges, spreadsheet export, and 24/7 scheduled monitors, with a zero-dependency Python backend and one-click Windows executable.
+
+### Links
+- [Web](https://github.com/answertsundere/browserpilot)
+- [Release](https://github.com/answertsundere/browserpilot/releases/tag/v0.31.0)
+
+</details>
+
 ## [Butternut AI](https://butternut.ai/)
 Build fully-functioning, ready-to-launch website
 
