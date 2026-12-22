@@ -2358,6 +2358,25 @@ Productivity, General purpose
 - Author: [Vasilije M](https://twitter.com/tricalt)
 </details>
 
+## [PromptHelper Companion](https://github.com/geist-dot/prompthelper-companion)
+Multi-agent orchestration, protocol-level prompt shaping, and live review tools for Codex workflows
+
+<details>
+
+### Category
+Coding, Multi-agent, Build your own
+
+### Description
+- **Behavioral prompt shaping**: Routes controller-to-builder workflows through an open three-layer prompt library (`GOAL` paradigm prompts, separated build/audit blocks, and 5 specialist profiles) injected at the protocol layer via a stdio proxy.
+- **Blind alignment & sandbox isolation**: Enforces `read-only` / `workspace-write` sandboxes, two-sided blind planning before edits, and isolated independent audit threads.
+- **Local & remote agent bridging**: Exposes a 16-tool Python stdio MCP server, real-time desktop telemetry sidebar, and an optional OAuth 2.0 + PKCE HTTP bridge for web/remote agents (e.g., Gemini Connected Apps).
+- **Next-generation Rust preview (`NEXT Forge`)**: Companion research repository exploring real-time execution tracing, an in-flight Review Advisor that vetoes drifting patches before execution, and partitioned immutable-page storage.
+
+### Links
+- [GitHub (Lightweight Edition & Prompt Library)](https://github.com/geist-dot/prompthelper-companion)
+- [GitHub (NEXT Forge Rust Preview)](https://github.com/geist-dot/next-forge)
+</details>
+
 
 ## [React Agent](https://reactagent.io/)
 Open-source React.js Autonomous LLM Agent
