@@ -255,6 +255,31 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [AI IQ 300](https://github.com/AppsTRDesign/AI-IQ-300)
+Open-source AI developer that runs on your own computer with local and cloud models
+
+<details>
+
+![Image](https://raw.githubusercontent.com/AppsTRDesign/AI-IQ-300/main/screenshots/media/demo-en.gif)
+
+### Category
+General purpose, Coding, Multi-agent
+
+### Description
+
+- Plans a task, writes and edits files, runs commands and tests the result in a real browser.
+- Works with local models (Ollama, LM Studio, llama.cpp) and 29 cloud providers; can also hand work to Codex and Claude Code.
+- Can split a job between several models and have another model review the result.
+- Includes an MCP server, so other AI programs can use its tools.
+- Runs on Windows, Linux and macOS. MIT license, no telemetry.
+
+### Links
+- [GitHub](https://github.com/AppsTRDesign/AI-IQ-300)
+- [Features](https://github.com/AppsTRDesign/AI-IQ-300/blob/main/docs/FEATURES.md)
+- [Video](https://www.youtube.com/watch?v=_nV8ldMJAvk)
+
+</details>
+
 ## [AI Legion](https://github.com/eumemic/ai-legion)
 Multi-agent TS platform, similar to AutoGPT
 
