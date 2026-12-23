@@ -1639,6 +1639,29 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [IM.codes](https://github.com/im4codes/imcodes)
+Self-hosted multi-device IM & cross-server orchestration hub for coding agents
+
+<details>
+
+![Image](https://raw.githubusercontent.com/im4codes/imcodes/master/landing/imcodes0.png)
+
+### Category
+Coding, Multi-agent, Productivity
+
+### Description
+- Self-hosted (Docker Compose, BSL-1.1) unified workspace for 18+ CLI and SDK coding agents (Claude Code, Codex, OpenCode, Gemini) across **Desktop, Web, iOS/Android (with Live Activity), and Apple Watch**
+- **Cross-server agent-to-agent communication**: coordinate agents across multiple machines directly and automatically balance parallel tasks across 7-day provider quotas
+- **Isolated git-worktree cross-vendor supervision**: pair separate-vendor Executor and Auditor agents to enforce P0-zero quality gates and auto-fix CI failures
+- **Compaction-proof 3-tier identity & shared project memory**: keep engineering rules and context across long sessions and model switches
+- **NAT-free Rust edge nodes**: remote command execution, 4K AI remote desktop ([AIDesk](https://aidesk.to)), and ~$15 hardware BIOS-to-desktop KVM ([AIKVM](https://aikvm.net))
+
+### Links
+- [GitHub](https://github.com/im4codes/imcodes)
+- [Website](https://im.codes)
+
+</details>
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
