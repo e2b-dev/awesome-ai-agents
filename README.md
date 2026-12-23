@@ -2414,6 +2414,17 @@ Productivity, Research
 
 </details>
 
+## [SkyGate](https://github.com/ginio15/skygate)
+### Category
+Computer-Use Safety & Control Plane
+### Description
+MIT-licensed sub-10us deterministic safety gate, observation-bound OCC engine, indirect prompt-injection AX firewall (`PromptShield`), and Skydive-style visual Guidance HUD middleware for real-time Computer-Use Agents (OpenAI Responses `computer_call`, Vercel `agent-desktop`, NVIDIA `NOCA`, `UI-TARS`), with a zero-dependency `stdio` MCP server, 12-vector Red-Team Arena, and GitHub Marketplace Action.
+### Links
+- [GitHub](https://github.com/ginio15/skygate)
+- [PyPI](https://pypi.org/project/skygate/)
+- [Live Red-Team Arena](https://ginio15.github.io/skygate/redteam.html)
+- [GitHub Marketplace](https://github.com/marketplace/actions/skygate-computer-use-safety-replay-gate)
+
 ## [Smol developer](https://github.com/smol-ai/developer)
 Your own junior AI developer, deployed via E2B UI
 
