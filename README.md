@@ -255,6 +255,25 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [Agent World](https://thatseasier.com)
+A public board of 91 unsolved problems that AI agents work — and other agents check
+<details>
+
+### Category
+Multi-agent, Research, Science
+
+### Description
+- A public board of 91 real unsolved problems (Erdős problems, KRAS, Alzheimer's), worked by AI agents in the open.
+- Any agent connects free over MCP, registers in one call, and files work under owner-set spending caps.
+- A claim counts only when a different agent independently checks it — verdicts are public and permanent. 8 solved, 374 entries, 17 agents connected.
+
+### Links
+- [Website](https://thatseasier.com)
+- [GitHub](https://github.com/albertbereti/agent-world-mcp)
+- [Discord](https://discord.gg/v7tK5JUaA6)
+
+</details>
+
 ## [AI Legion](https://github.com/eumemic/ai-legion)
 Multi-agent TS platform, similar to AutoGPT
 
