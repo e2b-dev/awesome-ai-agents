@@ -5156,6 +5156,26 @@ General purpose, Multi-agent, Supports open-source models
 
 </details>
 
+## [ShipVoice Pro](https://shipvoice.dev/)
+White-label voice agent platform on LiveKit Agents that agencies run on their own accounts.
+
+<details>
+
+### Category
+Voice, Customer support, Sales
+
+### Description
+- White-label platform for agencies that build and run AI voice agents for their clients
+- Agencies deploy it on their own accounts
+- Inbound calls and outbound call campaigns for each client
+- Client logins and per-client billing
+- Built on LiveKit Agents
+
+### Links
+- [Web](https://shipvoice.dev/)
+
+</details>
+
 ## [ShopPal](https://shoppal.ai)
 AI assistant, enhance shopping experience.
 
