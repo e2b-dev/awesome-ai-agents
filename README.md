@@ -1639,6 +1639,30 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Heliox OS](https://github.com/VyomKulshrestha/Heliox-OS)
+Desktop agent that shows its plan before it acts and can undo afterwards
+
+<details>
+
+![Image](https://raw.githubusercontent.com/VyomKulshrestha/Heliox-OS/main/docs/assets/heliox-approval-card-dark.png)
+
+### Category
+General purpose
+
+### Description
+- Takes typed or spoken requests and carries them out on Windows, macOS and Linux
+- Shows the plan first; risky steps wait for approval, and each step is marked "Can undo" or "Can't undo"
+- Undo puts back the files, clipboard, environment variables, volume and brightness it changed
+- Leaves a signed receipt for every task that ran actions
+- Works with OpenAI, Gemini, Claude, OpenRouter or Meta keys, or a local model through Ollama
+- MIT licence
+
+### Links
+- [Web](https://www.helioxos.dev/)
+- [GitHub](https://github.com/VyomKulshrestha/Heliox-OS)
+
+</details>
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
