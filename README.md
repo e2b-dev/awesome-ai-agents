@@ -2414,6 +2414,28 @@ Productivity, Research
 
 </details>
 
+## [SkyPilot](https://github.com/omarourrami0-droid/skypilot-android)
+Talk to your Android phone and it does the tapping, in your real apps
+
+<details>
+
+![image](https://omarourrami0-droid.github.io/skypilot-android/og-image.png)
+
+### Category
+Mobile, Voice, General Purpose
+
+### Description
+- Finishes the task, checks the result, then stops
+- Works with a free Gemini key, OpenAI, Claude, OpenRouter, or Ollama on your own computer
+- Includes an MCP server for Claude Code and Cursor
+- MIT license
+
+### Links
+- [GitHub](https://github.com/omarourrami0-droid/skypilot-android)
+- [Website](https://omarourrami0-droid.github.io/skypilot-android/)
+
+</details>
+
 ## [Smol developer](https://github.com/smol-ai/developer)
 Your own junior AI developer, deployed via E2B UI
 
