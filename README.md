@@ -1255,6 +1255,29 @@ Welcome to the AI Driven Software Development Automation Solution, abbreviated a
 
 </details>
 
+## [DooTask](https://github.com/kuaifan/dootask)
+Self-hosted team workspace with permission-isolated AI employees and MCP support
+
+<details>
+
+![Image](https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/hero-en.png)
+
+### Category
+Personal assistant, Multi-purpose
+
+### Description
+- Open-source (AGPL-3.0) self-hosted team workspace deployed via a 5-container Docker Compose stack (Laravel 13, Vue 3, Electron).
+- Combines Kanban boards, Gantt timelines, encrypted team chat, collaborative rich-text/Markdown docs, mind maps, and flowcharts.
+- Provides permission-isolated AI employees scoped by member or department that strictly inherit the requester's data permissions, with personal memory, scheduled routines (morning briefs, weekly drafts, overdue follow-ups), and inline diff review for document edits.
+- Supports MCP app calling via personal access tokens (`dtp_`) to discover and invoke installed workspace apps.
+
+### Links
+- [GitHub](https://github.com/kuaifan/dootask)
+- [Website](https://www.dootask.com/)
+- [Live Demo](https://demo.dootask.com)
+
+</details>
+
 ## [dotagent](https://github.com/dot-agent/dotagent)
 Deploy agents on cloud, PCs, or mobile devices
 
