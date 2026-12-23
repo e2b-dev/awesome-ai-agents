@@ -4604,6 +4604,29 @@ Productivity
 </details>
 
 
+## [Lazee](https://lazee.io/)
+Task board for AI agents with exclusive leases, versioned writes, and remote MCP
+
+<details>
+
+### Category
+Productivity, Developer Tools
+
+### Description
+- Shared task board built for teams running AI agents alongside humans
+- Agents claim work with exclusive auto-expiring leases and heartbeats to prevent race conditions
+- Versioned writes reject stale updates instead of silently overwriting work
+- Every claim, move, edit, and note is recorded in one append-only event log
+- Connects over remote Streamable HTTP MCP (`https://api.lazee.io/mcp`) with OAuth or API keys, plus REST `/v1`
+
+### Links
+- [Web](https://lazee.io/)
+- [Docs](https://lazee.io/docs/mcp)
+- [X (Twitter)](https://x.com/lazeeio)
+
+</details>
+
+
 ## [Lindy](https://www.lindy.ai/)
 AI assistant that can help with daily tasks
 
