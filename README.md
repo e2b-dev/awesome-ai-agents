@@ -2725,6 +2725,29 @@ Vanna is an Open-Source Python-based AI SQL agent trained on your schema that wr
 
 </details>
 
+## [VOLENT](https://github.com/vinpatel/volent-cli)
+Runs AI agents in a sealed VM where nothing leaves except to sites you allowed
+
+<details>
+
+### Category
+Agent infrastructure, Security, Sandbox
+
+### Description
+VOLENT runs AI agents in a sealed VM on your own Mac or Linux PC
+- Outbound traffic passes one deny-by-default gate: anything not on the allowed list is refused inside the VM
+- Actions listed as risky, such as payments, wait for a person's approval
+- Every run ends with a signed record that can be verified offline
+- The VM image's signature and hash are checked before every start
+- Free on your own machine, no sign-up; the CLI is MIT-licensed
+
+### Links
+- [Web](https://volent.dev)
+- [GitHub](https://github.com/vinpatel/volent-cli)
+- [Omarchy plugin](https://github.com/vinpatel/omarchy-volent)
+
+</details>
+
 ## [Voyager](https://voyager.minedojo.org/)
 LLM-powered lifelong learning agent in Minecraft
 <details>
