@@ -94,6 +94,26 @@ General purpose, Build your own, Multi-agent
 - [Discord](https://discord.gg/QBtgTbXTgU)
 - [GitHub](https://github.com/HumanSignal/Adala)
 </details>
+## [codex go](https://github.com/chongyangzhang92-hub/codex-go)
+On-device Codex CLI for Android (10–17, ARM64) with a built-in Skydive-class background virtual-screen engine — no PC, no cloud VM, no root.
+
+<details>
+
+### Category
+Personal assistant, Productivity, Coding, Mobile GUI Agent
+
+### Description
+- Runs Codex CLI natively on Android alongside a built-in, on-device Skydive-class virtual-screen execution engine (`VirtualDisplay` PiP + Set-of-Mark vision grounding) so tasks operate real Android apps in the background while your main screen stays free.
+- Dual-engine 1-tap setup supporting official Shizuku (`13.1.5`) or built-in self-healing Wireless ADB across Android 10–17.
+- Live BYOK model switcher across OpenAI, Anthropic, Gemini, DeepSeek, and custom/local endpoints without restarting sessions.
+- Published source under Apache 2.0 (independently distributed by Chongyang; unaffiliated with OpenAI).
+
+### Links
+- [GitHub](https://github.com/chongyangzhang92-hub/codex-go)
+- [Website & Live Demos](https://solnext.app/demo.html)
+- [52s Real-Phone Demo (EN/ZH)](https://solnext.app/media/v038/demo-v038-codex-skydive-global-reel.mp4)
+
+</details>
 
 ## [Agent4Rec](https://github.com/LehengTHU/Agent4Rec)
 Recommender system simulator with 1,000 agents
