@@ -3404,28 +3404,6 @@ Written about Blackbox:
 </details>
 
 
-## [BlueBlox](https://blueblox.global)
-Free no-login Chrome, Edge, and Firefox AI sidebar with declarative browser inspection tools and side-by-side Gemini 4 Helium + DeepSeek V4.1 Flash.
-
-<details>
-
-### Category
-Browser assistant, Productivity, Document and chart inspection
-
-### Description
-- Native MV3 sidePanel / Firefox sidebar extension (`1.18 MB`, `5` required + `1` optional permissions, `0` static `<all_urls>` scripts) triggered on demand via `Alt+S` (`Option+S` Mac; `Control+S` Mac Firefox)
-- Supports user-triggered declarative browser tools (`capture_viewport`, `click_webpage_element`, `inspect_dom_element`, `navigate_or_open_tab`), live `<canvas>` bitmap and SVG chart extraction, Set-of-Marks DOM indexing, `5 MB` PDF/Word/Excel/CSV chat, clickable YouTube `[MM:SS]` summaries, and `58`-language in-place translation with `Show original`
-- Runs at `$0` Free Unlimited with zero login required and `0` SERP or email overlays (auto-muted on `24` work apps + `5` banking/checkout domains)
-
-### Links
-- [Website](https://blueblox.global)
-- [Chrome Web Store](https://chromewebstore.google.com/detail/jdjehhhgpdkjlppnfhdcakabingjpodg)
-- [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cgobchekldipihlcejkbbchkeodnkmjg)
-- [Mozilla Firefox Add-ons](https://addons.mozilla.org/firefox/addon/blueblox-ai-sidebar/)
-- [Open 179-Extension Benchmark](https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions)
-
-</details>
-
 ## [Blobr](https://www.blobr.io/)
 AI business assistant connected to all your tools
 
@@ -3446,6 +3424,28 @@ Data analysis, Productivity, Marketig, Sales, Business intelligence
 - [Web](https://www.blobr.io/)
 - [X (Twitter)](https://twitter.com/Blobr_io)
 - [Founder's LinkedIn](https://www.linkedin.com/in/alexandre-airvault-aabaa758/)
+
+</details>
+
+## [BlueBlox](https://blueblox.global)
+Free no-login Chrome, Edge, and Firefox AI sidebar with declarative browser inspection tools and side-by-side Gemini 4 Helium + DeepSeek V4.1 Flash.
+
+<details>
+
+### Category
+Browser assistant, Productivity, Document and chart inspection
+
+### Description
+- Native MV3 sidePanel / Firefox sidebar extension (`1.18 MB`, `5` required + `1` optional permissions, `0` static `<all_urls>` scripts) triggered on demand via `Alt+S` (`Option+S` Mac; `Control+S` Mac Firefox)
+- Supports user-triggered declarative browser tools (`capture_viewport`, `click_webpage_element`, `inspect_dom_element`, `navigate_or_open_tab`), live `<canvas>` bitmap and SVG chart extraction, Set-of-Marks DOM indexing, `5 MB` PDF/Word/Excel/CSV chat, clickable YouTube `[MM:SS]` summaries, and `58`-language in-place translation with `Show original`
+- Runs at `$0` Free Unlimited with zero login required and `0` SERP or email overlays (auto-muted on `24` work apps + `5` banking/checkout domains)
+
+### Links
+- [Website](https://blueblox.global)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/jdjehhhgpdkjlppnfhdcakabingjpodg)
+- [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cgobchekldipihlcejkbbchkeodnkmjg)
+- [Mozilla Firefox Add-ons](https://addons.mozilla.org/firefox/addon/blueblox-ai-sidebar/)
+- [Open 179-Extension Benchmark](https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions)
 
 </details>
 
