@@ -3978,6 +3978,31 @@ Coding, GitHub, GitLab
 
 </details>
 
+## [Empryo](https://empryo.com)
+Coding agent that maps your repository, edits code by symbol and checks its work
+
+<details>
+
+![image](https://empryo.com/og/home.png)
+
+### Category
+Coding
+
+### Description
+- Builds a dependency graph of the repository first, so it knows what a change touches before it edits
+- Edits code by symbol through AST and LSP instead of matching text
+- Runs the project's typecheck, lint and tests in the same turn
+- Works with any model: a subscription you already pay for, a provider key or a local model
+- Desktop app, terminal UI and headless mode for CI, on macOS, Linux and Windows x64
+- Free for personal and internal use
+
+### Links
+- [Website](https://empryo.com)
+- [Docs](https://empryo.com/docs)
+- [GitHub](https://github.com/proxysoul/Empryo)
+
+</details>
+
 ## [encode](https://encode.software)
 Fully autonomous AI SW engineer in early stage
 
