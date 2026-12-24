@@ -5576,3 +5576,23 @@ We are open-source and you can get started with E2B [here](https://docs.e2b.dev/
 
 
 -->
+
+## [Veselo AI](https://veselo.ai/en)
+Unified OpenAI-compatible AI API gateway (209+ LLM, image, video, and audio/TTS models) and hosted remote OAuth 2.1 MCP server for AI agents.
+
+<details>
+
+### Category
+Build your own, Developer tools, MCP
+
+### Description
+- Single OpenAI-compatible API endpoint (`https://veselo.ai/v1`) covering 209+ frontier text, vision, image, video, and TTS models with pay-as-you-go billing.
+- Hosted remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`, Official MCP Registry `ai.veselo/mcp`) ready for Claude, Cursor, Windsurf, and agent workflows.
+- Open-source CLI (`npx veselo-ai`) and multi-language SDKs (TypeScript, Python, Go, Rust, PHP).
+
+### Links
+- [Website](https://veselo.ai/en)
+- [GitHub](https://github.com/KOLAYDER69/veselo-ai)
+- [Docs](https://veselo-ai.readthedocs.io/en/latest/)
+
+</details>
