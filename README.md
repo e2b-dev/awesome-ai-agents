@@ -3812,6 +3812,28 @@ Cykel is an AI co-pilot model that can interact with any UI, website or API in r
   
 </details>
 
+
+## [CXRove](https://www.cxrove.com/)
+24/7 AI voice receptionists, phone numbers, chat widgets, email auto-responders, and hosted Streamable HTTP MCP v2 server
+
+<details>
+
+![image](https://www.cxrove.com/brand/cxrove-conversation-to-action.png)
+
+### Category
+Customer support, Voice AI, Automation
+
+### Description
+- Deploy 24/7 AI voice receptionists that answer customer phone calls, ground replies in approved company knowledge, book calendar appointments, and update CRMs with full context handoff
+- Includes website AI chat widgets, inbound email auto-responders, local/international phone number provisioning, and an official hosted Streamable HTTP MCP v2 server (`https://app.cxrove.com/api/mcp`) with OAuth 2.1 PKCE
+- Live interactive phone demo available 24/7 at `+1 (865) 625-1606`
+
+### Links
+- [Web](https://www.cxrove.com/)
+- [MCP GitHub](https://github.com/amitcis-droid/cxrove-mcp)
+- [Glama Verified MCP](https://glama.ai/mcp/connectors/com.cxrove.app/cxrove)
+
+</details>
 ## [Devin](https://www.cognition-labs.com/introducing-devin)
 The first AI software engineer
 
