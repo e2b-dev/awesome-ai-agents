@@ -2395,6 +2395,32 @@ Coding
 
 </details>
 
+
+## [ReplayPilot](https://github.com/answertsundere/replaypilot)
+Chrome side-panel AI copilot for trace-to-skill browser replay at 0 LLM tokens
+
+<details>
+
+![image](https://raw.githubusercontent.com/answertsundere/replaypilot/main/docs/brand/social-preview.png)
+
+### Category
+General purpose, Productivity
+
+### Description
+- Chrome MV3 side-panel extension and local Python server that record or plan browser workflows once and distill them into reusable Skills
+- Replays saved skills deterministically over DOM and CDP at 0 LLM tokens per replay step, with bounded model self-healing when selectors drift
+- Model-agnostic: supports local Ollama or any OpenAI-compatible endpoint with one-click model switching
+- Hard-risk human-takeover guardrails (payments, CAPTCHAs, permissions, OTPs) and dry-run planning before execution
+- MIT licensed and local-first; supports Windows EXE server without pip or running from Python source
+
+
+
+### Links
+- [GitHub](https://github.com/answertsundere/replaypilot)
+- [Releases](https://github.com/answertsundere/replaypilot/releases)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
