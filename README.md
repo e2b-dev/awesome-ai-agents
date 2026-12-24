@@ -1430,6 +1430,28 @@ Coding
 
 </details>
 
+## [Glidepath](https://github.com/Treamz/glidepath)
+An open-source, real-time computer-use agent for macOS
+
+<details>
+
+![image](https://treamz.me/blog/glidepath/mascots.png)
+
+### Category
+GUI Agent, Workflow automation
+
+### Description
+- Talk to your Mac and watch it work: voice or text, it starts on the first step while you are still talking, and you can change course mid-task.
+- Shows or does: points with a labelled ghost pointer, or clicks exact centres read from the Accessibility tree instead of guessing from pixels.
+- Guardrails that don't trust the model: anything that sends, posts, buys or deletes gets a countdown you can cancel; it never types passwords.
+- Bring your own agent: Claude Code, OpenCode, Codex, Gemini CLI or the Claude API, each running locked down with only Glidepath's screen tools.
+
+### Links
+- [GitHub](https://github.com/Treamz/glidepath)
+- [Blog](https://treamz.me/blog/glidepath-computer-use-agent)
+
+</details>
+
 ## [Godmode](https://godmode.space/)
 Inspired by AutoGPT and BabyAGI, with nice UI
 
