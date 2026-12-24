@@ -1023,6 +1023,27 @@ An AI code assistant from Sourcegraph that writes code and answers questions for
 
 </details>
 
+## [ConnectOnion](https://github.com/openonion/connectonion)
+Open-source Agent CLI harness and Python AI agent framework replacing MCP and separate Skills layers for enterprise internal builds and FDE deployments.
+
+<details>
+
+### Category
+Build your own, General purpose, Productivity
+
+### Description
+- CLI-first agent harness (`pip install connectonion`, Apache-2.0, Python >= 3.11) designed for enterprise internal builds and Forward Deployed Engineer (FDE) deployments.
+- Replaces heavy MCP schemas, clunky connectors, and slow browser-screenshot automation with atomic, token-efficient shell commands where `--help` is the prompt and the CLI itself is both the skill and executable code.
+- Stores credentials locally in `~/.co/keys.env` and previews high-impact writes such as `co linear create` until `--yes` (while direct commands such as `co gmail send` send immediately).
+
+### Links
+- [GitHub](https://github.com/openonion/connectonion)
+- [Website](https://www.connectonion.com)
+- [CLI vs MCP Guide](https://docs.connectonion.com/guides/cli-vs-mcp)
+- [X](https://x.com/Aaron_OpenOnion)
+
+</details>
+
 ## [Continue](https://continue.dev/)
 Open-source autopilot for software development
 
