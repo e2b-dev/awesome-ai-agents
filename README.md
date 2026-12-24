@@ -2309,6 +2309,25 @@ Pezzo is a development toolkit designed to streamline prompt design, version man
 - [GitHub](https://github.com/pezzolabs/pezzo)
 </details>
 
+## [Phone for AI](https://github.com/Kekersoon/phone-for-ai)
+Give a desktop AI assistant its own phone number
+
+<details>
+
+### Category
+Personal assistant, Voice
+
+### Description
+Phone for AI (SIMVoiceBridge) bridges a SIM7600G-H GSM dongle to a desktop AI voice session, so the assistant answers real phone calls and reads real SMS on its own number.
+- Answers any caller after a 15-second ring window and auto-starts the voice session by UI automation
+- Two-way 16 kHz PCM between the modem and the app (VB-CABLE in, Stereo Mix capture out) through a voice-activity gate
+- Caller scenarios: one trusted number is the owner; everyone else gets a polite message-taking greeter and zero personal data
+- Incoming SMS are read from SIM storage into a JSONL inbox any local tool can consume
+
+### Links
+- [GitHub](https://github.com/Kekersoon/phone-for-ai)
+</details>
+
 ## [Private GPT](https://www.privategpt.io/)
 Tool for private interaction with your documents
 
