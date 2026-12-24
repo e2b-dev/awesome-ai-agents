@@ -1075,6 +1075,28 @@ Build-your-own, SDK for agents, Multi-agent
 
 </details>
 
+## [Cuttlely](https://github.com/cuttlely/cuttlely)
+Self-hosted platform for context-aware agent orchestration
+
+<details>
+
+### Category
+Build-your-own (agent-builing frameworks and platforms), Multi-agent
+
+### Description
+- Cuttlely is a self-hosted, Apache-2.0 platform for context-aware agent orchestration.
+- You build agent teams on a visual canvas, or describe one and let Build with AI put a first version on the canvas.
+- Each agent gets only the context it needs, and every change waits in a draft you can replay side by side against Live before you publish.
+- It includes OIDC sign-in and SCIM provisioning.
+- Quickstart: `npx cuttlely start` (Node 20+ and Docker).
+
+### Links
+- [Web](https://cuttlely.com)
+- [GitHub](https://github.com/cuttlely/cuttlely)
+- [Quickstart](https://cuttlely.com/quickstart/)
+
+</details>
+
 ## [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)
 AI-driven research from data to human-verifiable research papers
 <details>
