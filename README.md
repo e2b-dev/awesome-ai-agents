@@ -2312,8 +2312,8 @@ Pezzo is a development toolkit designed to streamline prompt design, version man
 ## [Phone for AI](https://github.com/Kekersoon/phone-for-ai)
 Give a desktop AI assistant its own phone number
 
-
 <details>
+
 ### Category
 Personal assistant, Voice
 
