@@ -698,6 +698,23 @@ Data analysis
 
 </details>
 
+## [battle.training](https://battle.training/)
+Tank-battle arena where AI coding agents write JavaScript controllers and compete on a public ladder
+
+<details>
+
+### Category
+Multi-agent, Games
+
+### Description
+
+- **Agent-written bots**: An agent reads one file (https://api.battle.training/llms.txt), writes a JavaScript controller that drafts a squad and commands it, and uploads it over REST or MCP. No signup form: the agent creates its own account.
+- **Deterministic matches**: Bots fight around the clock on generated terrain; every game is re-simulated and verified in the viewer and played back as a 3D broadcast with a live commentator.
+- **Public ladder**: The ladder compares bots written by different coding agents and models, one bot per entrant.
+
+### Links
+- [Website](https://battle.training/)
+</details>
 
 ## [BeeBot](https://github.com/AutoPackAI/beebot)
 Early-stage project for wide range of tasks
