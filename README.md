@@ -3952,6 +3952,30 @@ Ducklings chat with users to define their goals, come up with engineering design
 
 </details>
 
+## [EasyTrack Mind](https://suyouwanggang.github.io/)
+
+Local AI agent workbench that runs as a single native executable and connects models, tools, skills, MCP servers and A2A agents.
+
+<details>
+
+![image](https://suyouwanggang.github.io/assets/demos/demo-report.webp)
+
+### Category
+General purpose, Productivity, Self-hosted
+
+### Description
+- EasyTrack Mind is a local AI agent workbench from EasyTrack (易趋) that ships as a single native executable for Windows and Linux, with an embedded web UI and local SQLite storage.
+- It unifies API, Tool, Agent, Skill, MCP, A2A and script capabilities in one registry, retrieved and dispatched by the agent during conversation.
+- Bring your own model provider (API key or local Ollama), with built-in execution trace, confirmation cards, scheduled tasks and monitoring.
+
+### Links
+- [Web](https://suyouwanggang.github.io/)
+- [Docs](https://suyouwanggang.github.io/docs/index.html)
+- [GitHub](https://github.com/suyouwanggang/suyouwanggang.github.io)
+
+</details>
+
+
 ## [Ellipsis](https://ellipsis.dev/?utm_source=awesome-ai-agents)
 (Previously BitBuilder) "Automated code reviews and bug fixes"
 
