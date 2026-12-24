@@ -4921,6 +4921,28 @@ Data analysis, Productivity, Research, Marketig, Sales, Finance
 
 </details>
 
+## [Prefy](https://prefy.com)
+Multi-model AI agent workspace across Desktop, Cloud, and Telegram with 0% API markup and optional human concierge handoff
+
+<details>
+
+![image](https://prefy.com/brand/icon-512.png)
+
+### Category
+Personal assistant, Productivity, General purpose, Multi-agent
+
+### Description
+- Prefy is a multi-model AI agent workspace available on Desktop (macOS, Windows, Linux), Cloud, and Telegram (`@prefyagent`).
+- Lets users bring their existing Claude, Codex, Gemini, Grok, or local Ollama plans with 0% token markup, shared persistent memory, 40+ connectors, and explicit approval gates before consequential actions.
+- Supports optional handoff to Perfect.live human concierges for real-world bookings and verifications that pure AI cannot complete online.
+
+### Links
+- [Website](https://prefy.com)
+- [GitHub](https://github.com/Prefy-ai)
+- [Telegram](https://t.me/prefyagent)
+
+</details>
+
 ## [Proficient AI](https://proficientai.com)
 Interaction APIs and SDKs for building AI agents
 <details>
