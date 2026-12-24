@@ -3994,7 +3994,7 @@ Coding
 - Runs the project's typecheck, lint and tests in the same turn
 - Works with any model: a subscription you already pay for, a provider key or a local model
 - Desktop app, terminal UI and headless mode for CI, on macOS, Linux and Windows x64
-- Proprietary, free for personal and internal use
+- Free for personal and internal use
 
 ### Links
 - [Website](https://empryo.com)
