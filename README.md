@@ -2676,6 +2676,28 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [Tianji Ziwei](https://tianji-ziwei-a26.pages.dev)
+Agent-native Zi Wei Dou Shu & Yangzhai 64-Hexagram AI assistant with deterministic calculation engine, A2A, and Remote MCP
+
+<details>
+
+### Category
+Cultural research, specialized assistant, knowledge
+
+### Description
+Tianji Ziwei is an agent-native Chinese metaphysics and traditional calendar AI assistant powered by a deterministic TypeScript engine:
+- Prevents LLM calendar and chart hallucinations with strict Lunar New Year (`yearDivide=normal`) boundaries, early/late Zi-hour handling, China 1986–1991 DST detection, and classic *Zi Wei Dou Shu Quan Shu* star brightness calibration.
+- Computes lossless 3-layer natal × decade × annual 12-palace chart overlays and *Tianji* Yangzhai 64-hexagram analyses.
+- Exposes a zero-auth public Streamable HTTP MCP server (`/mcp`), live A2A v1.0 & v0.3 JSON-RPC agent endpoint (`/a2a`), WebMCP, and an MIT-licensed CLI & Agent Skill (`tianji-ziwei-skill`).
+
+### Links
+- [Web](https://tianji-ziwei-a26.pages.dev)
+- [GitHub](https://github.com/xuejinwei97/tianji-ziwei-skill)
+- [Remote MCP](https://tianji-ziwei-a26.pages.dev/mcp)
+- [A2A Agent Card](https://tianji-ziwei-a26.pages.dev/.well-known/agent-card.json)
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
