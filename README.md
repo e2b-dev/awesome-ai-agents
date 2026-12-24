@@ -1075,6 +1075,26 @@ Build-your-own, SDK for agents, Multi-agent
 
 </details>
 
+## [Daktari Agent](https://github.com/creova-gif/daktari-agent)
+Deterministic clinical-triage MCP agent implementing WHO IMCI/IMPAC danger-sign rules for 2G USSD/SMS settings
+
+<details>
+
+### Category
+Healthcare, MCP, Domain-specific
+
+### Description
+- Zero-dependency Python MCP clinical-triage runner: WHO IMCI & IMPAC danger-sign triage executes as a deterministic ruleset — the protocol logic is code, not model judgment.
+- Essential-medicines contraindication checking and stockout substitutions; Tanzania MoH DHIS2 `dataValueSets` JSON/XML mapping.
+- Built for intermittent connectivity: USSD (`*150*00#`) menus and bit-packed Fletcher-16 SMS state machines deliver decision support without smartphones or bandwidth.
+- Includes 14 React Native/Expo screen layouts and a documented implementation-honesty audit (`IMPLEMENTATION_STATUS.md`) separating verified, simulated, and partial components.
+
+### Links
+- [GitHub](https://github.com/creova-gif/daktari-agent)
+
+</details>
+
+
 ## [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)
 AI-driven research from data to human-verifiable research papers
 <details>
