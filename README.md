@@ -2676,6 +2676,27 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [Timebox](https://github.com/prataykarali/timebox)
+Gives AI chat & coding agents (ChatGPT, Claude, Gemini, Cursor, Windsurf, VS Code) real wall-clock awareness, 4-phase time-budgeted pacing, a 100% hard-stop recap + handoff, and proactive scheduled check-ins via MCP and OpenAPI 3.1.
+
+<details>
+
+![image](https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png)
+
+### Category
+Productivity, Agent Tools
+
+### Description
+- Gives AI chat & coding agents (ChatGPT, Claude, Gemini, Cursor, Windsurf, VS Code) real wall-clock awareness, 4-phase time-budgeted pacing (`0–25%` Roadmap, `25–75%` Focus, `75–95%` Wrap-Up, `100%` Hard Stop with 3-bullet recap + "Continue in New Chat" handoff), and proactive scheduled check-ins via Streamable HTTP MCP and OpenAPI 3.1.
+- Runs on Cloudflare Workers' free tier (KV + 1-minute Cron Triggers) with zero runtime dependencies, plus a Manifest V3 browser extension for ChatGPT, Claude, and Gemini.
+- MIT licensed.
+
+### Links
+- [GitHub](https://github.com/prataykarali/timebox)
+- [Live Demo & Docs](https://prataykarali.github.io/timebox/)
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
