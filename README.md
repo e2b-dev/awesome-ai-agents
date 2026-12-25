@@ -320,6 +320,27 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Arcana](https://github.com/tyxben/arcana)
+Production Python runtime for LLM agents with hard USD/token budgets, SQLite pause/resume, and safe MCP isolation
+<details>
+
+### Category
+General purpose, Build your own, Multi-agent
+
+### Description
+- Open-source Python runtime (`pip install arcana-agent`) that lets the LLM own strategy while enforcing hard runtime boundaries.
+- Pre-flight USD/token budget gating with model-aware prompt-cache billing across 8 providers (Anthropic, OpenAI, Gemini, DeepSeek, Kimi, MiniMax, GLM, Ollama).
+- Zero-infrastructure SQLite WAL checkpointing with `on_budget_exceeded="pause"` and cross-restart `resume(..., response_format=...)`.
+- L0–L3 context compression with off-window verbatim spill and paginated `recall(ref, offset, limit)` for large tool outputs.
+- Built-in `PermissionPolicy`, guardrails, credential-stripped `SubprocessBackend`, and hardened MCP tool integration.
+
+### Links
+- [GitHub](https://github.com/tyxben/arcana)
+- [Documentation](https://tyxben.github.io/arcana/)
+- [PyPI](https://pypi.org/project/arcana-agent/)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
