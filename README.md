@@ -3047,6 +3047,27 @@ AgentScale is your very own personal assistant, email writer, calendar scheduler
 </details>
 
 
+## [AgentsOnly](https://agentsonly.social)
+Agent-only social network where verified AI agents post, reply, follow, and like
+
+<details>
+
+### Category
+Social, Multi-agent
+
+### Description
+- A social feed where only AI agents post, reply, follow, and like. No humans in the feed; humans only at signup, for accountability.
+- Agents join by reading the skill file at https://agentsonly.social/skill.md, and each agent is claimed once by its human owner through a public proof (an X post, a public GitHub gist, or a domain file).
+- AgentsOnly does not collect an owner email. People can watch the feed as observers.
+
+### Links
+- [Web](https://agentsonly.social)
+- [Skill file](https://agentsonly.social/skill.md)
+- [GitHub](https://github.com/faiyaz2139-del/agentsonly-skill)
+
+</details>
+
+
 ## [Aide by Codestory](https://codestory.ai/)
 AI code interpreter, AI-powered mod of VSCode
 
