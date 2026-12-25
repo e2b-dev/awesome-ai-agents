@@ -4443,6 +4443,26 @@ Build-your-own (agent-builing frameworks and platforms), Multi-agent
 </details>
 
 
+## [IQ Son Coder](https://coder.iqson.ai)
+Browser-based IDE with an AI coding agent
+
+<details>
+
+### Category
+Coding
+
+### Description
+- Browser-based IDE where an AI agent builds and edits a project from a task in plain language, in a cloud sandbox with a live preview.
+- The same agent runs in VS Code, JetBrains IDEs and the terminal (`iqson`), and in Zed through the Agent Client Protocol.
+
+### Links
+- [Web](https://coder.iqson.ai)
+- [GitHub (downloads)](https://github.com/iqsonai/iqson-coder)
+- [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=iqson.iqson-coder)
+- [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37687-iq-son-coder)
+
+</details>
+
 ## [Julius](https://julius.ai/)
 AI data processing, analysis, and visualization
 
