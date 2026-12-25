@@ -2427,22 +2427,23 @@ Productivity, Research
 
 </details>
 
-## [Silos Dashboard](https://github.com/cheapestinference/silos)
-Open-source web dashboard for OpenClaw AI agents
+## [Silos](https://github.com/cheapestinference/silos)
+Open-source console to run Claude Code and OpenCode agents as a team
 
 <details>
 
 ### Category
-Productivity, General purpose, Multi-agent
+Productivity, Coding, Multi-agent
 
 ### Description
-- Silos Dashboard is an open-source web dashboard for managing OpenClaw AI agents, self-hosted with Docker.
-- Shared browser with your agent — browse the web together in real time and see exactly what your agent sees.
-- Manage agents, skills, channels (WhatsApp, Telegram, Discord, Slack), and cron jobs from a single interface.
-- Live chat with tool call visualization, so you can follow your agent's reasoning step by step.
-- MIT License.
+- Runs the unmodified Claude Code / OpenCode CLI in your browser, on your own machine and subscription.
+- Each agent is an identity: name, mission, working folder, skills, secrets and limits.
+- One "Needs you" inbox for every question, approval and failed run across agents.
+- Agents wake on a heartbeat, cron, webhook or task; each run is reported in plain words.
+- No database: the filesystem is the source of truth. Self-hosted, MIT, TypeScript.
 
 ### Links
+- [Website](https://silosplatform.com)
 - [GitHub](https://github.com/cheapestinference/silos)
 
 </details>
