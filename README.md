@@ -234,6 +234,24 @@ General purpose, Build your own, Multi-agent
 - [Tweet](https://twitter.com/wangchunshu/status/1702512370785100133)
 </details>
 
+## [AgentVault](https://github.com/ofraMesseJ/AgentVault)
+Hardened Python AI agent runtime with 9 built-in tools and spend-cap guardrails
+
+<details>
+
+### Category
+General purpose, Security, Build your own
+
+### Description
+- Open-source (MIT) Python AI agent runtime with 9 built-in tools (Bash, Browser, Database, Email, Calendar, GitHub, HTTP, File, Python) designed for isolated execution.
+- Integrates with `nyxsynth-mcp` to enforce hard per-transaction and daily spend caps, recipient allowlists, fail-closed SQLite WAL reservations, and a 1-call kill-switch.
+
+### Links
+- [GitHub](https://github.com/ofraMesseJ/AgentVault)
+- [Website](https://oframessej.com)
+
+</details>
+
 ## [AgentVerse](https://github.com/OpenBMB/AgentVerse)
 Platform for task-solving & simulation agents
 <details>
