@@ -180,6 +180,26 @@ General purpose
 - [GitHub](https://github.com/reworkd/AgentGPT)
 </details>
 
+## [agenticSOC](https://github.com/nbajpai-code/agenticSOC)
+Open-source (MIT) Glass-Box Agentic Security Operations Center (SOC) platform
+
+<details>
+
+### Category
+Cybersecurity, Multi-agent, SecOps
+
+### Description
+- **Stateful multi-agent SOC pipeline**: Orchestrates Triage, Investigation, Response, Detection Engineering, and Threat-Hunting agents with Human-in-the-Loop (HITL) containment gates.
+- **Deterministic guardrails & OWASP ASI01 defense**: Fail-closed Policy-as-Code manifest, Policy Simulation Sandbox, and log-borne prompt-injection firewall.
+- **Native SIEM/EDR/Cloud/MCP ecosystem**: OCSF alert normalization, MCP JSON-RPC 2.0 tool bus, STIX 2.1 import/export, native Splunk/Sentinel/Elastic/CrowdStrike/Wazuh webhook adapters, and 1-command Docker Compose cyber-range demo lab.
+- **Forensic provenance & public benchmark**: Merkle-root cryptographic evidence chain-of-custody, multi-tenant MSSP isolation, and a 100-alert multi-domain & adversarial LLM-for-SOC benchmark leaderboard.
+
+### Links
+- [GitHub](https://github.com/nbajpai-code/agenticSOC)
+- [Releases](https://github.com/nbajpai-code/agenticSOC/releases)
+- [Leaderboard](https://github.com/nbajpai-code/agenticSOC/blob/main/evals/LEADERBOARD.md)
+</details>
+
 <!-- This is a comment that appears only in the raw text -->
 
 ## [AgentPilot](https://github.com/jbexta/AgentPilot)
