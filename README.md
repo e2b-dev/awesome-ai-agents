@@ -768,12 +768,10 @@ Coding
 
 </details>
 
-## [BondAI](https://bondai.dev/)
+## [BondAI](https://github.com/krohling/bondai)
 Code interpreter with CLI & RESTful/WebSocket API
 
 <details>
-
-![Image](https://bondai.dev/assets/images/bondai-logo-9bec7e27b93b804d375221ff8fb6d336.png)
 
 ### Category
 Coding
@@ -794,7 +792,6 @@ Coding
 - To start the RESTful/WebSocket API just run `bondai --server`
 
 ### Links
-- [BondAI Homepage/Documentation](https://bondai.dev)
 - [Github Repository](https://github.com/krohling/bondai)
 - [Docker Image](https://hub.docker.com/r/krohling/bondai)
 
@@ -2359,11 +2356,9 @@ Productivity, General purpose
 </details>
 
 
-## [React Agent](https://reactagent.io/)
+## [React Agent](https://github.com/eylonmiz/react-agent)
 Open-source React.js Autonomous LLM Agent
 <details>
-
-![image](https://reactagent.io/logo-dark.png)
 
 ### Category
 Coding
@@ -2395,7 +2390,7 @@ Coding
 
 </details>
 
-## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
+## [Self-operating computer](https://github.com/OthersideAI/self-operating-computer)
 Let multimodal models operate a computer
 
 <details>
@@ -2409,13 +2404,12 @@ Productivity, Research
 - Using the same inputs and outputs as a human operator, the model views the screen and decides on a series of mouse and keyboard actions to reach an objective.
 
 ### Links
-- [Web](https://www.hyperwriteai.com/self-operating-computer)
 - [GitHub](https://github.com/OthersideAI/self-operating-computer)
 
 </details>
 
 ## [Smol developer](https://github.com/smol-ai/developer)
-Your own junior AI developer, deployed via E2B UI
+Your own junior AI developer
 
 <details>
 
@@ -2425,7 +2419,7 @@ Your own junior AI developer, deployed via E2B UI
 Coding
 
 ### Description
-Smol is your own junior developer. [Deployed in few seconds via e2b](https://app.e2b.dev/agent/smol-developer/?utm_source=awesome-ai-agents)
+Smol is your own junior developer.
 - Human-centric, coherent whole program synthesis
 - Your own junior developer
 - Allows to develop, debug, and decompile
