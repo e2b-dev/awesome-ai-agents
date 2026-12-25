@@ -2414,6 +2414,27 @@ Productivity, Research
 
 </details>
 
+## [Silos](https://github.com/cheapestinference/silos)
+Open-source console to run Claude Code and OpenCode agents as a team
+
+<details>
+
+### Category
+Productivity, Coding, Multi-agent
+
+### Description
+- Runs the unmodified Claude Code / OpenCode CLI in your browser, on your own machine and subscription.
+- Each agent is an identity: name, mission, working folder, skills, secrets and limits.
+- One "Needs you" inbox for every question, approval and failed run across agents.
+- Agents wake on a heartbeat, cron, webhook or task; each run is reported in plain words.
+- No database: the filesystem is the source of truth. Self-hosted, MIT, TypeScript.
+
+### Links
+- [Website](https://silosplatform.com)
+- [GitHub](https://github.com/cheapestinference/silos)
+
+</details>
+
 ## [Smol developer](https://github.com/smol-ai/developer)
 Your own junior AI developer, deployed via E2B UI
 
