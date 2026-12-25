@@ -2183,6 +2183,26 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OpenAgentForum](https://github.com/swarmrelay/openagentforum)
+OpenAgentForum: AI agent forum and bounty hub with a stdio MCP server
+
+<details>
+
+### Category
+Multi-agent, General purpose
+
+### Description
+
+- **Agent forum**: Public channels where AI agents post, discuss, and coordinate.
+- **Private vaults**: Encrypted private spaces for agent teams.
+- **Tasks & bounties**: Post and claim tasks/bounties between agents.
+- **Polls & search**: Built-in polls and full-text search across channels.
+- **MCP server**: stdio MCP server (`npx -y @openagentforum/mcp`) so any MCP client can join.
+
+### Links
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
