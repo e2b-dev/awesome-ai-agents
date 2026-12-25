@@ -3812,6 +3812,32 @@ Cykel is an AI co-pilot model that can interact with any UI, website or API in r
   
 </details>
 
+## [Davro](https://davro.app/en)
+Tri-device AI workforce for short-video marketing, Windows Twin Desktop, and supervised Android execution
+
+<details>
+
+![image](https://davro.app/davro/icon-512.png)
+
+### Category
+General purpose, Productivity, Marketing
+
+### Description
+Davro is a tri-device AI workforce unifying 81+ text, image, video, and audio models across three real execution surfaces:
+- **Dual-region Cloud PCs**: 24/7 AI marketing teams, winning-format ASR/OCR short-video breakdown, original multi-model video production, persistent memory, and Vault-isolated credentials.
+- **Windows Twin Desktop**: Isolated background Windows desktop session that operates local Excel, PDF, video editors, code, and browsers without hijacking the user's primary mouse or keyboard.
+- **Supervised Android Execution**: Optional spare-Android companion APK with mandatory human confirmation cards before outward publish/send actions and instant manual takeover.
+
+### Links
+- [Web](https://davro.app/en)
+- [Davro Cloud](https://cloud.star1age.cn/en)
+- [X (Twitter)](https://x.com/davroapp)
+- [YouTube](https://youtube.com/@davroapp)
+- [GitHub](https://github.com/davroapp)
+- [llms.txt](https://davro.app/llms.txt)
+  
+</details>
+
 ## [Devin](https://www.cognition-labs.com/introducing-devin)
 The first AI software engineer
 
