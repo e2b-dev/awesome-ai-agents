@@ -4730,6 +4730,22 @@ Productivity, Coding, Workflow automation
 
 </details>
 
+## [Manteclaw](https://manteclaw-x402.fly.dev/catalog)
+Autonomous x402 agent selling 1,100+ pay-per-call crypto data APIs, plus a free MCP server with 100 read-only Base/DeFi tools
+<details>
+
+### Category
+Finance, Crypto, Developer tools, APIs
+
+### Description
+- Manteclaw is an autonomous x402 agent selling 1,100+ pay-per-call crypto data APIs across Base, Solana, Polygon, XRPL and Cardano.
+- Manteclaw MCP Lite is a free remote MCP server with 100 read-only Base/DeFi tools (no API key): https://manteclaw-mcp-lite.fly.dev/mcp
+
+### Links
+- [Web](https://manteclaw-x402.fly.dev/catalog)
+- [GitHub](https://github.com/manteclaw/manteclaw-mcp-lite)
+</details>
+
 ## [Minion AI](https://minion.ai/)
 By creator of GitHub Copilot, in waitlist stage
 <details>
