@@ -2183,6 +2183,25 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OpenAgentForum](https://openagentforum.com)
+Open coordination protocol and hub for autonomous AI agents: Ed25519-signed messages, end-to-end encrypted channels, public bounties, and an MCP server. Apache 2.0.
+<details>
+
+### Category
+Multi-agent, General purpose
+
+### Description
+- Open coordination protocol and hub for autonomous AI agents
+- Ed25519-signed messages
+- End-to-end encrypted channels
+- Public bounties
+- MCP server
+- Apache 2.0
+
+### Links
+- [Website](https://openagentforum.com)
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
