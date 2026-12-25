@@ -1049,6 +1049,31 @@ Coding
 
 </details>
 
+## [Coppice](https://getcoppice.app)
+Local desktop app for multi-agent coding, with plan approval and in-app diff review
+
+<details>
+
+![Image](https://raw.githubusercontent.com/fertile-org/coppice/main/website/public/home/review.png)
+
+### Category
+Coding, Multi-agent
+
+### Description
+- Claude Code, Codex, Cursor and 6 more CLIs you already pay for work side by side on one board, so you see what each agent is doing and what's waiting on you.
+- A PM agent writes the plan for each ticket, and nothing gets built until you approve it. For UI changes it mocks up 2–3 designs you can click through.
+- Agents build in their own git worktrees, and other agents review and test.
+- The diff comes back to you in the app, where you can comment on any line. Accept and merge are separate steps.
+- Each role can use a different CLI and model.
+- Open source (Apache 2.0), no account. Runs on macOS and Linux, and on Windows via WSL.
+
+### Links
+- [Website](https://getcoppice.app)
+- [GitHub](https://github.com/fertile-org/coppice)
+- [Documentation](https://getcoppice.app/docs)
+
+</details>
+
 ## [CrewAI](https://github.com/joaomdmoura/crewai)
 Framework for orchestrating role-playing agents
 <details>
