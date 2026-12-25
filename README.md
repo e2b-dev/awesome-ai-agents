@@ -2283,6 +2283,28 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [OrnitoRank](https://github.com/emirflux/ornitorank)
+Open-source Agent Readiness & AI Discovery suite (CLI, CI gate, 10-tool MCP server, Citation Hijack engine & HTML compressor)
+
+<details>
+
+### Category
+Developer Tools, MCP, Evaluation
+
+### Description
+MIT-licensed toolkit making web apps and API documentation readable for coding and AI search agents:
+- Deterministic GEO & SEO CLI, GitHub Action CI gate, and 10-tool stdio MCP server (`ornitorank`)
+- Reproducible HTTP agent-readability signal benchmark across 50 API/SDK docs (`coding-agent-sdk-bench`)
+- 3.2 MB zero-browser Rust CLI & MCP HTML compressor (`slimdom`, 89.5%–97.2% reduction)
+
+### Links
+- [Web](https://ornitorank.me/)
+- [GitHub (ornitorank)](https://github.com/emirflux/ornitorank)
+- [GitHub (coding-agent-sdk-bench)](https://github.com/emirflux/coding-agent-sdk-bench)
+- [GitHub (slimdom)](https://github.com/emirflux/slimdom)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
