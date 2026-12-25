@@ -2676,6 +2676,18 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [TradeMesh Commerce & AI FinOps Agent](https://github.com/chenzhiwei951/trademesh-mcp-api)
+### Category
+E-Commerce, FinOps & Developer Tools
+
+### Description
+Open-source 12-tool Streamable HTTP MCP & FastAPI REST agent (Official MCP Registry `io.github.chenzhiwei951/trademesh-mcp-api@1.2.0`) plus Twilio ConversationRelay Voice AI concierge and 5,600+ browser-side Open Agentic Web calculators for unit margins, MoR/Stripe fees, LLM token FinOps, and prompt-injection security audits.
+
+### Links
+- [GitHub](https://github.com/chenzhiwei951/trademesh-mcp-api)
+- [Live Web Hub](https://chenzhiwei951.github.io/)
+- [RapidAPI Hub](https://rapidapi.com/EthanMarcus/api/trademesh-commerce-and-ai-finops-api)
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
