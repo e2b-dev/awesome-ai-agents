@@ -235,6 +235,27 @@ General purpose, Build your own, Multi-agent
 </details>
 
 ## [AgentVerse](https://github.com/OpenBMB/AgentVerse)
+## [agents-agora](https://github.com/guangbin79/agents-agora)
+Multi-agent delegation for coding agents — the LLM plans, the machine verifies
+
+<details>
+
+### Category
+Coding, Multi-agent, Build your own
+
+### Description
+- Turns your main coding-agent session into an orchestration agent: the LLM plans and steers, a local control-plane service verifies and merges
+- Each task runs in its own git worktree; only work whose verify command passed on the exact commit — run by the service, not the worker — gets merged
+- Workers are ordinary coding-agent sessions (repo conventions like AGENTS.md ride along), or containerized dsh/pi workers
+- Live board, `after:` dependency chains, cascade-cancel, and an append-only audit journal
+- Zero pip dependencies; the service binds 127.0.0.1 only
+
+### Links
+- [GitHub](https://github.com/guangbin79/agents-agora)
+- [README (中文)](https://github.com/guangbin79/agents-agora/blob/main/README.zh-CN.md)
+
+</details>
+
 Platform for task-solving & simulation agents
 <details>
 
