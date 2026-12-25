@@ -1255,6 +1255,29 @@ Welcome to the AI Driven Software Development Automation Solution, abbreviated a
 
 </details>
 
+## [DroidPath](https://github.com/V0val0x/DroidPath)
+Open-source (MIT) Rust + Kotlin MCP server and SDK for controlling Android devices via a live accessibility Shadow DOM tree and persistent A* screen graph.
+
+<details>
+
+### Category
+Mobile Automation, MCP Server, Android, Agent Infrastructure
+
+### Description
+- Replaces screenshot-only loops with a live accessibility Shadow DOM stream from a no-root Kotlin daemon and a persistent Rust A* navigation graph (`android_navigate_to_node`).
+- 16 MCP tools over stdio, Python SDK (`pip install droidpath`), npm CLI (`npx droidpath`), Companion APK, and optional WebSocket relay for devices behind NAT.
+- Measured on Pixel 10a: `37.68 ms` steady-state full RPC screen read vs `2,504.7 ms` for `adb uiautomator dump` (66×).
+- Execution-layer safety gates: `requires_confirmation` for payments/sends/deletes, `FLAG_SECURE` / biometric pause, and on-device password masking (`***`).
+
+### Links
+- [GitHub](https://github.com/V0val0x/DroidPath)
+- [Website](https://v0val0x.github.io/DroidPath/)
+- [PyPI](https://pypi.org/project/droidpath/)
+- [npm](https://www.npmjs.com/package/droidpath)
+- [Glama](https://glama.ai/mcp/servers/V0val0x/DroidPath)
+
+</details>
+
 ## [dotagent](https://github.com/dot-agent/dotagent)
 Deploy agents on cloud, PCs, or mobile devices
 
