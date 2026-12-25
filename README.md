@@ -2676,6 +2676,25 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [Tenson](https://github.com/tenson-dev/tenson)
+Self-hosted enterprise RBAC admin and governed AI Agent foundation (MIT)
+<details>
+
+### Category
+Open-source, Enterprise, Governance, Multi-agent
+
+### Description
+Tenson is a business-agnostic, self-hosted enterprise admin console and AI Agent platform built with TanStack Start, Hono (OpenAPI 3.1), Drizzle ORM, and PostgreSQL 17 (`ltree` + `pgvector`).
+- Every agent tool call, `pgvector` hybrid RAG query, and scheduled automation inherits the caller's live RBAC permissions and 5-level row-level Data Scope
+- High-risk mutations pause for human-in-the-loop (HITL) approval cards and write auditable approval IDs to an append-only Audit Log
+- Includes multi-agent workspace, Copilot drawer, remote MCP tool sources (SSRF allowlists + OAuth 2.1), Agent Skills, model fallback chains (OpenAI / Anthropic / local Ollama), offline evals, and 4-scope AI usage quotas
+
+### Links
+- [GitHub](https://github.com/tenson-dev/tenson)
+- [Documentation](https://tenson.dev)
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
