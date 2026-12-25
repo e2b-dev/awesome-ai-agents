@@ -2676,6 +2676,30 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
+## [Tchiko](https://github.com/ZYNIQ-SOLUTIONS/Tchiko-Assistant-Sysadmin-companion)
+Supervised-by-default sysadmin AI agent for Ubuntu Linux
+
+<details>
+
+![Image](https://github.com/ZYNIQ-SOLUTIONS/Tchiko-Assistant-Sysadmin-companion/raw/main/assets/tchiko_preview.png)
+
+### Category
+General purpose, Personal computing, Supports open-source models
+
+### Description
+Tchiko is an open-source (MIT) sysadmin agent for Ubuntu with a native GTK3 desktop companion.
+- Supervised by default: a 3-tier command risk classifier pauses mutating or privileged commands for approval
+- Snapshot and /undo ledger for file edits, command denylist, secret redaction, audit log
+- 6-step Crash Doctor for diagnosing and healing failing apps
+- Live Mode with local voice and screen vision; Desktop MCP server
+- Tchiko RC phone remote over an end-to-end encrypted channel
+- Works with local Ollama, Gemini 2.5 Flash, or the Google Antigravity SDK
+
+### Links
+- [GitHub](https://github.com/ZYNIQ-SOLUTIONS/Tchiko-Assistant-Sysadmin-companion)
+
+</details>
+
 ## [UFO](https://github.com/microsoft/UFO)
 A UI-Focused agent on Windows OS
 
