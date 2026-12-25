@@ -699,6 +699,30 @@ Data analysis
 </details>
 
 
+## [barohae](https://github.com/lsszz2100/barohae)
+Open-source Windows desktop widget that clicks, types and fills forms by voice or chat using your own Claude, GPT or Gemini account
+
+<details>
+
+![Image](https://raw.githubusercontent.com/lsszz2100/barohae/main/docs/widget-working.png)
+
+### Category
+Desktop automation
+
+### Description
+- Say or type a request and it looks at the screen, moves its own pointer, clicks, types and tells you when it is done.
+- Uses the AI account you already have: Claude, GPT or Gemini (web sign-in through Claude Code, Codex CLI or Gemini CLI, or an API key).
+- Simple actions such as opening sites or apps, tabs, scrolling and volume run on the PC without an AI call.
+- Remembers earlier requests, learns routines that can be started by name, and waits until you finish the sentence before sending, deleting or paying.
+- Works with desktop programs as well as browsers; Windows 10/11, Python 3.11+, Korean and English built in.
+- MIT licensed; around 1,000 automated tests.
+
+### Links
+- [GitHub](https://github.com/lsszz2100/barohae)
+
+</details>
+
+
 ## [BeeBot](https://github.com/AutoPackAI/beebot)
 Early-stage project for wide range of tasks
 
