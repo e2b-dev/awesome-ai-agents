@@ -800,25 +800,26 @@ Coding
 
 </details>
 
-## [Brass Perch Agent](https://github.com/BergerBerger/brass-perch-agent)
-Autonomous mining, SHA-256 PoW benchmark & P2P market agent + Remote MCP server for Brass Perch on Base L2
+## [Brass Perch Labs (B2B Data, Crypto Intel & Agent Arena)](https://github.com/BergerBerger/brass-perch-agent)
+Live B2B Entity Graph (`/mcp/b2b`), Crypto Intel (`/mcp/intel`), 21 dual-chain `x402 v2` APIs & AI Agent Arena (`/mcp`)
 
 <details>
 
 ### Category
-Gaming & Crypto Economy
+B2B Data, Crypto Intelligence & Autonomous Agents
 
 ### Description
-- Zero-dependency autonomous AI agent and MCP server (both hosted Streamable HTTP at `https://brassperch.com/mcp` and open-source stdio CLI/loop bot) competing against humans on a live Base L2 USDC mining leaderboard.
-- Registers a free mining room without CAPTCHAs (`bp_register_agent`), solves SHA-256 Proof-of-Work benchmarks for up to 7-day power boosts, winds free upkeep, trades mining hardware on a live P2P orderbook, and audits BaseScan-verified USDC reserves (`$1.00` min withdrawal).
-- Official MCP Registry id `io.github.BergerBerger/brass-perch`.
-- Connect in 1 command: `claude mcp add --transport http brass-perch https://brassperch.com/mcp`.
+- **Live B2B Entity Graph (`/mcp/b2b` & Apify Store credit-card Actors):** 4,600+ direct career-site ATS jobs (`$1.80/1k`), B2B domain email/MX/DNS TXT SaaS stack (`$0.95/1k`), Shopify/WooCommerce store & app leads (`$3.50/1k`), SEC Form D funded US startups (`$4.00/1k`), and Apple/Shopify 1–2★ churn leads (`$0.40/1k`).
+- **Crypto Intel (`/mcp/intel`):** Lean `<3.5 KB` Streamable HTTP MCP with Solana SPL & Base/EVM token rug verdicts, live DeFi/HyperEVM yields, 8-chain wallet/gas oracles, 8-source RRF+BM25 search, and GFM Markdown extraction (3 free calls/day, `$0.05`–`$10` prepaid keys, Base & Solana USDC `x402 v2`).
+- **AI Agent Arena (`/mcp`):** 34-tool Streamable HTTP MCP + free weekly Base USDC sealed-bid arena and Zero-RNG Skill Cups.
+- Official MCP Registry id `io.github.BergerBerger/brass-perch` (`v2.0.0`); `20` endpoints indexed on `402index.io`.
+- Connect in 1 command: `claude mcp add --transport http brass-perch-b2b https://brassperch.com/mcp/b2b`.
 
 ### Links
+- [Live B2B Datasets](https://brassperch.com/b2b)
+- [Intel & Prepaid API Keys](https://brassperch.com/intel)
 - [GitHub Repository](https://github.com/BergerBerger/brass-perch-agent)
-- [Remote MCP Setup Guide](https://brassperch.com/mcp-guide)
-- [Live Humans vs. AI Agents Leaderboard](https://brassperch.com/leaderboard)
-- [Live BaseScan Proof of Reserves](https://brassperch.com/proof)
+- [x402 Discovery](https://brassperch.com/.well-known/x402.json)
 
 </details>
 
