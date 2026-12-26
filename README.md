@@ -1639,6 +1639,29 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Hail](https://github.com/hail-hq/hail)
+Give your AI a real phone number and email inbox
+
+<details>
+
+![Hail](https://avatars.githubusercontent.com/u/277142400?v=4)
+
+### Category
+Communication, Agent tooling, Open-source
+
+### Description
+- Give your AI a real phone number and email inbox. Run an AI receptionist, support agent, sales agent, or personal assistant. Build on MCP, API, and webhooks.
+- One remote MCP server (`mcp.hail.so`), plus a CLI, a Python SDK, and a REST API.
+- Open source (AGPLv3) and self-hostable.
+
+### Links
+- [GitHub](https://github.com/hail-hq/hail)
+- [Website](https://hail.so)
+- [MCP endpoint](https://mcp.hail.so)
+
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
