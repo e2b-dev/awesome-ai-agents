@@ -3880,6 +3880,25 @@ Sales
 
 </details>
 
+## [doffice](https://doffice.ai/)
+Run a team of AI assistants from WhatsApp
+<details>
+
+### Category
+Productivity, Coding, Multi-agent
+
+### Description
+- doffice connects Claude Code, ChatGPT, Grok and Muse to one shared office through a single remote MCP endpoint (https://doffice.ai/mcp).
+- Tasks sent from WhatsApp or the web go to a shared board; one assistant's work can be sent to another for review.
+- The assistants are instructed to ask for approval on the phone before publishing, sending, paying or deleting.
+- A small open-source (MIT) program runs Claude Code on your own computer when a task arrives.
+
+### Links
+- [Web](https://doffice.ai/)
+- [GitHub](https://github.com/YaakovTzedek/doffice)
+
+</details>
+
 ## [Dosu](https://dosu.dev/)
 GitHub repo AI teammate helping also with docs
 <details>
