@@ -2260,6 +2260,29 @@ Coding, general purpose
 </details>
 
 
+## [OpenDive](https://github.com/charleypepito1/opendive)
+Voice-first desktop computer-use agent (Apache-2.0)
+
+<details>
+
+![OpenDive](https://raw.githubusercontent.com/charleypepito1/opendive/main/docs/assets/hero_banner.png)
+
+### Category
+General purpose, desktop automation
+
+### Description
+OpenDive is an open-source (Apache-2.0) voice-first desktop computer-use agent for macOS, Windows, and Linux.
+- Reads native OS accessibility trees (macOS AX / Windows UIA / Linux AT-SPI2) and a loopback-only MV3 browser DOM bridge first
+- Includes an offline deterministic fast-path, optional 0.6B/3B local GGUF routing with pre-grammar abstention, and a light/dark-invariant Sobel icon cache
+- Falls back to single-frame RAM-only vision only when needed, with automatic Blindfold privacy protection for password managers, banking sites, and Incognito tabs
+- Hard confirmation cards before irreversible actions and local per-user Writing Voice adaptation
+
+### Links
+- [GitHub](https://github.com/charleypepito1/opendive)
+
+</details>
+
+
 ## [Open Interpreter](https://openinterpreter.com/)
 Code interpreter that lets LLMs execute code
 
