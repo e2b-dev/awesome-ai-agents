@@ -5222,6 +5222,27 @@ Coding, Data analysis
 
 </details>
 
+## [Syro](https://syro.ai)
+AI agent platform for running an online business: websites, products, courses, bookings, and draft-branch reviews.
+
+<details>
+
+### Category
+Ecommerce, Web design, Productivity
+
+### Description
+- Runs AI agents across your storefront, product catalog, courses, bookings, orders, and coupons inside one workspace.
+- Stages site and catalog edits on Draft Branches so the owner reviews diffs before deploying to production.
+- Connects external assistants (Claude, ChatGPT, Codex, Cursor, VS Code) over an official MIT-licensed MCP server supporting hosted OAuth 2.1 HTTP and zero-dependency local stdio.
+- Keeps irreversible owner actions (production deploys, payouts, billing, team invites, API keys) strictly human-only.
+
+### Links
+- [Web](https://syro.ai)
+- [MCP Docs](https://syro.ai/mcp)
+- [GitHub (MCP Server)](https://github.com/syro-ai/syro-mcp-server)
+
+</details>
+
 ## [TalktoData](https://talktodata.ai/)
 Data discovery, cleaing, analysis & visualization
 
