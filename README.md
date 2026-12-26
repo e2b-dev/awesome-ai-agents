@@ -5347,6 +5347,28 @@ Coding
   
 </details>
 
+## [Uno](https://uno.place/)
+AI assistant and persistent cloud computer workspace (Uno Work) running on Firecracker microVMs
+
+<details>
+
+### Category
+Coding, Productivity, General Purpose
+
+### Description
+- Provides an integrated AI assistant workspace (Uno Work) on persistent Linux Firecracker microVM cloud computers for running long-lived assistants, coding agents, MCP servers, and scheduled tasks while your laptop is closed.
+- Supports both ephemeral Instant VMs (50 free cloud hours/month) and persistent cloud computers alongside a REST API and an OAuth 2.1 Remote MCP connector.
+- When it is idle, Uno puts the computer to sleep with its memory and running programs and wakes it on the first request; on a reboot your files stay and programs start again, so keep long-running processes under systemd or a Docker restart policy.
+- Plans start from $5/month ($10 in the Americas), + VAT (Small 750h, Plus 3,000h, Pro 12,000h, Max 36,000h cloud hours/month; shared vCPU, NVMe). Americas plans run on a server in the Netherlands with a clean US exit IP.
+
+### Links
+- [Website](https://uno.place/)
+- [Agent Sandboxes](https://uno.place/sandboxes/)
+- [Plans & Specs](https://uno.place/how-it-works/plans/)
+- [API & MCP Docs](https://uno.place/how-it-works/api-and-mcp/)
+
+</details>
+
 ## [Vortic](https://www.vortic.ai/)
 AI agent helping Insurance Sales and Claims
 
