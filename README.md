@@ -1639,6 +1639,30 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Harness-Bot](https://github.com/xpanagix/harness-bot)
+Open-source Android app where multiple AI agents hold roundtable discussions and work together
+
+<details>
+
+![image](https://raw.githubusercontent.com/xpanagix/harness-bot/main/docs/social-preview.png)
+
+### Category
+Multi-agent, General purpose
+
+### Description
+- Open-source Android app (Flutter + FastAPI) that puts multiple AI agents in a shared room to discuss, debate, and divide work
+- Roundtable mode with sequential speaking, task decomposition, and report generation
+- Pet roster agents with customizable personalities and long-term memory, plus scheduled automations
+- MIT licensed; users plug in their own model API keys
+
+
+### Links
+- [GitHub](https://github.com/xpanagix/harness-bot)
+
+
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
@@ -5571,8 +5595,4 @@ We are open-source and you can get started with E2B [here](https://docs.e2b.dev/
 
 - Autopilot https://github.com/fjrdomingues/autopilot
 
-- WinGPT - AI assistant for Windows https://news.ycombinator.com/item?id=36472854
-
-
-
--->
+- WinGPT - AI assistant for Windows https://news.ycombinator.c
