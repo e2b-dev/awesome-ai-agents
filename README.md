@@ -1276,6 +1276,27 @@ Build-your-own
 
 </details>
 
+## [DSH Mobile](https://github.com/saya-ch/dsh-mobile)
+Mobile access plugin and Android app for DeepSeek Harness
+
+<details>
+
+### Category
+Coding, Productivity
+
+### Description
+
+- **Continue desktop sessions on your phone**: the phone shows the same conversations, workspace, messages and tools as the DSH instance on your computer — not a separate chat.
+- **Flexible remote channels**: LAN plus optional Tailscale Funnel, cpolar, cloudflared, self-hosted FRP, your own reverse proxy, or iroh for encrypted direct connection.
+- **Device pairing and granular access**: separate controls for LAN/remote access and paired-device authorization, with a touch-friendly layout and web push.
+- **Plugin, not a fork**: installs with `dsh plugin --profile web add dsh-mobile`; Apache-2.0; also offers Android app, iPhone/iPad PWA and a Windows preview.
+
+### Links
+- [Project page](https://dsh-mobile.saya.work/)
+- [GitHub](https://github.com/saya-ch/dsh-mobile)
+
+</details>
+
 ## [Eidolon](https://eidolonai.com/)
 Multi Agent SDK with pluggable, modular components
 
