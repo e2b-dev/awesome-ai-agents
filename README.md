@@ -1147,6 +1147,20 @@ Build-your-own
 
 </details>
 
+## [Decepticon](https://github.com/BitterSecurity/Decepticon)
+Open-source autonomous red-team agent harness for authorized security testing.
+<details>
+
+### Category
+General purpose
+
+### Description
+- Open-source autonomous red-team agent harness for authorized security testing
+
+### Links
+- [GitHub](https://github.com/BitterSecurity/Decepticon)
+</details>
+
 ## [DemoGPT](https://github.com/melih-unsal/DemoGPT)
 Generates demo of a new app (of any purpose)
 
