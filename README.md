@@ -1696,6 +1696,26 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
+## [KRouter](https://github.com/398894496-arch/KRouter)
+Local-first, zero-LLM-ingest plain-Markdown persistent memory & MCP server for coding agents
+
+<details>
+
+### Category
+Memory, Coding Agents, MCP
+
+### Description
+KRouter is a local-first, plain-Markdown persistent memory system and MCP server for Claude Code, Codex, Cursor, Claude Desktop, and LangGraph.
+- Zero write-time LLM tokens: stores notes locally as Obsidian-compatible Markdown + Git with SQLite FTS5 and a vault link graph.
+- Explicit lifecycle superseding: changing a rule marks the older page `status: superseded` so stale advice stays in Git without competing with current decisions.
+- Honest refusal gate: works 100% offline by default, with an optional sub-second `$0.10 / 1M` Decision Gate (`91.0–93.4%` LongMemEval S, `1.7%` wrong citations on `heldout3`, 4× third-party reproduced).
+
+### Links
+- [GitHub](https://github.com/398894496-arch/KRouter)
+- [Documentation](https://398894496-arch.github.io/KRouter/)
+
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
