@@ -2359,6 +2359,29 @@ Productivity, General purpose
 </details>
 
 
+## [QorHub](https://github.com/ConWan30/qorhub)
+Offline post-quantum cryptographic security checker and read-only MCP inspector for signed AI agent work logs
+
+<details>
+
+### Category
+Security, Developer Tools
+
+### Description
+- Open-source (Apache-2.0) offline cryptographic checker for signed MCP and A2A agent work logs, receipts, and bundles.
+- Features
+	- Single Rust `no_std` kernel (`qor-verify-core`) running identically in browser Wasm (`/check/`), CLI, Python, C99, and GitHub Actions (`actions/verify-action`)
+	- Post-quantum hybrid signatures (IETF RFC 10073 `mldsa65-ed25519-sha512`), DSSE envelopes, hardened canonical JSON, and Merkle session seals
+	- Strictly read-only, offline-by-default MCP stdio server (`qor-inspector-mcp`) with tool-pinning and taint-flow security checks
+	- Graded machine verdicts that state what was checked with explicit honest limits (no hosted account or upload required)
+
+### Links
+- [GitHub](https://github.com/ConWan30/qorhub)
+- [Offline Wasm Checker](https://conwan30.github.io/qorhub/check/)
+- [Release v2.0.0-rc.2](https://github.com/ConWan30/qorhub/releases/tag/v2.0.0-rc.2)
+</details>
+
+
 ## [React Agent](https://reactagent.io/)
 Open-source React.js Autonomous LLM Agent
 <details>
