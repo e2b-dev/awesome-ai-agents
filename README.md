@@ -1653,7 +1653,7 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 
 
 ## [Hail](https://github.com/hail-hq/hail)
-Give an AI agent phone, SMS & email
+Give your AI a real phone number and email inbox
 
 <details>
 
@@ -1663,7 +1663,9 @@ Give an AI agent phone, SMS & email
 Communication, Agent tooling, Open-source
 
 ### Description
-Give an AI agent phone, SMS & email — one remote MCP server exposing call, email, and event tools, inbound and outbound, so an agent can actually reach people. Also usable via CLI, Python SDK, and OpenAPI. Self-hostable.
+- Give your AI a real phone number and email inbox. Run an AI receptionist or answering service, and handle calls, texts, and email with MCP, API, and webhooks.
+- One remote MCP server (`mcp.hail.so`), plus a CLI, a Python SDK, and a REST API.
+- Open source (AGPLv3) and self-hostable.
 
 ### Links
 - [GitHub](https://github.com/hail-hq/hail)
