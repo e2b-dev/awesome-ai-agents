@@ -1663,7 +1663,7 @@ Give your AI a real phone number and email inbox
 Communication, Agent tooling, Open-source
 
 ### Description
-- Give your AI a real phone number and email inbox. Run an AI receptionist or answering service, and handle calls, texts, and email with MCP, API, and webhooks.
+- Give your AI a real phone number and email inbox. Run an AI receptionist, support agent, sales agent, or personal assistant. Build on MCP, API, and webhooks.
 - One remote MCP server (`mcp.hail.so`), plus a CLI, a Python SDK, and a REST API.
 - Open source (AGPLv3) and self-hostable.
 
