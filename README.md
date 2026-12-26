@@ -1409,6 +1409,28 @@ Coding
 
 </details>
 
+## [Fusion](https://github.com/AustinPerfect/Fusion)
+Local multi-model AI coding workspace for macOS that orchestrates Codex (GPT), Antigravity (Gemini), DeepSeek, and 17 ACP agents in one native window
+
+<details>
+
+![Fusion Demo](https://raw.githubusercontent.com/AustinPerfect/Fusion/main/docs/images/demo.gif)
+
+### Category
+Coding, Multi-Agent
+
+### Description
+- Orchestrates **Codex (GPT)**, **Antigravity (Gemini)**, **DeepSeek**, and **17 ACP agents** (Claude Code, Copilot, OpenCode, Kimi, Qwen, etc.) in a single native macOS window.
+- Real-time **Smart Quota Routing** reads local subscription limits and offloads lightweight tasks to low-cost models automatically.
+- Supports native mid-turn live steering (`turn/steer`), bidirectional desktop history sync, dual-model review, a `⌘P` command palette, and a built-in preview browser with local dev-server detection.
+- 100% local — zero cloud proxy, zero extra API markup, open-source under GPL-3.0.
+
+### Links
+- **GitHub:** [AustinPerfect/Fusion](https://github.com/AustinPerfect/Fusion)
+- **Releases (macOS DMG):** [Latest Release](https://github.com/AustinPerfect/Fusion/releases/latest)
+
+</details>
+
 ## [GeniA](https://github.com/genia-dev/GeniA)
 Engineering platform engineering AI team member
 
