@@ -2993,6 +2993,26 @@ General purpose
 
 </details>
 
+## [Aelunae](https://jiuyue0820.github.io/Aelunae/)
+Desktop AI assistant that accepts spoken corrections while working in a window you choose
+
+<details>
+
+### Category
+General purpose, Productivity
+
+### Description
+- Guides desktop tasks with spoken replies. For example, the user can select two of three files by saying their numbers. Permission requests still require manual confirmation.
+- Lets the user continue a conversation during a background task and review tracked file edits individually.
+- Test builds for Windows, macOS on Apple silicon, and Linux. Multi-select voice replies require the Windows or Mac R3 build and a local speech model.
+
+### Links
+- [Web](https://jiuyue0820.github.io/Aelunae/)
+- [Interactive example](https://jiuyue0820.github.io/Aelunae/try/)
+- [GitHub (GUI and selected core modules)](https://github.com/JiuYue0820/Aelunae)
+
+</details>
+
 ## [AGENTS.inc](https://www.agents.inc/)
 Agents for company/regulations, search&monitoring
 
