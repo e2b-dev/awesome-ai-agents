@@ -234,6 +234,30 @@ General purpose, Build your own, Multi-agent
 - [Tweet](https://twitter.com/wangchunshu/status/1702512370785100133)
 </details>
 
+## [Agents Upstairs](https://github.com/The-code-giant/agents-upstairs-community)
+Local-first illustrated AI agent office with SHA-256 source receipts, revision loops, and zero idle tokens (MIT)
+
+<details>
+
+![Image](https://www.agentsupstairs.com/manual/office.webp)
+
+### Category
+General purpose, Multi-agent, Productivity, Local-first
+
+### Description
+- **Three synchronized views**: Switch between Living Office (illustrated floor map), Focus (1-on-1 teammate chat + active brief), and Operations (department queues, source receipts, and automations) with zero AI calls on switch.
+- **Local-first SQLite architecture**: Runs on Node 22.23+ with built-in `node:sqlite`, loopback-only host (`127.0.0.1`), optional PostgreSQL/`pgvector` projection, and strict per-company workspace isolation (up to 50 seats per office).
+- **Verifiable SHA-256 source receipts & revision loops**: Share explicit local text/Markdown excerpts before a specialist runs; every draft includes a verifiable `Draft SHA-256` receipt, manager review, and revision loop prior to acceptance.
+- **Zero idle inference & isolated CLI pools**: Local SQLite heartbeats spend 0 AI tokens while idle; live runs execute through user-authenticated Codex CLI, Antigravity CLI, or local models with isolated quota pools and strict daily attempt/token limits.
+- **Scoped skills & human sign-off**: Supports GitHub `.md` personas, `skills.sh` packs, MCP connectors, and signed declarative workflows with zero package scripts executed and email/publishing/spending blocked by default.
+
+### Links
+- [Website](https://www.agentsupstairs.com)
+- [GitHub Repository](https://github.com/The-code-giant/agents-upstairs-community)
+- [Documentation](https://www.agentsupstairs.com/docs)
+- [70s Real Software Walkthrough (YouTube)](https://youtu.be/jC6Xp93y9Ks)
+</details>
+
 ## [AgentVerse](https://github.com/OpenBMB/AgentVerse)
 Platform for task-solving & simulation agents
 <details>
