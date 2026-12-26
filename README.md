@@ -2134,6 +2134,23 @@ General purpose
 
 </details>
 
+## [MuseFamily](https://github.com/lida408/muse-family)
+Zero-npm-dependency, local-first multi-account orchestrator for commanding 10–50+ isolated Meta Muse AI agents with autonomous Captain Mode, Round-2 Focus Queue, Fail-Closed proxy isolation, and native stdio MCP server.
+
+<details>
+
+### Category
+Multi-agent, Productivity, Orchestration, Open Source, MCP
+
+### Description
+MuseFamily (缪缪世家) runs 100% locally on Node.js 22+ built-ins (`node:sqlite`, `node:crypto`, `node:http`, `node:child_process`) with zero third-party npm packages and dedicated per-account Python sidecars. Designate a Captain agent to plan non-colliding subtasks, dispatch the squad concurrently, run review rounds, score deliverables (0–100), and clear simultaneous follow-up questions & cloud-computer approvals in seconds via a keyboard-driven Focus Queue. Credentials stay encrypted locally with AES-256-GCM + macOS Keychain, and proxies fail closed over `socks5h://`.
+
+### Links
+- [GitHub](https://github.com/lida408/muse-family)
+- [v1.0.0 Launch Videos & Release](https://github.com/lida408/muse-family/releases/tag/v1.0.0)
+
+</details>
+
 ## [MutahunterAI](https://github.com/codeintegrity-ai/mutahunter)
 MutahunterAI: Accelerate developer productivity and code security with our open-source AI
 
