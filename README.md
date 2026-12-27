@@ -255,6 +255,27 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [AI Council](https://github.com/arora-raghav/ai-council)
+Read-only multi-model council CLI to stress-test decisions, propositions, and code with blind peer critique and Devil's Advocate review
+
+<details>
+
+![Image](https://raw.githubusercontent.com/arora-raghav/ai-council/main/docs/assets/social-preview.png)
+
+### Category
+Multi-agent, Decision support, Coding
+
+### Description
+- Runs any proposition or immutable `--context` snapshot through independent Analyst, Critic, and Practical models plus a Coordinator
+- Enforces blind rotated peer critique (requiring a weakness even when agreeing) and an isolated Devil's Advocate pass to counter LLM sycophancy
+- Verifies `file:line` citations against a SHA-256 snapshot and outputs zero-JS static HTML decision logs (`report.html`, `index.html`, `report.md`)
+
+### Links
+- [GitHub](https://github.com/arora-raghav/ai-council)
+- [PyPI](https://pypi.org/project/ai-council-cli/)
+
+</details>
+
 ## [AI Legion](https://github.com/eumemic/ai-legion)
 Multi-agent TS platform, similar to AutoGPT
 
