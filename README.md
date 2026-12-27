@@ -4547,6 +4547,31 @@ Productivity, Build-your-own, Business intelligence
 
 </details>
 
+## [Krafta](https://krafta.ai/)
+Agents that take an idea from research to a running, profitable business
+
+<details>
+
+![image](https://krafta.ai/krafta_square.png)
+
+### Category
+Multi-agent, Coding, Productivity, Business intelligence
+
+### Description
+- Krafta is the engine Digideal uses to build its own products. A set of agents, each working from a written playbook, takes an idea through market research, naming and domain, design, build and deploy, payments, launch (ads, search, outreach) and day-to-day operation.
+- Each venture has a plan, a spending policy, a repository and a ledger. The agents do the work; one person makes the calls a person should make, mostly by replying to email.
+- A venture keeps being worked on until its revenue over the last 30 days exceeds its cost over the same period.
+- Early stage: Digideal is putting its own ideas through it first. Access is by request.
+- LLMs/model providers supported
+  - Anthropic (Claude Code / Claude Agent SDK)
+
+### Links
+- [Web](https://krafta.ai/)
+- [How it works (llms.txt)](https://krafta.ai/llms.txt)
+- [Request access](https://krafta.ai/request)
+
+</details>
+
 ## [Kusho](https://kusho.ai/)
 AI agent for API testing
 
