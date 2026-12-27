@@ -874,6 +874,25 @@ Exploration of Large Scale Language Model Society](https://ghli.org/camel.pdf)
 
 </details>
 
+## [Cargo-rattle](https://github.com/Zdgsd/rattle-pm)
+Package manager for proven code: verified building blocks for agents.
+
+<details>
+
+### Category
+Tools, Build, Verification
+
+### Description
+
+- **Provenance**: hands agents packages whose contracts are proof obligations, so proven code ships as a first-class artifact.
+- **Two halves**: Bazel fetch (crates.bzl, MODULE.bazel, BUILD) plus a Python CLI that builds, proves, and audits.
+- **Strength measured**: contract-mutate-rt mutation-tests the contracts themselves, so agents know how strong each guarantee is.
+
+### Links
+- [GitHub](https://github.com/Zdgsd/rattle-pm)
+</details>
+
+---
 ## [ChatArena](https://www.chatarena.org/)
 A chat tool for multi agent interaction
 
