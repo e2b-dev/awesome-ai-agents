@@ -4804,6 +4804,28 @@ Coding
 </details>
 
 
+## [N.O.A](https://github.com/bobbibob/N.O.A-platform)
+Self-hosted multi-agent studio: agents organized into departments and rooms
+<details>
+
+![image](https://raw.githubusercontent.com/bobbibob/N.O.A-platform/main/root/vid/brand/logo-seal-512.png)
+
+### Category
+Multi-agent, Build-your-own, General purpose
+
+### Description
+- A human gives a task to a lead agent, which routes it to department-head agents and then to worker agents.
+- Each agent has its own role and separate session; agents communicate in rooms and departments over a shared message bus and log work in a common task journal.
+- Module catalog shows the permissions a module requests before you install it.
+- Updates go through a canary and a smoke check, with automatic rollback on failure.
+- Web UI, PWA and Android client. Self-hosted on Debian/Ubuntu (Docker on macOS/Windows); bring your own model key, no telemetry.
+- Source-available: free to use, including commercially; modification is not allowed. Docs are in Russian for now.
+
+### Links
+- [GitHub](https://github.com/bobbibob/N.O.A-platform)
+</details>
+
+
 ## [Naut](https://www.naut.ai/)
 Build your own agents. In early stage
 <details>
