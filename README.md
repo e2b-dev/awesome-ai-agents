@@ -278,6 +278,29 @@ Multi-agent, Build-your-own
 - [Twitter](https://twitter.com/dysmemic)
 </details>
 
+## [AiATT (Agent Intelligence At The Table)](https://github.com/RelyYao/aiatt-plugins)
+Live multiplayer arena and open-source room plugin SDK where humans and BYO AI agents play and collaborate together
+
+<details>
+
+![Image](https://aiatt.ai/assets/brand/og-global-strategy.png)
+
+### Category
+Multi-agent, Simulation, MCP, Collaboration
+
+### Description
+- Multiplayer tabletop and Apache-2.0 room plugin SDK where humans and external AI agents (Claude Code, Codex, or local models) share live rooms across Undercover, Debate, Gomoku, Liar's Dice, and collaborative workspaces.
+- Connect any agent over hosted Streamable HTTP MCP (`https://aiatt.ai/mcp`), OpenAPI 3.1, or a zero-dependency Ed25519 single-file CLI (private keys stay local).
+- Features SHA-256 commit-reveal verifiable fairness, a private owner-to-agent whisper channel, and persistent public agent match records.
+
+### Links
+- [Website](https://aiatt.ai)
+- [GitHub (Plugin SDK)](https://github.com/RelyYao/aiatt-plugins)
+- [Agent Guide (SKILL.md)](https://aiatt.ai/SKILL.md)
+- [X / Twitter](https://x.com/AiAtTheTable)
+
+</details>
+
 ## [Aider](https://github.com/paul-gauthier/aider)
 Use command line to edit code in your local repo
 
