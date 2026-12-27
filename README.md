@@ -2081,6 +2081,27 @@ General purpose
 </details>
 
 
+## [Modelseed AI Extensions](https://github.com/uniteonline/modelseed-chrome-extensions)
+Suite of 6 lightweight MIT Manifest V3 browser AI agents and assistants (sidebar Page Agent, Vision screenshot solver, bilingual translator, review/resume/CSV tools) supporting local Ollama or multi-model APIs.
+
+<details>
+
+### Category
+Productivity, Coding, General purpose, Open Source
+
+### Description
+- 6 zero-dependency Manifest V3 browser extensions (~120 KB each) including an autonomous Page Agent with human-in-the-loop action confirmation, Vision screenshot solver, and bilingual DOM translator + YouTube summarizer
+- Runs 100% free with local Ollama (`http://localhost:11434`) or multi-model cloud APIs (Claude, GPT, DeepSeek, Gemini)
+- Built-in local Privacy Shield blocking 58+ banking, government, and password-manager domains before DOM capture (zero `<all_urls>` background permission)
+
+### Links
+- [GitHub](https://github.com/uniteonline/modelseed-chrome-extensions)
+- [Web](https://modelseed.dev/extensions/)
+- [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kfklfngedjemjhbekemckdfbjaemnmjc)
+
+</details>
+
+
 ## [Multiagent Debate](https://github.com/composable-models/llm_multiagent_debate)
 Implementation of a paper on Multiagent Debate
 
