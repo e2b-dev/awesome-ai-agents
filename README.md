@@ -1299,6 +1299,25 @@ Build-your-own (agent-builing frameworks and platforms), SDK for AI apps
 
 </details>
 
+## [emet-browser](https://github.com/kobima6813/emet-browser)
+A local browser for AI agents that checks whether each action really happened
+
+<details>
+
+### Category
+General purpose
+
+### Description
+- emet-browser is an MIT-licensed local browser for AI agents that runs on Linux.
+- After each step it checks the HTTP status of the requests the page sent, error and refusal messages, maintenance and sign-in pages, and covered controls.
+- A step is reported as success only when its effect was observed, so silent failures such as a save rejected by the server with HTTP 409 are reported as failures.
+- Returns a compact page map of readable text and usable controls instead of raw HTML.
+
+### Links
+- [GitHub](https://github.com/kobima6813/emet-browser)
+
+</details>
+
 ## [English Compiler](https://github.com/uilicious/english-compiler)
 Converting markdown specs into functional code
 
