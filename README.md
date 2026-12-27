@@ -2395,6 +2395,26 @@ Coding
 
 </details>
 
+## [Remote Control](https://github.com/Peteroooooooo/remote-control)
+Account-free, P2P-first cross-platform remote desktop, terminal, file transfer, and AI agent GUI control built in Rust over QUIC.
+
+<details>
+
+### Category
+Productivity, Coding
+
+### Description
+- Built in Rust on top of `iroh` (QUIC P2P with end-to-end encryption and optional self-hosted `rc-relay` server)
+- Gives AI coding agents (such as Claude Code and Codex) direct GUI desktop control, screen capture, UI tree inspection, remote shell, and file transfer via a built-in CLI and Skill
+- Supports hardware-accelerated low-latency desktop streaming (up to 4K 144fps, 4:4:4 chroma), virtual displays, privacy screen, and cross-platform access across Windows, Android, macOS, Linux, and iOS
+
+### Links
+- [GitHub](https://github.com/Peteroooooooo/remote-control)
+- [Interactive Demo](https://peteroooooooo.github.io/remote-control/?lang=en)
+- [Releases](https://github.com/Peteroooooooo/remote-control/releases/latest)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
