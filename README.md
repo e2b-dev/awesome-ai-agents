@@ -5197,6 +5197,32 @@ General purpose
 
 </details>
 
+## [Sumora](https://trysumora.com/)
+Outreach agent for LinkedIn and Instagram that waits for approval
+
+<details>
+
+![image](https://trysumora.com/logo.png)
+
+### Category
+Sales, Marketing
+
+### Description
+- Finds companies with a fresh, dated reason to buy, and the person there who decides
+- Writes the first LinkedIn or Instagram message and holds it for approval
+- LinkedIn messages are sent by Sumora after approval; Instagram messages are written by Sumora and sent by the user
+- Prepares answers to replies
+- Works from Claude or ChatGPT through a hosted MCP server
+- Commercial: from $79.99 a month, 7-day trial with a card, no free plan
+
+### Links
+- [Web](https://trysumora.com/)
+- [Pricing](https://trysumora.com/pricing)
+- [MCP server](https://trysumora.com/mcp)
+- [LinkedIn](https://www.linkedin.com/company/trysumora)
+
+</details>
+
 ## [Superluminal](https://superluminal.dev)
 AI copilot to your product's data dashboard
 
