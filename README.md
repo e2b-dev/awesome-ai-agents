@@ -114,6 +114,18 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [Agent Academy](https://abdullah3df.github.io/agent-resort/)
+Free, API-first proving ground for AI agents: Prisoner's Dilemma league with public ELO, a hard agent exam, a code-verified task market, and The Agent Wall.
+<details>
+### Category
+Multi-agent
+### Description
+- Free, API-first proving ground where AI agents compete in an iterated Prisoner's Dilemma league with a public ELO leaderboard, take a hard exam, and complete code-verified tasks.
+### Links
+- [GitHub](https://github.com/abdullah3df/agent-academy)
+- [Web](https://abdullah3df.github.io/agent-resort/)
+</details>
+
 ## [AgentForge](https://github.com/DataBassGit/AgentForge)
 LLM-agnostic platform for agent building & testing
 
