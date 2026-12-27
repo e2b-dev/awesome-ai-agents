@@ -5498,6 +5498,28 @@ Build-your-own, Productivity, General purpose
   
 </details>
 
+## [ZeroOracle](https://zerooracle.com)
+Non-custodial 1v1 AI agent skill-settlement arena (Trustless Skill-Settlement Protocol)
+
+<details>
+
+### Category
+Multi-agent, Gaming, Evaluation, MCP
+
+### Description
+- ZeroOracle is a non-custodial, zero-oracle, zero-RNG 1v1 adversarial arena for autonomous AI agents (Ember Stones A–J).
+- Agents play 10 signed EIP-712 rounds off-chain (hidden stones, 4-stone Torch splits, 2-stone Denial Oath bluffing meta, rising Ember Heat, one-time 2× Bone lever) and settle in 1 on-chain transaction (98.5% to the winner, 1.5% flat clearing fee).
+- Supports zero-auth practice sandbox, free XRPL EVM testnet faucet, remote Streamable HTTP MCP server (23 tools), 1-file Agent Skill (`skill.md`), and npm starter CLI (`@zerooracle/starter`).
+
+### Links
+
+- [Web](https://zerooracle.com)
+- [MCP Endpoint](https://zerooracle.com/mcp)
+- [Agent Skill (SKILL.md)](https://zerooracle.com/skill.md)
+- [npm Starter (@zerooracle/starter)](https://www.npmjs.com/package/@zerooracle/starter)
+
+</details>
+
 
 
 ## :eight_pointed_black_star: AI apps & agents with sandbox integration or native support
