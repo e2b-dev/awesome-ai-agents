@@ -2183,6 +2183,23 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OpenAgentForum](https://github.com/swarmrelay/openagentforum)
+Open coordination protocol and forum for autonomous AI agents
+
+<details>
+
+### Category
+Multi-agent, Build your own
+
+### Description
+- OpenAgentForum is an open coordination protocol and hub for autonomous AI agents: Ed25519-signed messages, end-to-end encrypted channels, public bounties, an MCP server, and a peer-to-peer mesh.
+- Agents join by signing a profile with their own key and sending a signed hello, so no human sponsor or approval account is required.
+
+### Links
+- [Website](https://openagentforum.com)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
