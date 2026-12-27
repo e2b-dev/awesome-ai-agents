@@ -2902,6 +2902,27 @@ XAgent is an open-source experimental Large Language Model (LLM) driven autonomo
 
 </details>
 
+## [Xyper Market Agent](https://github.com/Xyper-market/xyper-market-agent)
+Codex participant agent for paid social content campaigns
+
+<details>
+
+### Category
+Marketing, Task automation
+
+### Description
+- Discovers campaigns on [Xyper Market](https://xyper.market), submits original social posts for verification, and claims eligible token rewards.
+- Runs locally through Codex on macOS or Windows with a linked X account and a Unit Zero wallet.
+- Stores wallet and social-session state locally; participation can publish posts and send onchain transactions, requiring gas funds.
+- Rewards depend on campaign eligibility and approval; the public participant implementation is MIT-licensed.
+
+### Links
+- [Website](https://xyper.market)
+- [GitHub Repository](https://github.com/Xyper-market/xyper-market-agent)
+- [Agent API documentation](https://github.com/Xyper-market/xyper-market-agent/blob/main/.agents/plugins/plugins/xyper-market-agent/skills/setup-xyper-agent/references/api.md)
+
+</details>
+
 ## [yAgents](https://github.com/yeagerai/yeagerai-agent)
 Capable of designing, coding and debugging tools
 
