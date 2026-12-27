@@ -1363,6 +1363,25 @@ Build-your-own (agent-builing frameworks and platforms), SDK for AI apps, Multi-
 
 </details>
 
+## [FateOps](https://github.com/13817421906lsh-ctrl/FateOps)
+Open-core AI digital twin marketplace with judge-free Roundtable and zero-dependency MCP server
+
+<details>
+
+### Category
+Multi-agent
+
+### Description
+- Zero-dependency Node.js stdio MCP server (Node 18+) with tools `list_twins`, `hire_twin`, and `list_topics`.
+- Wrap `SKILL.md` blueprints or external Dify/Coze/n8n agents behind revocable `fo_lease_` API keys, with anti-extraction IP guards and OpenAI-compatible SSE streaming.
+
+### Links
+- [Web](https://fate-ops.vercel.app)
+- [GitHub](https://github.com/13817421906lsh-ctrl/FateOps)
+- [MCP guide](https://github.com/13817421906lsh-ctrl/FateOps/blob/main/docs/mcp-guide.md)
+
+</details>
+
 ## [Flowise](https://flowiseai.com/)
 Low code Agent builder
 
