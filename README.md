@@ -182,6 +182,26 @@ General purpose
 
 <!-- This is a comment that appears only in the raw text -->
 
+## [AgentMesh](https://github.com/AlanWPY/obsidian-agent-mesh)
+Local-first multi-agent mission control & session orchestrator inside Obsidian for coordinating Claude Code, Codex CLI, Gemini CLI, and Aider.
+
+<details>
+
+### Category
+Multi-agent, Productivity, Coding
+
+### Description
+
+- **Cross-vendor local CLI orchestration**: Bridges Claude Code, Codex CLI, Gemini CLI / Antigravity, Aider, and OpenCode over a human-readable Obsidian Markdown blackboard (`TASKS.md`, `HANDOFFS/`, `REVIEWS/`).
+- **Bidirectional session control**: Locates and resumes existing local sessions by UUID/CWD/title, with automatic fallback to `codex queue --thread` when a Codex desktop thread holds an active writer lock.
+- **One-sentence self-bootstrap**: Point any local agent at `AGENT_BOOTSTRAP.md` to auto-discover peer runtimes, install the shared orchestration skill safely (with `.bak` backups & `--rollback`), and register the plugin.
+- **Mission Control & Token Heatmap**: Dynamic weighted progress bars, clickable per-agent runtime/output inspector, `--readonly` peer review delegation, and a GitHub-style daily token heatmap calendar (`isDesktopOnly: false`, zero external CDN/pip/npm deps).
+
+### Links
+- [GitHub](https://github.com/AlanWPY/obsidian-agent-mesh)
+
+</details>
+
 ## [AgentPilot](https://github.com/jbexta/AgentPilot)
 Build, manage, and chat with agents in desktop app
 
