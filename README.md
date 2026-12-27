@@ -1639,6 +1639,32 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Hob Bot](https://github.com/hob-bot/hob-bot)
+Self-hosted personal AI agent team, cloud or local, with background jobs and a live cloud desktop browser.
+<details>
+
+![Image](https://raw.githubusercontent.com/hob-bot/hob-bot/main/docs/screenshots/en/home.png)
+
+### Category
+Personal assistant, General purpose, Productivity, Browser automation
+
+### Description
+- Runs a team of specialized personal AI agents that execute background jobs and scheduled check scripts, then report back when done.
+- Includes a containerized Linux cloud desktop browser with live view, human takeover, and domain-checked password autofill kept out of model context.
+- Connects to your own macOS, Windows, or Linux computers, delegates coding jobs to Claude Code/Codex/pi, and supports ACP for Zed and JetBrains.
+- Connects 324 plugins, arbitrary MCP servers, and 8 chat channels (Telegram, Slack, Discord, WhatsApp, LINE, Messenger, WeChat, Feishu).
+- Enforces configurable approval rules before sensitive actions such as outgoing messages or payments.
+
+### Links
+- [GitHub](https://github.com/hob-bot/hob-bot)
+- [Website](https://hob-bot.com/en/)
+- [Cloud](https://app.hob-bot.com)
+- [Plugin Market (324)](https://hob-bot.com/en/market/)
+- [License: Hob Community License (v2.0.0+, source-available), MIT (v1.33.0 and earlier)](https://github.com/hob-bot/hob-bot/blob/main/LICENSE)
+
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
