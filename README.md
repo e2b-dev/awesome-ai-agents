@@ -1023,6 +1023,19 @@ An AI code assistant from Sourcegraph that writes code and answers questions for
 
 </details>
 
+## [Commit Guardian](https://github.com/madiyarmoldakhmet-ai/cybersecyritybot)
+
+### Category
+Coding, Security
+
+### Description
+Local-first AI AppSec workspace, Proof-Carrying Self-Heal agent, Vision screenshot auditor, and MCP server (Claude Code / Cursor / Codex) combining 14 deterministic SAST, cross-file taint, secret, CVE, and git-history scanners with autonomous AttackDNA Dual-ML defense evolution. Available as a zero-signup web app, Python CLI, GitHub Action, and native desktop client for macOS, Windows, and Linux.
+
+### Links
+- [GitHub](https://github.com/madiyarmoldakhmet-ai/cybersecyritybot)
+- [Website](https://commit-guardian.onrender.com)
+- [Desktop Releases](https://github.com/madiyarmoldakhmet-ai/cybersecyritybot/releases/latest)
+
 ## [Continue](https://continue.dev/)
 Open-source autopilot for software development
 
