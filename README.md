@@ -320,6 +320,29 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Assieme](https://github.com/MoatCast/assieme)
+Mac app that runs Claude Code and Codex agents as one team
+
+<details>
+
+![Image](https://raw.githubusercontent.com/MoatCast/assieme/main/assets/readme/overview.gif)
+
+### Category
+Coding, Multi-agent
+
+### Description
+- Runs several Claude Code and Codex agents in parallel on one task, each in a live terminal and drawn as a pixel-art musician
+- Each agent that edits has its own git worktree and branch, a read-only reviewer checks the work, and tests run before a merge
+- After 10 minutes without progress, it asks the agent to try another way, then asks you
+- Free and open source (Apache-2.0), for Macs with Apple silicon
+
+### Links
+- [GitHub](https://github.com/MoatCast/assieme)
+- [Website](https://assieme.dev)
+- [Documentation](https://assieme.dev/docs/)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
