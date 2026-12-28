@@ -2725,6 +2725,27 @@ Vanna is an Open-Source Python-based AI SQL agent trained on your schema that wr
 
 </details>
 
+## [Verovo](https://github.com/roy-tong/Verovo)
+Buyer-side AI agent spend verification, Proof Bundle auditor, and zero-pay-to-play tool/search benchmark
+
+<details>
+
+### Category
+Observability, Cost & Billing Verification, Evaluation, FinOps
+
+### Description
+- Open-source local-first CLI, MCP server, and zero-upload browser checker (`MIT`, 477+ GitHub stars) that verifies AI agent token/tool bills and task delivery Proof Bundles from the buyer side
+- Reconciles Claude Code JSONL, Codex rollouts, and OpenTelemetry GenAI traces locally without uploading code or prompts — catching multi-block `2x–5x` double counting, `1h` prompt-cache pricing mismatches, and compacted `token_count` re-emissions (110+ open-source trackers audited, 17+ upstream fix PRs merged)
+- Benchmarks multi-step search & tool routes (`verovo route-bench`) and counterfactual source influence (`verovo content-audit`) by verified retained task outcomes (`CPAO`)
+
+### Links
+- [GitHub](https://github.com/roy-tong/Verovo)
+- [Web](https://roy-tong.github.io/ovo/verovo/en.html)
+- [30s Zero-Upload Bill Check](https://roy-tong.github.io/ovo/verovo-check/en.html)
+- [110+ Tool Accuracy Benchmark](https://roy-tong.github.io/ovo/benchmark/en.html)
+
+</details>
+
 ## [Voyager](https://voyager.minedojo.org/)
 LLM-powered lifelong learning agent in Minecraft
 <details>
