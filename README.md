@@ -5347,6 +5347,30 @@ Coding
   
 </details>
 
+## [Vendo AI](https://vendo-ai.com/)
+Digital employees for sales and service, plus Vendo SDR for buying-signal search
+
+<details>
+
+![image](https://vendo-ai.com/images/2025/10/cropped-logo_Vendo_ai.png)
+
+### Category
+Sales, Marketing, Customer support
+
+### Description
+- Digital employees (AI agents that do a whole job): a sales manager, a phone sales manager, a website assistant, a meeting assistant for Google Meet and Zoom, a cold outreach manager, a social media manager and a financier
+- The phone sales manager calls in a natural voice from your script; the website assistant talks to visitors by chat and voice, answers from your pages and also answers in Telegram and WhatsApp
+- Vendo SDR reads your website, builds your ideal customer profile and runs 24 signal hunters (job boards, company registries, funding news, LinkedIn activity, tech-stack changes and public posts) to find companies that show a buying signal, then matches each signal to the person who decides
+- Replies land in a free built-in CRM; developers get a public REST API and an MCP server
+
+### Links
+- [Web](https://vendo-ai.com/)
+- [Digital employees](https://vendo-ai.com/digital-employees/)
+- [Vendo SDR](https://vendo-ai.com/vendo-sdr/)
+- [API and MCP](https://vendo-ai.com/api-mcp/)
+- [LinkedIn](https://www.linkedin.com/company/111051464/)
+
+</details>
 ## [Vortic](https://www.vortic.ai/)
 AI agent helping Insurance Sales and Claims
 
