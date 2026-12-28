@@ -2283,6 +2283,27 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Pawly](https://github.com/dustin-aploy/pawly)
+~20ms Agent System 1 action co-processor (Core AWM) with deterministic write-approval gates and zero-source-upload SDK
+
+<details>
+
+### Category
+Agent Infrastructure
+
+### Description
+Pawly is an Apache-2.0 Python SDK, CLI, and zero-YAML MCP server that acts as a ~20ms action co-processor (Core AWM) alongside your existing LLM runtime (LangGraph, OpenAI Agents SDK, CrewAI, or custom Python loops).
+- Chains routine multi-step read tool paths directly without waking your flagship LLM on every step
+- Enforces deterministic allow / review / block write-approval gates with signed receipts and a 6-rule startup Skill Contract validator
+- Zero source upload: handler source code, local data, and BYOM keys stay inside your runtime
+- Reproducible τ³-bench evaluation submitted in sierra-research/tau2-bench PR #902 (under review)
+
+### Links
+- [GitHub](https://github.com/dustin-aploy/pawly)
+- [Live Explorer & Docs](https://developer.aploy.ai/pawly)
+- [PyPI](https://pypi.org/project/pawly/)
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
