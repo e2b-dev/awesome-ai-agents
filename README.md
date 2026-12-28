@@ -5361,7 +5361,7 @@ Coding
 </details>
 
 ## [Vendo AI](https://vendo-ai.com/)
-AI SDR and sales agents that find buyers from live buying signals
+Digital employees for sales and service, plus Vendo SDR for buying-signal search
 
 <details>
 
@@ -5371,16 +5371,17 @@ AI SDR and sales agents that find buyers from live buying signals
 Sales, Marketing, Customer support
 
 ### Description
-- Vendo SDR reads your website, builds your ideal customer profile and runs 20 signal hunters (job boards, company registries, funding news, LinkedIn, GitHub, maps and the open web) to find companies that show a buying signal right now
-- For each company it finds the decision-maker, checks them against the profile (Fit, Uncertain, Not a fit) and writes the first email and LinkedIn message around the signal
-- AI agents answer website visitors by text or voice, make and take phone calls, and join Google Meet calls when invited
-- Replies from every channel land in a free built-in CRM; the platform is also available over a public API and an MCP server
+- Digital employees (AI agents that do a whole job): a sales manager, a phone sales manager, a website assistant, a meeting assistant for Google Meet and Zoom, a cold outreach manager, a social media manager and a financier
+- The phone sales manager calls in a natural voice from your script; the website assistant talks to visitors by chat and voice, answers from your pages and also answers in Telegram and WhatsApp
+- Vendo SDR reads your website, builds your ideal customer profile and runs 24 signal hunters (job boards, company registries, funding news, LinkedIn activity, tech-stack changes and public posts) to find companies that show a buying signal, then matches each signal to the person who decides
+- Replies land in a free built-in CRM; developers get a public REST API and an MCP server
 
 ### Links
 - [Web](https://vendo-ai.com/)
-- [How the AI SDR works](https://vendo-ai.com/ai-sdr/)
+- [Digital employees](https://vendo-ai.com/digital-employees/)
+- [Vendo SDR](https://vendo-ai.com/vendo-sdr/)
 - [API and MCP](https://vendo-ai.com/api-mcp/)
-- [LinkedIn](https://www.linkedin.com/company/vendo-ai/)
+- [LinkedIn](https://www.linkedin.com/company/111051464/)
 
 </details>
 ## [Vortic](https://www.vortic.ai/)
