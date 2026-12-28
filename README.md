@@ -1696,6 +1696,26 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
+## [Kylrix](https://github.com/Kylrix/kylrix)
+Local-first workspace with persistent memory and encrypted vault for AI agents
+
+<details>
+
+### Category
+Tool for agents, Memory management
+
+### Description
+- Local-first workspace for ideas, goals, events, forms, flows, chats, and an encrypted vault, accessible to AI agents over MCP.
+- Hosted at https://kylrix.tech or self-hosted with one Node 22 container and SQLite.
+- Supports OAuth 2.1 for the hosted MCP endpoint.
+
+### Links
+- [Website](https://kylrix.tech)
+- [Documentation](https://kylrix.tech/docs/mcp)
+- [GitHub](https://github.com/Kylrix/kylrix)
+
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
