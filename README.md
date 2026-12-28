@@ -2196,6 +2196,28 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [OGAC](https://console.getoffgridai.co)
+Done-for-you business automation for small firms
+
+<details>
+
+### Category
+Productivity, General purpose
+
+### Description
+- Small firms describe a chore in plain words, and OGAC's agents build the automation and run it
+- Covers client intake, chasing documents and invoices, inbox sorting and weekly reports
+- The AI runs on zero-retention models, so client data isn't kept
+- Free to run on your own server for up to 25 people; a managed plan is paid
+- Source-available licence (Source-Available License 1.0)
+
+### Links
+- [Website](https://console.getoffgridai.co)
+- [GitHub](https://github.com/off-grid-ai/OGAC)
+</details>
+
+
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
