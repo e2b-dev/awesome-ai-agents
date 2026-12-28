@@ -5487,22 +5487,25 @@ Science, Productivity, Business intelligence
 </details>
 
 ## [YPipe](https://ypipe.com)
-Local-first neuro-symbolic knowledge graph and agentic workflow workspace
+Local-first neuro-symbolic AI agent platform with deterministic rule verification, local knowledge graphs, and MCP
 
 <details>
 
 ### Category
-Productivity, Research, General purpose
+Productivity, Research, General purpose, Healthcare
 
 ### Description
-- Local-first desktop workspace (macOS, Windows, Linux) combining an Apache-2.0 INT8 ONNX entity-and-relation extractor with a local knowledge graph and LLM agent workflows.
-- Extracts typed entities, directional relations, and W3C Schema.org JSON-LD graphs from unstructured documents with exact character offsets on CPU.
-- Exposes scoped graph context to local and external agents via Model Context Protocol (MCP) without uploading raw workspace corpora to cloud providers.
+- Local-first desktop workspace (macOS, Windows, Linux) combining local models (800M–32B) and an Apache-2.0 INT8 ONNX entity-and-relation extractor with deterministic symbolic rule & RDF ontology execution (`YPipe Manifold Engine`).
+- Extracts typed entities, directional relations, and W3C Schema.org JSON-LD graphs from unstructured documents with exact character offsets on CPU (`KnowledgePipes` & `SmartPipes` workflows).
+- Exposes scoped graph context and verified reasoning modules to local and external agents via local or remote Model Context Protocol (`https://ypipe.com/mcp`) without uploading raw workspace corpora to cloud providers.
+- Ships with the open `CC-BY-4.0` [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) catalog of neuro-symbolic clinical KnowledgeModules.
 
 ### Links
 - [Web](https://ypipe.com)
 - [GitHub](https://github.com/iunera/ypipe)
-- [Hugging Face (Open-Weights Extractor)](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor)
+- [Open Medical Reasoning (CC-BY-4.0 Catalog)](https://github.com/neurosymbolic-ai/open-medical-reasoning)
+- [MCP Endpoint](https://ypipe.com/mcp)
+- [Hugging Face (Apache-2.0 Extractor)](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor)
 
 </details>
 
