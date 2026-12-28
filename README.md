@@ -1902,6 +1902,19 @@ L2MAC is a multi-agent generation framework that, a single input prompt can gene
 </details>
 
 
+
+## [lxmone-mcp-server](https://github.com/wyun100/lxmone-mcp-server)
+
+### Category
+Multimodal Video & Image Generation (MCP Server / Dify Plugin / n8n Node)
+
+### Description
+Open-source (MIT) MCP server (Streamable HTTP & stdio), Official Dify Marketplace plugin, ComfyUI custom nodes, and n8n community node giving AI agents unified OpenAI-compatible access to ByteDance Seedance 2.6 (up to 4K), Alibaba Wan 3.0, Kling 4.5, MiniMax H3, and Seedream 5.5 with idempotent async polling and zero-auth live USD pricing.
+
+### Links
+- [GitHub (MCP Server)](https://github.com/wyun100/lxmone-mcp-server)
+- [Official Dify Marketplace Plugin](https://marketplace.dify.ai/plugin/wyun100/lxmone_video_api)
+- [Live Video API Cost Calculator](https://lxmone.xyz/tools/ai-video-api-cost-calculator)
 ## [Maige](https://maige.app)
 Natural-language workflows for your GitHub repo.
 
