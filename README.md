@@ -510,7 +510,7 @@ General purpose, Productivity
 
 ### Links
 - [Tweet](https://twitter.com/yoheinakajima/status/1652732735344246784)
-- [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyBeeAGI.py)
+- [GitHub](https://github.com/yoheinakajima/babyagi_archive/blob/main/classic/BabyBeeAGI.py)
 - [Replit](https://replit.com/@YoheiNakajima/BabyBeeAGI?v=1)
 - Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
 
@@ -548,7 +548,7 @@ General purpose
 
 ### Links
 - [Tweet](https://twitter.com/yoheinakajima/status/1657448504112091136)
-- [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyCatAGI.py)
+- [GitHub](https://github.com/yoheinakajima/babyagi_archive/blob/main/classic/BabyCatAGI.py)
 - [Replit](https://replit.com/@YoheiNakajima/BabyCatAGI)
 - Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
 
@@ -578,7 +578,7 @@ General purpose
 
 ### Links
 - [Tweet](https://twitter.com/yoheinakajima/status/1666313838868992001)
-- [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyDeerAGI.py)
+- [GitHub](https://github.com/yoheinakajima/babyagi_archive/blob/main/classic/BabyDeerAGI.py)
 - [Replit](https://replit.com/@YoheiNakajima/BabyDeerAGI)
 - Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
 
@@ -603,7 +603,7 @@ General purpose
 
 ### Links
 - [Tweet](https://twitter.com/yoheinakajima/status/1678443482866933760)
-- [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyElfAGI/main.py)
+- [GitHub](https://github.com/yoheinakajima/babyagi_archive/blob/main/classic/BabyElfAGI/main.py)
 - [Replit](https://replit.com/@YoheiNakajima/BabyElfAGI)
 - Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
 
@@ -635,7 +635,7 @@ General purpose, Coding
 </details>
 
 
-## [BabyFoxAGI](https://github.com/yoheinakajima/babyagi/tree/main/classic/babyfoxagi)
+## [BabyFoxAGI](https://github.com/yoheinakajima/babyagi_archive/tree/main/classic/babyfoxagi)
 Mod of BabyAGI with a new parallel UI panel
 
 
