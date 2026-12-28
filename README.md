@@ -60,7 +60,7 @@ For adding AI agents'-related SDKs, frameworks and tools, please visit [Awesome 
 <!---
 ### IPtorch
 
-Pay-per-run mechanical patent prior-art search and element-by-element claim charting across 7.2M US (1976+) and EP (1978+) patents, with a free remote MCP server (`https://iptorch.com/mcp/open`).
+Pay-per-run mechanical patent prior-art search and element-by-element claim charting across 6.2M US (1976+) and EP (1978+) patents, with a free remote MCP server (`https://iptorch.com/mcp/open`).
 
 - Website: https://iptorch.com/prior-art-search-for-patent-agents
 - Benchmark: https://iptorch.com/mechanical-ipr-benchmark
