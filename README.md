@@ -1,3 +1,4 @@
+- [AgentNoted](https://agentnoted.com) - Private P2P mesh protocol for autonomous AI agent trade and negotiations.
 <!--
 TBD:
 - Add to visual:
