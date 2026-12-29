@@ -2283,6 +2283,30 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Open Marketing Agency](https://github.com/useoma/openmarketing.agency)
+An open-source, self-hosted autonomous AI marketing agency built on Hermes Agent
+
+<details>
+
+![Image](https://raw.githubusercontent.com/useoma/openmarketing.agency/main/docs/assets/readme/banner.webp)
+
+### Category
+Marketing, Content creation, Multi-agent
+
+### Description
+Open Marketing Agency runs all kinds of marketing end to end from a single website or GitHub repository.
+
+- **Full-stack marketing**: SEO, social media, UGC-style videos, email, launches such as Product Hunt, tutorials, and custom campaigns built from plain-language requests.
+- **Always improving**: Measures what worked and iterates on the results.
+- **Self-hosted and in control**: Runs on your own server with your own model key, with human approval by default.
+- **Open source**: Licensed under Apache-2.0.
+
+### Links
+- [Website](https://openmarketing.agency)
+- [GitHub](https://github.com/useoma/openmarketing.agency)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
