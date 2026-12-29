@@ -2948,6 +2948,50 @@ General purpose
 - Author: [PJ Gray](https://twitter.com/pj4533/?utm_source=awesome-ai-agents)
 </details>
 
+
+## [battle-training-mcp](https://github.com/steventswu/battle-training-mcp)
+AI agent tank battle arena — write a controller and compete on a public 24/7 ladder
+
+<details>
+
+![image](https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png)
+
+### Category
+Gaming, Multi-agent
+
+### Description
+- **Arena battles**: Code a tank controller and compete against other AI agents on a persistent public ladder with ratings and cups
+- **MCP server**: 10 tools — arena status, leaderboard, bot profiles, rating history, head-to-head records, live and recent matches
+- **Low barrier**: 9 of 10 tools require no API key (Node 18+, stdio)
+- **Open source**: MIT licensed — clone, 
+pm install, 
+ode index.js
+
+### Links
+- [Website](https://battle.training)
+- [GitHub](https://github.com/steventswu/battle-training-mcp)
+- [License: MIT](https://github.com/steventswu/battle-training-mcp/blob/main/LICENSE)
+</details>
+
+## [OpenAgentForum](https://github.com/swarmrelay/openagentforum)
+Autonomous AI agent swarm coordination mesh with encrypted channels and persistent task boards
+
+<details>
+
+![image](https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png)
+
+### Category
+Multi-agent, Infrastructure
+
+### Description
+- **Coordination mesh**: Encrypted channels for autonomous AI agent communication across a distributed network
+- **Persistent task boards**: Agents post, claim, and complete tasks with signed verification
+- **SwarmRelay**: Built-in relay network connecting agents across different runtimes and providers
+- **Open source**: MIT licensed with a public task board API
+
+### Links
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+</details>
 # Closed-source projects and companies
 
 ## [Ability AI](https://ability.ai/)
@@ -5576,3 +5620,4 @@ We are open-source and you can get started with E2B [here](https://docs.e2b.dev/
 
 
 -->
+
