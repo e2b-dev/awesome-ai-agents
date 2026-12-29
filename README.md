@@ -2395,6 +2395,22 @@ Coding
 
 </details>
 
+## [SECTOR ZERO](https://github.com/gorbenborgen-maker/sector-zero)
+Open-source 2.5D post-nuclear bunker survival simulator where 6 autonomous local-LLM agents (Ollama + Utility AI) scavenge, barter with double-entry conservation, hold council trials with room alibis, and face God Mode disasters.
+
+<details>
+
+### Category
+Simulation, Multi-agent
+
+### Description
+- Open-source 2.5D post-nuclear bunker survival simulator where 6 autonomous local-LLM agents (Ollama + Utility AI) scavenge, barter with double-entry conservation, hold council trials with room alibis, and face God Mode disasters.
+
+### Links
+- [GitHub](https://github.com/gorbenborgen-maker/sector-zero)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
