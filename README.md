@@ -5589,4 +5589,4 @@ We are open-source and you can get started with E2B [here](https://e2b.dev/docs?
 
 
 -->
-- [BenchGecko Agents](https://benchgecko.ai/agents) - AI agent leaderboard tracking 165 agents with SWE-bench, GAIA, OSWorld, and tau-bench scores. GitHub momentum tracking for fastest risers.
+- [BenchGecko Agents](https://benchgecko.ai/agents) - AI coding agents compared: SWE-bench results with their sources, GitHub stars and the models they run.
