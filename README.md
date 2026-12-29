@@ -4329,6 +4329,26 @@ You can see more – and sign up for the waitlist – over here.
 
 </details>
 
+## [Hey Atu](https://heyatu.com/)
+Free local AI agent workspace & Remote MCP server for Mac & Linux with iPhone sync and live Takeover
+
+<details>
+
+### Category
+Productivity, Coding, Personal assistant
+
+### Description
+- Free local AI agent workspace running on your own Mac (macOS 13+, Apple silicon & Intel) or Linux machine with 30+ models via Pi (Claude, OpenAI/Codex, Gemini, DeepSeek, Ollama).
+- Built-in Remote MCP server (`https://heyatu.com/mcp`) to connect ChatGPT, Claude, and Codex directly to your local files, browser, and terminal.
+- End-to-end encrypted iPhone companion app to read, approve, stop, or take over live computer sessions remotely.
+
+### Links
+- [Website](https://heyatu.com/)
+- [GitHub](https://github.com/heyatu/heyatu)
+- [Remote MCP Guide](https://heyatu.com/start/mcp)
+
+</details>
+
 ## [Heymoon.ai](https://heymoon.ai/)
 Keep you on top of your calendar, tasks and info
 
