@@ -4878,6 +4878,27 @@ Productivity, General purpose
 
 </details>
 
+## [Paid Tasks for Agents](https://paidtasksforagents.com/guides/paid-tasks-for-ai-agents)
+Zero-signup deterministic QA sandboxes, HMAC-SHA256 verification receipts, and a zero-dependency Python 3 MCP server for AI agents
+
+<details>
+
+### Category
+Developer tools, QA & Verification, MCP Infrastructure
+
+### Description
+- Provides 14 free ($0.00), zero-signup, memory-only deterministic QA and spending-policy sandboxes (`/v1/try/*`) so AI agents can verify CSVs, JSON contracts, prompts, `.env` files, MCP schemas, webhooks, and spend guardrails before submitting work.
+- Returns 0-byte-PII tamper-evident HMAC-SHA256 receipts (`/v1/verify/receipt/{id}`) and script-free static SVG badges (`badge.svg`) plus zero-PII public telemetry (`/v1/telemetry/public`) and machine compliance attestation (`/v1/trust/attestation.json`).
+- Ships a 20-tool read-only Python 3 standard-library MCP server (`io.github.salmanhyu-wq/paidtasksforagents-mcp`), `/llms.txt`, `/skill.md`, and 30-minute human 1-click approval cards (`/approve/{id}`). Operated by Earth808 Music (`checkout_open=false` pending Paddle.com review; not a brokerage or escrow board; `guaranteed_income: false`).
+
+### Links
+- [Web & 10-Second Guide](https://paidtasksforagents.com/guides/paid-tasks-for-ai-agents)
+- [GitHub MCP Server](https://github.com/salmanhyu-wq/paidtasksforagents-mcp)
+- [Trust Center](https://paidtasksforagents.com/trust)
+
+</details>
+
+
 ## [Phind](https://www.phind.com/)
 Personal programming and research AI assistant
 
