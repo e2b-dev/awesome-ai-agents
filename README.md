@@ -320,6 +320,28 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Align](https://github.com/kevinflynn0503/align)
+Coordinate parallel local AI coding CLIs across isolated Git worktrees on macOS
+
+<details>
+
+![Image](https://raw.githubusercontent.com/kevinflynn0503/align/main/docs/images/channel-en-dark.png)
+
+### Category
+Coding, GitHub, Multi-agent orchestration
+
+### Description
+- Organizes coding work into projects and channels backed by plain-text `.work/nodes.yaml`, `modules/*.md`, and `decisions/*.md` inside your local Git repository
+- Dispatches independent code-writing tasks to Claude Code, Codex, OpenCode, Cursor Agent, Hermes Agent, and 6 other local CLIs in separate Git worktrees without modifying `~/.claude` or `~/.codex`
+- Collects permission prompts and questions in one Blackboard `Needs you` queue, sealing finished runs as candidate commits with check output and diff review before merge
+
+### Links
+- [Website](https://align-site.pages.dev/)
+- [GitHub](https://github.com/kevinflynn0503/align)
+- Author: [Kevin](https://github.com/kevinflynn0503) (GitHub)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
