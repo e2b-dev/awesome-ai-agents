@@ -4899,6 +4899,29 @@ Coding, research
 
 </details>
 
+## [Postkey](https://postkey.pro/)
+Agentic social media scheduling and official-API Instagram, Messenger, and X DM automation with a hosted OAuth 2.1 MCP server
+
+<details>
+
+![image](https://postkey.pro/postkey-512.png)
+
+### Category
+Marketing, Social Media, Productivity
+
+### Description
+- Postkey lets AI assistants (Claude, ChatGPT, Cursor, Grok, OpenClaw) schedule posts across 21 social networks and build comment-to-DM, follow-gate, and email-capture automations over official platform APIs.
+- Ships a hosted Streamable HTTP OAuth 2.1 MCP server (`https://postkey.pro/mcp`, 41 tools, 6 skills) live in both Claude's and ChatGPT's official plugin directories.
+- Protects against prompt injection in live DMs and comments with untrusted-data isolation and human-in-the-loop approval queues by default.
+
+### Links
+- [Web](https://postkey.pro/)
+- [MCP Documentation](https://postkey.pro/docs/mcp)
+- [GitHub](https://github.com/Rabbithole-llc/postkey-mcp)
+- [X (Twitter)](https://x.com/postkeyhq)
+
+</details>
+
 ## [Powerdrill AI](https://powerdrill.ai/)
 AI agent that completes your data job 10x faster
 
