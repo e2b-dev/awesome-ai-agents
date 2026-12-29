@@ -2725,6 +2725,27 @@ Vanna is an Open-Source Python-based AI SQL agent trained on your schema that wr
 
 </details>
 
+## [VeriSwarm](https://github.com/noy23777/veriswarm)
+Zero-dependency 5-agent DAG web verification and tamper-evident SHA-256 evidence orchestrator running on Cloudflare Workers.
+
+<details>
+
+### Category
+Multi-agent, Research, Debugging
+
+### Description
+- Orchestrates five specialized agents (`PlannerAgent`, `ScoutAgent`, `InspectorAgent`, `GuardrailAuditorAgent`, `SynthesizerAgent`) in a deterministic DAG to run live HTTP, DOM, machine-manifest, and JSON Schema probes against public URLs
+- Enforces multi-vector SSRF defense (private/loopback/metadata IP blocking and redirect-hop re-validation), per-host circuit breakers, exponential backoff retries, and graceful fallback branches
+- Seals every tool call into a WebCrypto SHA-256 hash chain and strips uncited findings during auditing, with independent trace verification and baseline-vs-candidate regression diffs
+- Ships as a zero-runtime-dependency Cloudflare Worker ES module (MIT) with an interactive web UI and optional zero-storage BYOK LLM synthesis
+
+### Links
+- [GitHub](https://github.com/noy23777/veriswarm)
+- [Web](https://veriswarm.usesitemirror.com/)
+- [Architecture](https://github.com/noy23777/veriswarm/blob/main/ARCHITECTURE.md)
+
+</details>
+
 ## [Voyager](https://voyager.minedojo.org/)
 LLM-powered lifelong learning agent in Minecraft
 <details>
