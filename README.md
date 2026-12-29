@@ -2183,6 +2183,28 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [Odkan](https://github.com/tuncma/Odkan)
+Autonomous AI agent & OS operator for Android
+<details>
+
+ ![image](https://raw.githubusercontent.com/tuncma/Odkan/main/docs/images/Screenshot_0.png)
+
+### Category
+Mobile, Personal Assistant, OS Operator, Voice Agent
+
+### Description
+Odkan is an open-source, on-device autonomous Android agent built with Kotlin & Jetpack Compose. It combines Accessibility Service UI tree inspection with optional Shizuku ADB-level control, offline Vosk wake-word detection, and multi-provider LLM orchestration (Google Gemini, NVIDIA NIM, OpenAI, Anthropic, Groq, OpenRouter, Ollama).
+- Multi-step UI perception & autonomous execution without hardcoded coordinates or macros
+- Automatic API failover & key rotation across free-tier LLM profiles without losing session context
+- Bilingual Voice & UI (Turkish / English) with cross-language command-to-OS-UI execution
+- Local Room SQLite long-term memory and interactive confirmation/safety guards
+
+### Links
+- [GitHub](https://github.com/tuncma/Odkan)
+- [Releases (APK)](https://github.com/tuncma/Odkan/releases/tag/v0.1.1-beta)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
