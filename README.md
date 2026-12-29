@@ -5029,6 +5029,27 @@ Build-your-own
 
 </details>
 
+## [QuickRouter Desktop](https://quickrouter.ai/en/download)
+All-in-one AI coding assistant, 4K multimedia studio, and MCP desktop workspace
+
+<details>
+
+### Category
+Coding, General purpose, Generating apps
+
+### Description
+- Unified macOS and Windows desktop agent combining multi-model AI coding, local workspace automation, MCP server support, 4K image/video generation, and a 3D web game workshop.
+- Includes built-in models free for a limited time with a daily free quota, plus pay-as-you-go routing across 280+ OpenAI-, Anthropic-, and Gemini-compatible models.
+- Companion web workspace offers 1,200+ no-login interactive templates at [QuickRouter Studio](https://studio.quickrouter.ai/templates).
+
+### Links
+- [Web](https://quickrouter.ai/en/download)
+- [Live Model Pricing](https://quickrouter.ai/en/pricing)
+- [GitHub](https://github.com/YunSongMax/QuickRouter-Desktop)
+- [Docs](https://doc.quickrouter.ai/)
+
+</details>
+
 ## [Rebyte](https://rebyte.ai/)
 A Multi ai agents builder platform
 <details>
