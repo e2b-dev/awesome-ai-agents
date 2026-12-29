@@ -346,44 +346,31 @@ General purpose, Build your own, Multi-agent
 </details>
 
 ## [AutoGPT](https://agpt.co/?utm_source=awesome-ai-agents)
-Experimental attempt to make GPT4 fully autonomous
+Team of AI experts for research, content and sales
 
 <details>
 
-![Image](https://news.agpt.co/wp-content/uploads/2023/04/Logo_-_Auto_GPT-B-800x363.png)
+![Image](https://agpt.co/images/og/experts-v1.png)
 
 ### Category
 General purpose
 
 ### Description
-- An experimental open-source attempt to make GPT-4 fully autonomous, with >140k stars on GitHub
-- Chains together LLM "thoughts", to autonomously achieve whatever goal you set
-- Internet access for searches and information gathering
-- Long-term and short-term memory management
-- Can execute many commands such as Google Search, browse websites, write to files, and execute Python files and much more
-- GPT-4 instances for text generation
-- Access to popular websites and platforms
-- File storage and summarization with GPT-3.5
-- Extensibility with Plugins
-- "A lot like BabyAGI combined with LangChain tools"
-- Features added in release 0.4.0
-	- File reading
-	- Commands customization
-	- Enhanced testing
-
-<!--
-### Features added in release 0.4.0
-- File reading
-- Commands customization
-- Enhanced testing
--->
+- AutoGPT gives you a team of AI experts for research, content, sales, and operations
+- Work with a specialist directly, or ask Otto, the Head of AI, to coordinate several
+- Experts connect to your tools and run routines for recurring jobs
+- A visual builder composes workflows block by block when you want to define the steps yourself
+- Connects to apps and MCP servers, including Gmail, Google Sheets, Slack, Notion, HubSpot and GitHub
+- A marketplace of ready-made workflows, a REST API, and an MCP server for running workflows from your own code or an AI assistant
+- Use the managed cloud at agpt.co, or self-host the platform with Docker
 
 ### Links
 - [Twitter](https://twitter.com/Auto_GPT/?utm_source=awesome-ai-agents)
-- [GitHub](https://github.com/Significant-Gravitas/Auto-GPT/?utm_source=awesome-ai-agents)
+- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/?utm_source=awesome-ai-agents)
 - [Facebook](https://www.facebook.com/groups/1330282574368178/?utm_source=awesome-ai-agents)
 - [Linkedin](https://www.linkedin.com/company/autogpt/?utm_source=awesome-ai-agents)
-- [Discord](https://discord.gg/autogpt/?utm_source=awesome-ai-agents)
+- [Discord](https://discord.gg/autogpt?utm_source=awesome-ai-agents)
+- [License: PolyForm Shield 1.0.0 (source-available platform), MIT (classic)](https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE/?utm_source=awesome-ai-agents)
 - Author: [Significant Gravitas](https://twitter.com/SigGravitas/?utm_source=awesome-ai-agents)
 </details>
 
