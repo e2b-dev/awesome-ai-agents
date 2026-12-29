@@ -1456,6 +1456,7 @@ Computer use, Mobile, Open-source
 - v1.6.0 ships 66 MCP tools (`GHOST_MCP_PROFILE=skills-first` serves 17).
 - Skill Hub: 117 skills for 113 Android apps. A hard skill replays a route with no LLM.
 - Human-in-the-loop captcha solving: the agent fills the page, pauses and calls a person, the person solves it, the agent finishes.
+- Ghost 2.0 scored highest of four harnesses on MobileWorld on one model ([benchmark](https://ghostinthedroid.com/blog/ghost-2-0/)).
 - Install with `uvx --from ghost-in-the-droid android-agent-mcp` or `pip install ghost-in-the-droid`.
 
 ### Links
