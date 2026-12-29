@@ -5576,3 +5576,4 @@ We are open-source and you can get started with E2B [here](https://docs.e2b.dev/
 
 
 -->
+- [BenchGecko Agents](https://benchgecko.ai/agents) - AI coding agents compared: SWE-bench results with their sources, GitHub stars and the models they run.
