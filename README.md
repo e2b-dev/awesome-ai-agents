@@ -2948,6 +2948,20 @@ General purpose
 - Author: [PJ Gray](https://twitter.com/pj4533/?utm_source=awesome-ai-agents)
 </details>
 
+## [RankInPublic Agents](https://github.com/sonnet35/rankinpublic-agents)
+<img src="https://img.shields.io/github/stars/sonnet35/rankinpublic-agents" alt="GitHub Repo stars">
+
+### Category
+Marketing / Developer Tools
+
+### Description
+Open-source skill, zero-auth Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`), and A2A agent card enabling autonomous coding and growth agents to submit SaaS products to RankInPublic (DR 55) and verify backlinks without browser automation or API keys.
+
+### Links
+- [GitHub](https://github.com/sonnet35/rankinpublic-agents)
+- [Docs](https://rankinpublic.xyz/agents)
+- [MCP Endpoint](https://rankinpublic.xyz/mcp)
+
 # Closed-source projects and companies
 
 ## [Ability AI](https://ability.ai/)
