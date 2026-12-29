@@ -1308,7 +1308,7 @@ A local browser for AI agents that checks whether each action really happened
 General purpose
 
 ### Description
-- emet-browser is an MIT-licensed local browser for AI agents that runs on Linux.
+- emet-browser is an open-source local browser for AI agents that runs on Linux.
 - After each step it checks the HTTP status of the requests the page sent, error and refusal messages, maintenance and sign-in pages, and covered controls.
 - A step is reported as success only when its effect was observed, so silent failures such as a save rejected by the server with HTTP 409 are reported as failures.
 - Returns a compact page map of readable text and usable controls instead of raw HTML.
