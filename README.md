@@ -1639,6 +1639,30 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [Hangar](https://github.com/hangar-ops/hangar)
+Local-first control plane for scheduled Claude Code, Codex and Antigravity automations
+
+<details>
+
+### Category
+Productivity, Multi-agent
+
+### Description
+- Hangar runs AI-agent automations on your own computer on a schedule, on events or by hand.
+- Each run is confined to what its definition allows, checked by a safety probe of the AI tool's sandbox.
+- Every outward action is held as a draft you approve, and tripwires watch for prompt injection.
+- Works with Claude Code, Codex and Antigravity; knowledge packs and a local web UI; written in Rust, MIT OR Apache-2.0.
+
+
+### Links
+- [Documentation](https://hangar-ops.github.io/hangar/)
+- [Website](https://hangar-ops.github.io/)
+- [GitHub](https://github.com/hangar-ops/hangar)
+
+
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
