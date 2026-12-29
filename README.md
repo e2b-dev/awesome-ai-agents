@@ -3995,6 +3995,29 @@ Coding
 </details>
 
 
+## [Everpop](https://everpop.app)
+AI video clipping studio, REST API, and 18-tool remote MCP server for long-form recordings
+
+<details>
+
+![image](https://everpop.app/og.png)
+
+### Category
+Content creation, Video, Productivity
+
+### Description
+- Turns a creator's or agency's own uploaded video files and Google Drive recordings up to 12 hours into captioned 4K vertical YouTube Shorts, Instagram Reels, Facebook Reels, and TikTok inbox drafts using flat per-video allowances (never downloads from YouTube links)
+- Exports editable Final Cut Pro, Adobe Premiere Pro, and DaVinci Resolve timelines (FCPXML and EDL) alongside word-by-word captions in 9 native languages
+- Tracks measured 48-hour and 7-day YouTube Analytics receipts for eligible Shorts, plus public campaign engagement checks at https://everpop.app/verify
+- Includes an OpenAPI 3.1 REST API and an 18-tool Streamable HTTP MCP server (`https://everpop.app/api/mcp/mcp`) with OAuth 2.1 + PKCE or Bearer API key authentication
+
+### Links
+- [Web](https://everpop.app)
+- [Agent & MCP Docs](https://everpop.app/agents)
+- [Verify](https://everpop.app/verify)
+
+</details>
+
 ## [Factory](https://www.factory.ai/)
 Coding Droids for building software end-to-end
 
