@@ -1276,6 +1276,27 @@ Build-your-own
 
 </details>
 
+## [Droid](https://github.com/AlexanderDetkov/droid)
+Free, open-source AI agent for Android that uses your apps on a hidden screen
+
+<details>
+
+![Image](https://getdroid.app/media/card.png)
+
+### Category
+Personal assistant, Mobile, General purpose
+
+### Description
+- Free, open-source (GPL-3.0) Android app that operates your phone's real apps on a separate hidden virtual display, so you can keep using or lock your phone while it works.
+- Works with free OpenCode models (no account or API key), ChatGPT (Codex), Gemini (Antigravity), or Claude (Claude Code), plus scheduled/repeating tasks and voice input in 15 languages.
+- No root, no PC (Android 13+), no Droid servers; logins stay on your phone. Scores 92.3% on MobileWorld and 71.9% on KnowU-Bench.
+
+### Links
+- [GitHub](https://github.com/AlexanderDetkov/droid)
+- [Website](https://getdroid.app/)
+
+</details>
+
 ## [Eidolon](https://eidolonai.com/)
 Multi Agent SDK with pluggable, modular components
 
