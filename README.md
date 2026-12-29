@@ -461,6 +461,26 @@ HR, Business intelligence, Productivity
 - [Blog post](https://pub.towardsai.net/creating-a-mostly-autonomous-hr-assistant-with-chatgpt-and-langchains-agents-and-tools-1cdda0aa70ef)
 </details>
 
+## [B2B SDR Agent Template](https://github.com/iPythoning/b2b-sdr-agent-template)
+Open-source multi-agent B2B sales development (SDR) team for prospecting, lead qualification, research, and draft-first outreach across WhatsApp, Email, and Telegram.
+
+<details>
+
+### Category
+Sales, Multi-agent, Productivity, Open-source
+
+### Description
+- **Multi-agent B2B pipeline**: Modular roles for buyer discovery, company research, BANT qualification, and draft-first outreach with human approval guardrails.
+- **Agent-agnostic runtime**: Works with OpenClaw, Claude Code, Codex, Cursor, and Gemini CLI, supporting DeepSeek, Grok, and OpenAI-compatible models.
+- **Self-hosted or managed**: Self-host with full data control or run hosted via PulseAgent.
+
+### Links
+- [GitHub](https://github.com/iPythoning/b2b-sdr-agent-template)
+- [Live AX Audit & Hosted Platform](https://pulseagent.io/audit?utm_source=github-com-e2b-dev-awesome-ai-agents&utm_medium=oss_funnel&utm_campaign=b2b-sdr-agent-template_202612)
+- [Hermes Skill Pack](https://github.com/iPythoning/b2b-sdr-hermes-skill)
+
+</details>
+
 ## [BabyAGI](https://github.com/yoheinakajima/babyagi)
 A simple framework for managing tasks using AI
 <details>
