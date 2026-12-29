@@ -5080,6 +5080,25 @@ Content creation, Productivity, Research, Build-your-own (agent-builing framewor
 
 </details>
 
+## [RegisterHub](https://github.com/waw666waw666/RegisterHub)
+Zero-dependency Python framework for universal account registration automation with a web Studio workbench and autonomous AI agent.
+
+<details>
+
+### Category
+General purpose, Build-your-own (agent-building frameworks and platforms)
+
+### Description
+- RegisterHub is an open-source automation framework for authorized-environment form lifecycle verification and account workflow testing, built on Playwright with zero external dependencies.
+- Its built-in streaming AI agent probes a new site, writes an adapter, runs it, and self-heals from failure logs.
+- Ships with a local web Studio workbench, encrypted mailbox/proxy pools, and AGENTS.md/CLAUDE.md so external AI IDEs can deploy it in one sentence.
+
+### Links
+- [GitHub](https://github.com/waw666waw666/RegisterHub)
+- [Live Demo](https://waw666waw666.github.io/registerhub-demo/)
+
+</details>
+
 ## [Saga](https://saga.so/ai)
 Digital AI assistant for notes, tasks, and tools
 <details>
