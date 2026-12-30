@@ -182,6 +182,26 @@ General purpose
 
 <!-- This is a comment that appears only in the raw text -->
 
+## [AgentGuard & ShadowSave](https://open-vsx.org/extension/agentguard/agentguard-shadowsave)
+IDE loop-breaker, file-storm guard & shadow-git safety net for AI coding agents
+<details>
+
+![Image](https://raw.githubusercontent.com/haideng649-a11y/agent-tools-showcase/main/agentguard_demo.gif)
+
+### Category
+Coding, Developer Tools
+
+### Description
+- **Doom-Loop Breaker**: Detects when an AI coding agent edits the same file repeatedly without progress and intervenes before tokens or code are ruined.
+- **Shadow-Git Auto-Snapshots**: Automatically creates silent, isolated shadow-git checkpoints before risky AI edits for instant 1-click rollback.
+- **Workspace Guardrails**: Protects `.env`, secrets, and critical config files from accidental AI agent modification.
+- **Zero-Cloud Local Execution**: Runs 100% locally inside VS Code / Cursor / Windsurf / Antigravity / Open VSX IDEs.
+
+### Links
+- [Open VSX](https://open-vsx.org/extension/agentguard/agentguard-shadowsave)
+- [GitHub](https://github.com/haideng649-a11y/agent-tools-showcase)
+</details>
+
 ## [AgentPilot](https://github.com/jbexta/AgentPilot)
 Build, manage, and chat with agents in desktop app
 
