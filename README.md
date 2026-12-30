@@ -4975,6 +4975,25 @@ Build-your-own, no-code, web UI
 
 </details>
 
+## [PulseAgent](https://pulseagent.io/)
+Autonomous 24/7 B2B revenue agents and AI Search Visibility (GEO) readiness platform.
+
+<details>
+
+### Category
+Sales, Marketing, Customer Support, Productivity
+
+### Description
+- Runs instant 5-stage AI Search Visibility (GEO) & agent-readiness audits for any public website.
+- Deploys 24/7 autonomous B2B revenue advisors across Web Chat, WhatsApp, Telegram, and email to qualify leads and recover missed inquiries.
+
+### Links
+- [Website](https://pulseagent.io/)
+- [Free Live Audit](https://pulseagent.io/audit)
+- [GitHub](https://github.com/iPythoning)
+
+</details>
+
 ## [Q, ChatGPT for Slack](https://q-bot.suchica.com/)
 AI workforce on Slack for under-resourced SMEs
 
