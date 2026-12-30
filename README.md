@@ -1457,6 +1457,28 @@ General purpose
 
 </details>
 
+## [Giky API MCP & Agent Skills](https://github.com/GikyAPI/gikyapi-mcp)
+Open-source MCP server and 26 reusable agent skills giving AI coding agents unified access to 54+ generative video, image, and music models through one API key.
+
+<details>
+
+### Category
+Multimodal, Content creation, Developer tools, MCP
+
+### Description
+- Exposes a single Model Context Protocol (MCP) server (`gikyapi-mcp`) and 26 domain-specific `SKILL.md` agent workflows (`gikyapi-skills`) for Seedance, Veo 3.1, Sora 2, Kling, Runway, Flux, Nano Banana, and Suno.
+- Uses a two-stage submit-and-poll asynchronous architecture with idempotency keys, budget caps, and zero-charge failed-task guarantees.
+- Works out of the box with Claude Code, Cursor, Windsurf, LobeHub, and custom Python/TypeScript agent pipelines.
+
+### Links
+- [GitHub (MCP Server)](https://github.com/GikyAPI/gikyapi-mcp)
+- [GitHub (26 Agent Skills)](https://github.com/GikyAPI/gikyapi-skills)
+- [Website & API Catalog](https://gikyapi.com)
+- [LobeHub MCP Listing](https://lobehub.com/mcp/gikyapi-gikyapi-mcp)
+- [Glama MCP Listing](https://glama.ai/mcp/servers/@GikyAPI/gikyapi-mcp)
+
+</details>
+
 ## [GPT Discord](https://github.com/Kav-K/GPTDiscord)
 The ultimate AI agent integration for Discord
 
