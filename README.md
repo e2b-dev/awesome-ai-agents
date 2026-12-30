@@ -2395,6 +2395,30 @@ Coding
 
 </details>
 
+## [RightThere](https://github.com/HackX-IN/RightThere)
+Personal AI bots on your own computer that ask before they act
+
+<details>
+
+![image](https://raw.githubusercontent.com/HackX-IN/RightThere/main/website/assets/app.webp)
+
+### Category
+General purpose, Productivity
+
+### Description
+- A free desktop app for macOS (Apple Silicon) and Windows, where you run several bots with their own instructions and memory.
+- Bots keep schedules, use connected apps and MCP servers, browse the web, answer on Telegram and join Google Meet calls.
+- Sending, deleting, buying and publishing wait for your approval.
+- Runs on your Claude Code or Codex sign-in, an API key or a local model.
+- Apache-2.0 licence.
+
+### Links
+- [Web](https://hackx-in.github.io/RightThere/)
+- [GitHub](https://github.com/HackX-IN/RightThere)
+- [Microsoft Store](https://apps.microsoft.com/detail/9NLXNXJZN283)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
