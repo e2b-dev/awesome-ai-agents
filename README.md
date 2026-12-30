@@ -2395,6 +2395,19 @@ Coding
 
 </details>
 
+## [Synter](https://synterai.com)
+AI ad operations agents and MIT-licensed MCP server connecting 30+ paid media and analytics platforms (Google Ads, Meta, LinkedIn, Microsoft, Reddit, TikTok, X, Amazon, GA4, Shopify, and CRMs).
+
+### Category
+Marketing, Paid Media, Analytics
+
+### Description
+Run 60-second read-only wasted-spend audits, verify server-side CAPI/pixel tracking, and execute approval-gated multi-channel ad campaigns from Claude, ChatGPT, Gemini CLI, or Grok.
+
+### Links
+- [Website](https://synterai.com)
+- [GitHub](https://github.com/Synter-Media-AI/mcp-server)
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
