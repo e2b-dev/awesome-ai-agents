@@ -1953,6 +1953,27 @@ Magick is an AIDE for creating, deploying, scaling, and monetizing useful AI age
 
 </details>
 
+## [Manor AI](https://github.com/manor-os/manor-ai)
+AI agent workspaces for businesses
+
+<details>
+
+### Category
+Build-your-own, Productivity, Multi-agent
+
+### Description
+Manor AI builds AI agent workspaces for businesses.
+- Teams set up agents that work on their own documents, tasks and tools
+- Agents ask for human approval before they act on an outside system
+- Try it in the cloud, or run it locally with Docker Compose
+
+### Links
+- [GitHub](https://github.com/manor-os/manor-ai)
+- [Web](https://manorai.xyz)
+- [Docs](https://manor-os.github.io/docs/manor-ai/)
+
+</details>
+
 ## [MemFree](https://github.com/memfreeme/memfree)
 Open Source Hybrid AI Search Engine
 
