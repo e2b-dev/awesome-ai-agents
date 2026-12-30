@@ -4630,6 +4630,26 @@ Productivity
 - 
 </details>
 
+## [Luma by SAWM](https://github.com/SAWM-io/luma-phone-call-demo)
+French-speaking sales agent that uses Basira Liquid Memory to resume interrupted calls
+
+<details>
+
+### Category
+Sales
+
+### Description
+- In a simulated call, a customer can ask a product question, disconnect and answer a callback without repeating the question.
+- With the caller's consent, Basira compares a new voice sample with the enrolled voiceprint before Luma retrieves the earlier conversation.
+- The browser demo runs on macOS and requires Basira and DeepSeek credentials.
+
+### Links
+- [Basira Liquid Memory](https://basira.sawm.io/?lang=en)
+- [Mac setup guide](https://github.com/SAWM-io/luma-phone-call-demo/blob/main/SETUP.md)
+- [Simulated callback test record](https://github.com/SAWM-io/luma-phone-call-demo/blob/main/essais/reprise-apres-coupure-v5.json)
+
+</details>
+
 ## [Lutra AI](https://lutra.ai/)
 Platform for creating AI workflows and apps
 <details>
