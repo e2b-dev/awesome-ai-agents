@@ -1430,6 +1430,29 @@ Coding
 
 </details>
 
+## [Ghost](https://ferdousbhai.com/ghost)
+Local-first personal AI assistant over your mail, chats, calendar, notes, photos, and files
+
+<details>
+
+![Image](https://raw.githubusercontent.com/ferdousbhai/ghost/main/docs/preview.webp)
+
+### Category
+General purpose, Productivity
+
+### Description
+- Native Rust daemon (`ghostd`), terminal CLI (`ghost`), GTK4 prompt bar on Linux, SwiftUI `Ghost.app` on Apple Silicon Mac, and phone access over Tailscale.
+- Reads local mail, chats, calendar, reminders, notes, photos, code repos, and GitHub with clickable source cards.
+- Runs on-device models (Gemma 4 `ghost-agent-e2b` via `llama.cpp` or LiteRT-LM plus a 774 MiB CPU `ghost-decision-0.8b` router/veto) or fails over across installed Claude Code, Codex, and Gemini CLI subscriptions.
+- Supports up to 3 parallel lanes in one continuous thread and asks before sending messages, spending money, or deleting files.
+
+### Links
+- [Website](https://ferdousbhai.com/ghost)
+- [GitHub](https://github.com/ferdousbhai/ghost)
+- [Ghost Models](https://ferdousbhai.com/ghost-models)
+
+</details>
+
 ## [Godmode](https://godmode.space/)
 Inspired by AutoGPT and BabyAGI, with nice UI
 
