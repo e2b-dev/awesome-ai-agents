@@ -207,6 +207,24 @@ General purpose
   
 </details>
 
+## [agent-receptionist](https://github.com/usmamalik345/agent-receptionist)
+Multi-tenant AI receptionist for voice and chat, with a public demo for hotels and dental clinics
+
+<details>
+
+### Category
+Multi-agent, Customer support
+
+### Description
+- Answers questions using cited RAG results and refuses to answer when no source covers the question.
+- Books appointments or rooms only after the user confirms with a yes.
+- Keeps data isolated between tenants and ships with 22 sample tenants.
+
+### Links
+- [GitHub](https://github.com/usmamalik345/agent-receptionist)
+- [Demo](https://agent-receptionist.vercel.app/r/brightsmile-dental-clinic)
+</details>
+
 ## [Agents](https://github.com/aiwaves-cn/agents)
 
 Library/framework for building language agents
