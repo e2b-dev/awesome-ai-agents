@@ -34,7 +34,7 @@ Add to readme list:
 	</p>
 </h1>
 <h3 align="center">
-  Add <a href="https://e2b.dev/docs?ref=awesome-sdks&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents">Code Interpreter</a> to your AI App
+  Add <a href="https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents">Code Interpreter</a> to your AI App
 </h3>
 
 <h5 align="center">🌟 <a href="https://e2b.dev/ai-agents?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents">See this list in web UI</a></h5>
@@ -63,9 +63,9 @@ This list is made by the team behind [e2b](https://github.com/e2b-dev/e2b). E2b 
 --->
 
 ## Check out E2B - Code Interpreting for AI apps
-- Check out [Code Interpreter SDK](https://e2b.dev/docs?ref=awesome-sdk&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents)
+- Check out [Code Interpreter SDK](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents)
 - Explore examples in [E2B Cookbook](https://github.com/e2b-dev/e2b-cookbook)
-- Read our [docs](https://e2b.dev/docs?ref=awesome-sdks&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents)
+- Read our [docs](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents)
 - Contact us at [hello@e2b.dev](mailto:hello@e2b.dev) or [on Discord](https://discord.gg/35NF4Y8WSE). Follow us on [X (Twitter)](https://twitter.com/e2b)
 
 # Open-source projects
@@ -346,44 +346,31 @@ General purpose, Build your own, Multi-agent
 </details>
 
 ## [AutoGPT](https://agpt.co/?utm_source=awesome-ai-agents)
-Experimental attempt to make GPT4 fully autonomous
+Team of AI experts for research, content and sales
 
 <details>
 
-![Image](https://news.agpt.co/wp-content/uploads/2023/04/Logo_-_Auto_GPT-B-800x363.png)
+![Image](https://agpt.co/images/og/experts-v1.png)
 
 ### Category
 General purpose
 
 ### Description
-- An experimental open-source attempt to make GPT-4 fully autonomous, with >140k stars on GitHub
-- Chains together LLM "thoughts", to autonomously achieve whatever goal you set
-- Internet access for searches and information gathering
-- Long-term and short-term memory management
-- Can execute many commands such as Google Search, browse websites, write to files, and execute Python files and much more
-- GPT-4 instances for text generation
-- Access to popular websites and platforms
-- File storage and summarization with GPT-3.5
-- Extensibility with Plugins
-- "A lot like BabyAGI combined with LangChain tools"
-- Features added in release 0.4.0
-	- File reading
-	- Commands customization
-	- Enhanced testing
-
-<!--
-### Features added in release 0.4.0
-- File reading
-- Commands customization
-- Enhanced testing
--->
+- AutoGPT gives you a team of AI experts for research, content, sales, and operations
+- Work with a specialist directly, or ask Otto, the Head of AI, to coordinate several
+- Experts connect to your tools and run routines for recurring jobs
+- A visual builder composes workflows block by block when you want to define the steps yourself
+- Connects to apps and MCP servers, including Gmail, Google Sheets, Slack, Notion, HubSpot and GitHub
+- A marketplace of ready-made workflows, a REST API, and an MCP server for running workflows from your own code or an AI assistant
+- Use the managed cloud at agpt.co, or self-host the platform with Docker
 
 ### Links
 - [Twitter](https://twitter.com/Auto_GPT/?utm_source=awesome-ai-agents)
-- [GitHub](https://github.com/Significant-Gravitas/Auto-GPT/?utm_source=awesome-ai-agents)
+- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/?utm_source=awesome-ai-agents)
 - [Facebook](https://www.facebook.com/groups/1330282574368178/?utm_source=awesome-ai-agents)
 - [Linkedin](https://www.linkedin.com/company/autogpt/?utm_source=awesome-ai-agents)
-- [Discord](https://discord.gg/autogpt/?utm_source=awesome-ai-agents)
+- [Discord](https://discord.gg/autogpt?utm_source=awesome-ai-agents)
+- [License: PolyForm Shield 1.0.0 (source-available platform), MIT (classic)](https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE/?utm_source=awesome-ai-agents)
 - Author: [Significant Gravitas](https://twitter.com/SigGravitas/?utm_source=awesome-ai-agents)
 </details>
 
@@ -5521,11 +5508,11 @@ Build-your-own, Productivity, General purpose
 Superagent uses E2B as a [code execution tool](https://x.com/pelaseyed/status/1709592941226831916?s=20). To try Superagent with E2B, create a Code interpreter API and then select it for your agent to use.
 </details>
 
-### :eight_pointed_black_star: [OpenAI's Assistants](https://e2b.dev/docs/llm-platforms/openai/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents)
+### :eight_pointed_black_star: [OpenAI's Assistants](https://docs.e2b.dev/llm-platforms/openai/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents)
 <details>
 
 You can define actions for your AI assistant and E2B will automatically execute them inside a sandbox. This allows you to create powerful AI assistants with custom tools completely predefined by you.
-To [try the OpenAI Assistants with E2B](https://e2b.dev/docs/llm-platforms/openai?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents), you can follow our guide in [Python](https://e2b.dev/docs/llm-platforms/openai?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents#python) or [JavaScript](https://e2b.dev/docs/llm-platforms/openai?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents#java-script). 
+To [try the OpenAI Assistants with E2B](https://docs.e2b.dev/llm-platforms/openai?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents), you can follow our guide in [Python](https://docs.e2b.dev/llm-platforms/openai?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents#python) or [JavaScript](https://docs.e2b.dev/llm-platforms/openai?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents#java-script). 
 
 </details>
 
@@ -5547,7 +5534,7 @@ See also a guide [here](https://e2b.dev/blog/build-ai-data-analyst-with-langchai
 ## Want to use E2B with your AI product?
 Contact us at [hello@e2b.dev](mailto:hello@e2b.dev) or [on discord](https://discord.gg/35NF4Y8WSE).
 
-We are open-source and you can get started with E2B [here](https://e2b.dev/docs?ref=awesome-sdks&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents).
+We are open-source and you can get started with E2B [here](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents).
 
 <!-- 
 <img src="/assets/footer.png" width="100%" alt="SDKs Repo Visual" />
