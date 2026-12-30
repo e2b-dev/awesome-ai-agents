@@ -5393,6 +5393,27 @@ v0 is a generative user interface system by Vercel Labs powered by AI. It genera
 
 </details>
 
+## [WareRushAI](https://warerushai.com/)
+Multichannel commerce ERP & inventory sync platform with a hosted MCP connector for AI assistants
+
+<details>
+
+### Category
+E-commerce, Productivity, Workflow automation
+
+### Description
+WareRushAI is a multichannel commerce ERP & inventory sync platform with a hosted Streamable HTTP + OAuth 2.1 MCP server (`com.warerushai/warerushai`) for managing stock, orders, marketplaces, invoicing, and shipping.
+- Shared real-time inventory ledger across webshops, marketplaces, physical stores, and B2B wholesale
+- Hosted Streamable HTTP + OAuth 2.1 MCP server (`https://app.warerushai.com/mcp`) for operational queries across catalog, warehouses, inventory, listing issues, and open orders
+- 1,322 commerce integrations, 79+ couriers, and 20-country EU fiscal compliance
+
+### Links
+- [Web](https://warerushai.com/)
+- [MCP Connector Docs](https://warerushai.com/guide/developers-mcp-connector)
+- [GitHub](https://github.com/gastom1987-prog/WareRushAI-Public)
+
+</details>
+
 ## [Wispy](https://wispy.technicalmagic.ai/)
 Summarize content, compose content, create quizzes
 
