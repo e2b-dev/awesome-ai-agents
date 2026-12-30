@@ -1075,6 +1075,24 @@ Build-your-own, SDK for agents, Multi-agent
 
 </details>
 
+## [Cyber Wallfacer](https://github.com/kentzjh-cmd/cyber-wallfacer)
+Zero-dependency blue-team AI security agent & MCP server for 5-layer context fusion and sandboxed fix verification
+
+<details>
+
+### Category
+Security, DevTools
+
+### Description
+- Zero-dependency blue-team AI security agent and 10-tool MCP server that fuses 5 read-only defense layers (code/SAST, WAF/proxy, cloud/IaC, host baseline, and EDR) into one SecurityGraph.
+- Prunes unreachable SAST noise to surface top choke points, enforces mechanical LayeredAnchor anti-hallucination checks, and verifies fixes in an isolated sandbox before closing attack chains.
+
+### Links
+- [GitHub](https://github.com/kentzjh-cmd/cyber-wallfacer)
+- [PyPI](https://pypi.org/project/cyber-wallfacer/)
+
+</details>
+
 ## [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)
 AI-driven research from data to human-verifiable research papers
 <details>
