@@ -461,6 +461,27 @@ HR, Business intelligence, Productivity
 - [Blog post](https://pub.towardsai.net/creating-a-mostly-autonomous-hr-assistant-with-chatgpt-and-langchains-agents-and-tools-1cdda0aa70ef)
 </details>
 
+## [aws-finops-guard](https://github.com/gabhack/aws-finops-guard)
+Local read-only AWS cloud and LLM/Bedrock FinOps auditing agent CLI, VS Code extension, and stdio MCP server.
+
+<details>
+
+![aws-finops-guard demo](https://github.com/gabhack/aws-finops-guard/raw/main/docs/demo-webview.png)
+
+### Category
+Cloud, FinOps, DevOps, MCP
+
+### Description
+- Zero-dependency Python 3.10+ open-core CLI, GitHub Action, VS Code/Cursor extension, and local `stdio` MCP server for autonomous AWS infrastructure and LLM token cost auditing.
+- Detects common AWS waste (unattached EBS volumes, legacy gp2 volumes, idle NAT gateways, missing S3/DynamoDB VPC endpoints, unassociated Elastic IPs, oversized non-prod RDS) and LLM/Bedrock over-provisioning locally without transmitting cloud credentials.
+- Supports instant read-only offline evaluation via `uvx` and optional Terraform HCL remediation patches and SARIF 2.1.0 CI/CD cost-gate exports.
+
+### Links
+- [GitHub](https://github.com/gabhack/aws-finops-guard)
+- [Glama MCP Server](https://glama.ai/mcp/servers/gabhack/aws-finops-guard)
+- [Free AWS & LLM FinOps Calculators](https://gabrielnino.com/aws-cloud-tools/)
+</details>
+
 ## [BabyAGI](https://github.com/yoheinakajima/babyagi)
 A simple framework for managing tasks using AI
 <details>
