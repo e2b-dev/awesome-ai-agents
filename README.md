@@ -3306,6 +3306,29 @@ Data analysis, Business intelligence
 
 </details>
 
+## [Atlarix](https://www.atlarix.dev/)
+Private AI agent for the desktop, terminal and editor: one objective, a coordinated team of AI agents
+
+<details>
+
+![image](https://www.atlarix.dev/images/logo.png)
+
+### Category
+Coding
+
+### Description
+- Atlarix plans, builds, reviews, debugs and tests your project from one objective
+- Runs as a desktop app (macOS, Windows, Linux), a CLI, an extension for VS Code, Cursor, Kiro and Windsurf (Zed and JetBrains through the Agent Client Protocol), and a Chrome extension
+- Team mode: a lead model starts up to 8 teammates at once, on hosted models such as Claude and GPT with no keys to manage
+- Edits apply with one-click Revert; on Mac and Linux, everyday commands run in a sandbox
+
+### Links
+- [Web](https://www.atlarix.dev/)
+- [Docs](https://www.atlarix.dev/docs)
+- [Contact](mailto:hello@atlarix.dev)
+
+</details>
+
 ## [Avanzai](https://avanz.ai/)
 AI agents for portfolio risk and asset allocation
 
