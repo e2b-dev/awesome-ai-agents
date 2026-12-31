@@ -2647,6 +2647,27 @@ General purpose, Productivity
 
 </details>
 
+## [Tbench RelayBench](https://github.com/Tbench-AI/relaybench)
+Open-source multi-agent and cross-model coding handoff benchmark with offline Docker verification (Apache 2.0-NC)
+
+<details>
+
+### Category
+Coding, Multi-agent, Evaluation
+
+### Description
+
+- **Cross-model handoff evaluation**: Tests 5-stage sequential coding relays across independent model resets where ephemeral contracts are deleted between legs.
+- **Load-bearing HANDOFF.md ablation**: Verifies that downstream stages genuinely depend on cryptographically signed handoff state.
+- **Offline Docker & AST scope verification**: Runs deterministically with `--network none` alongside pre-edit intent ledgers and clean-room transcript checks.
+
+### Links
+
+- [GitHub](https://github.com/Tbench-AI/relaybench)
+- [Benchmarks](https://relay.tbench.in/benchmarks)
+
+</details>
+
 ## [Teenage AGI](https://github.com/seanpixel/Teenage-AGI/blob/main/README.md#experiments)
 BabyAGI-inspired agent, can recall infinite memory
 <details>
