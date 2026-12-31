@@ -114,6 +114,24 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [Agent Blackbox](https://github.com/Hisekken/Agent-blackbox)
+Zero-dependency Python runtime firewall that stops LLM retry loops, broken JSON spirals, and runaway token/cost budgets (MIT)
+
+<details>
+
+### Category
+Developer tools, Software security, Build your own
+
+### Description
+- Zero-dependency Python runtime firewall (pure Python stdlib, MIT) that stops silent LLM token burn before it hits your API.
+- Repairs malformed JSON locally in ~0.13 ms, stops identical retry loops in ~0.07 ms, and compresses huge error tracebacks before feeding them back into context.
+- Blocks MCP/prompt injection attacks and memory poisoning locally with zero telemetry.
+
+### Links
+- [GitHub](https://github.com/Hisekken/Agent-blackbox)
+
+</details>
+
 ## [AgentForge](https://github.com/DataBassGit/AgentForge)
 LLM-agnostic platform for agent building & testing
 
