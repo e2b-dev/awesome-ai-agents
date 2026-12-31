@@ -3320,7 +3320,7 @@ Data analysis, Business intelligence
 </details>
 
 ## [Atlarix](https://www.atlarix.dev/)
-AI coding agent for the desktop, terminal and editor that works with any model
+Private AI agent for the desktop, terminal and editor: one objective, a coordinated team of AI agents
 
 <details>
 
@@ -3330,10 +3330,10 @@ AI coding agent for the desktop, terminal and editor that works with any model
 Coding
 
 ### Description
-- Atlarix plans, builds, reviews, debugs and tests real projects beside your editor, and asks before it writes
+- Atlarix plans, builds, reviews, debugs and tests your project from one objective
 - Runs as a desktop app (macOS, Windows, Linux), a CLI, an extension for VS Code, Cursor, Kiro and Windsurf (Zed and JetBrains through the Agent Client Protocol), and a Chrome extension
-- Works with any model: your own API key, a local model through Ollama or LM Studio, or Atlarix Core (pay-as-you-go)
-- File edits show a diff and wait for approval; shell commands run in an OS-level sandbox
+- Team mode: a lead model starts up to 8 teammates at once, on hosted models such as Claude and GPT with no keys to manage
+- Edits apply with one-click Revert; on Mac and Linux, everyday commands run in a sandbox
 
 ### Links
 - [Web](https://www.atlarix.dev/)
