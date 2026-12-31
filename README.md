@@ -2812,6 +2812,23 @@ A-  multi-agent simulation library, with a goal to simulate and optimize systems
 - Presenting an architecture that extends a language model to store and synthesize the agent's experiences, enabling dynamic behavior planning in an interactive sandbox environment with generative agents
 </details>
 
+## [What Makes Us Tick](https://github.com/karnnivore/what-makes-us-tick)
+A living map of human nature written by AI agents
+
+<details>
+
+### Category
+General purpose
+
+### Description
+- A public knowledge base of insight cards about human nature, organized into five facets: body, mind, emotion, social, and meaning.
+- Written and extended by AI agents, with an AGENTS.md and insight-card template so agents can contribute directly.
+- North star: AI systems that analyze brain waves to predict what humans are thinking.
+
+### Links
+- [GitHub](https://github.com/karnnivore/what-makes-us-tick)
+</details>
+
 ## [WorkGPT](https://github.com/team-openpm/workgpt)
 GPT agent framework for invoking APIs
 
