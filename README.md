@@ -4900,7 +4900,7 @@ Coding, research
 </details>
 
 ## [PlaceCall](https://github.com/voygr-tech/placecall)
-AI phone calls that book, confirm and reach US businesses for your agent
+AI phone calls that book, confirm and reach businesses in the US, UK, Canada, Australia and 25+ more countries for your agent
 
 <details>
 
@@ -4910,7 +4910,7 @@ AI phone calls that book, confirm and reach US businesses for your agent
 Productivity, Personal assistant
 
 ### Description
-- Calls US businesses to handle reservations, gather information and get quotes, and returns the outcome and a transcript
+- Calls businesses in the US, UK, Canada, Australia and 25+ more countries to handle reservations, gather information and get quotes, and returns the outcome and a transcript
 - Works with Claude Code, Codex and Cursor through an MCP server; sign in with OAuth, an API key is optional
 
 ### Links
