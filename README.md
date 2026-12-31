@@ -5320,6 +5320,23 @@ Coding, Productivity, Debugging, Testing
     
 </details>
 
+## [THE EYE Citation MCP](https://github.com/lewis-hue/the-eye-citation-mcp)
+MIT-licensed MCP server for DOI and citation verification
+
+<details>
+
+### Category
+General purpose, Productivity
+
+### Description
+- Model Context Protocol server that verifies DOIs live against Crossref and OpenAlex, flags fabricated citations and retractions, audits manuscripts, and formats references in APA 7th, IEEE, and BibTeX.
+- Runs locally as a standalone MCP server for agent tooling.
+
+### Links
+- [GitHub](https://github.com/lewis-hue/the-eye-citation-mcp)
+
+</details>
+
 ## [Tusk](https://usetusk.ai/)
 AI engineer that pushes and tests code
 
