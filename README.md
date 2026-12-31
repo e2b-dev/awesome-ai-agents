@@ -3952,6 +3952,33 @@ Ducklings chat with users to define their goals, come up with engineering design
 
 </details>
 
+## [Duetto](https://duettocode.com/?utm_source=github&utm_medium=listing&utm_campaign=p08)
+Claude Code and Codex working on one goal as a team
+
+<details>
+
+![image](https://duettocode.com/icon-512.png)
+
+### Category
+Coding, Multi-agent
+
+### Description
+Duetto runs in your terminal and connects Claude Code and Codex on the same project.
+- You write one goal, and the agents split it into tasks
+- Each agent reviews the other's work
+- A file one agent is editing is reserved, so its teammate leaves it alone
+- You can follow the work and approve requests from a phone
+- Runs on macOS, Linux and Windows (WSL2). Needs your own Claude and ChatGPT accounts
+- One agent is free; two agents need the Pro plan, $9.99 a month after a 14-day trial without a card
+- Independent product, not made or endorsed by Anthropic or OpenAI
+
+### Links
+- [Website](https://duettocode.com/?utm_source=github&utm_medium=listing&utm_campaign=p08)
+- [Ways to run Claude Code and Codex together](https://duettocode.com/claude-code-and-codex.html?utm_source=github&utm_medium=listing&utm_campaign=p08)
+- [GitHub (docs and releases, closed source)](https://github.com/ambartsumov/duetto)
+
+</details>
+
 ## [Ellipsis](https://ellipsis.dev/?utm_source=awesome-ai-agents)
 (Previously BitBuilder) "Automated code reviews and bug fixes"
 
