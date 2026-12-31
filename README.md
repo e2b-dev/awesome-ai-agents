@@ -5347,6 +5347,27 @@ Coding
   
 </details>
 
+## [Voik](https://voik.app/)
+Voice agent that operates Mac apps
+
+<details>
+
+### Category
+General purpose, Productivity
+
+### Description
+- You say what you need, and Voik opens apps, clicks and types on your Mac
+- Reads the macOS accessibility tree first and takes a screenshot only when that is not enough
+- Built to ask before it sends, deletes, buys or publishes
+- Works with your own Claude, GPT, Gemini or Grok key, a local model, or a paid plan
+- Closed source, macOS 14 or newer, Apple Silicon; an early release
+
+### Links
+- [Web](https://voik.app/)
+- [Downloads and issues](https://github.com/tenlyra-ai/voik)
+
+</details>
+
 ## [Vortic](https://www.vortic.ai/)
 AI agent helping Insurance Sales and Claims
 
