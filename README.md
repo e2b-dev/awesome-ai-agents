@@ -67,6 +67,7 @@ This list is made by the team behind [e2b](https://github.com/e2b-dev/e2b). E2b 
 - Explore examples in [E2B Cookbook](https://github.com/e2b-dev/e2b-cookbook)
 - Read our [docs](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents)
 - Contact us at [hello@e2b.dev](mailto:hello@e2b.dev) or [on Discord](https://discord.gg/35NF4Y8WSE). Follow us on [X (Twitter)](https://twitter.com/e2b)
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md specs, color/font tokens, and Tailwind v4 variables from any webpage for AI coding agents.
 
 # Open-source projects
 
