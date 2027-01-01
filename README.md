@@ -2283,6 +2283,28 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Pebble](https://github.com/jarvisluk/Pebble-Bot)
+Local-first AI Agent Orchestrator unifying 14+ coding harnesses, specialized automation agents, parallel Git worktrees, post-quantum Vault, and 4K60 remote desktop over a zero-VPN private mesh.
+
+<details>
+
+### Category
+Coding, Multi-agent, Productivity, Automation
+
+### Description
+- **Local-First AI Agent Orchestrator**: Coordinates specialized AI agents (coding, research, ops, and zero-token scheduled watch routines) under a `1 Bot = 1 Workspace = 1 Session` model across macOS, Windows, Linux, iOS, iPadOS, Android, and Web with zero cloud accounts and zero third-party relays.
+- **14+ Coding Harnesses + Custom ACP**: Unifies Claude Code, Codex, OpenCode, GitHub Copilot, Kimi Code, Qwen Code, MiniMax Code, Pi, DeepSeek, Antigravity, CodeBuddy, Qoder, Trae, Grok, and Custom ACP without proxying local credentials through any cloud server.
+- **Parallel Git Worktree Ripples**: Dispatches isolated sub-agents in separate Git worktrees for concurrent planning, execution, and verification with live diffs and one-click Land or Rollback.
+- **Zero-VPN Multi-Protocol Private Mesh**: Pure-Go QUIC-first mesh with TLS 443, WSS, and HTTP/2 fallback, Ed25519 + post-quantum mTLS 1.3, and QR pairing—no VPN or open port 22.
+- **Post-Quantum Vault, Workspace Memory & 4K60 Remote Desktop**: Built-in Pebble Vault (XChaCha20-Poly1305 + ML-KEM-1024) keeps plaintext secrets out of LLM context, paired with file-first `AGENTS.md` + `MEMORY.md` memory, MCP gateway, and non-intrusive 4K60 remote desktop for 2FA/CAPTCHA takeover.
+- **License**: Source-available (`MIT-NC + No Claude` — free for personal and non-commercial use; latest release `v0.3.248`). Not affiliated with `pebble.bot`.
+
+### Links
+- [Website](https://jarvisluk.github.io/Pebble-Bot/)
+- [GitHub](https://github.com/jarvisluk/Pebble-Bot)
+- [iOS App Store](https://apps.apple.com/app/id6847233705)
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
