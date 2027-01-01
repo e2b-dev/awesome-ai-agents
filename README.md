@@ -3747,6 +3747,24 @@ General purpose, Research
 
 </details>
 
+## [ConstantCoder](https://constantcoder.ai/)
+Autopilot coding harness for AI coding agents
+
+<details>
+
+![image](https://constantcoder.ai/cards/home.png)
+
+### Category
+Coding
+
+### Description
+ConstantCoder Swarm hands bug fixes, missing tests and maintenance to coding agents that work within your budget and bring back tested changes as pull requests.
+
+### Links
+- [Web](https://constantcoder.ai/)
+
+</details>
+
 ## [ContextQA](https://contextqa.com/)
 AI Agents for Software Testing
 
