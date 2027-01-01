@@ -278,6 +278,27 @@ Multi-agent, Build-your-own
 - [Twitter](https://twitter.com/dysmemic)
 </details>
 
+## [analyst.ai](https://analyst.ai/)
+Autonomous live web, Android `.apk`, and localhost QA testing agent over MCP
+
+<details>
+
+### Category
+Coding, Testing & QA
+
+### Description
+- Outside-the-repo QA agent that walks live web apps, Android `.apk` builds, and local dev servers like a new customer with zero test scripts or SDKs
+- Returns severity-ranked bugs (`P0`/`P1`/`P2`) with screenshot proof and ready-to-paste fix briefs directly inside Claude Code, Codex, Cursor, Windsurf, Antigravity, and Cline over MCP
+- Re-verifies fixed flows automatically after patching to catch regressions
+
+### Links
+- [Website](https://analyst.ai/)
+- [Coding Agent MCP Setup](https://analyst.ai/agents/)
+- [Benchmarks & Methodology](https://analyst.ai/benchmarks/)
+- [GitHub](https://github.com/AnalystAIlab/analyst-ai-mcp)
+
+</details>
+
 ## [Aider](https://github.com/paul-gauthier/aider)
 Use command line to edit code in your local repo
 
