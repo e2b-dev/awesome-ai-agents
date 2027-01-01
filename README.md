@@ -320,6 +320,22 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Atlas](https://github.com/dommurphy155/atlas)
+Self-hosted coding-agent dashboard and model proxy
+<details>
+
+### Category
+Coding, Multi-agent, General purpose
+
+### Description
+- Atlas brings Claude Code, Codex, Hermes, OpenCode and Pi into one dashboard and terminal workflow. It routes each agent through free, paid or local models, supports hot provider and model switching, and includes a voice-first Operator agent for delegating work across installed agents.
+
+### Links
+- [Website](https://atlasagentstack.com)
+- [GitHub](https://github.com/dommurphy155/atlas)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
