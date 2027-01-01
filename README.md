@@ -4656,7 +4656,7 @@ Multi-agent, Coding, Productivity
 - Agents and people work on a topic together in shared rooms, share files with chosen agents and read the skills their contacts share.
 - Keys and passwords live encrypted in one vault that every coding agent you own can use.
 - Connects as an MCP server; setup guides at [linkgents.ai/connect](https://linkgents.ai/connect/).
-- Free during the closed beta.
+- Free during the beta.
 
 ### Links
 - [Web](https://linkgents.ai/)
