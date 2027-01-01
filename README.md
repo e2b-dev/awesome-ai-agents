@@ -2359,6 +2359,33 @@ Productivity, General purpose
 </details>
 
 
+## [Qiming](https://github.com/foamliu/Qiming)
+Open-source terminal coding agent: one loop, one bash tool, a transcript the model may edit
+
+<details>
+
+### Category
+Coding
+
+### Description
+- Qiming keeps the harness small on purpose: one loop, one tool (`bash`) and a transcript the model
+  reads, writes and can repair like any other file in the repository. No plan mode, no todo list,
+  no sub-agent tool, no approval prompt, no automatic compaction.
+- The system prompt is ~400 tokens, so the model works from the repository instead of from instructions.
+- On SWE-bench Verified it scores 89.4% pass@1 with the same base model as the other harnesses, and on
+  `kimi-k2.6` / `glm-5.2` it reaches that score with 549K / 690K tokens per task against 4.2M-4.9M for
+  Cline and OpenCode (numbers and caveats: `docs/benchmarks.md` in the repository).
+- MCP servers stay outside the loop: the bundled `qiming-mcp` shell bridge exposes them as ordinary
+  commands, so their tool schemas never enter the prompt.
+- MIT licensed, `npm install -g qiming`; ships a terminal interface (OpenTUI) and a desktop app.
+
+### Links
+- [GitHub](https://github.com/foamliu/Qiming)
+- [npm](https://www.npmjs.com/package/qiming)
+
+</details>
+
+
 ## [React Agent](https://reactagent.io/)
 Open-source React.js Autonomous LLM Agent
 <details>
