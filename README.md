@@ -2283,6 +2283,28 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [Oya Browser](https://github.com/oya-browser/oya-browser)
+Browser for AI agents that records a task once as Playwright and replays it with no LLM
+
+<details>
+
+### Category
+Browser automation, General purpose
+
+### Description
+Oya records an agent's browser task once and saves it as a Playwright playbook. Later runs replay the same steps with new inputs and no model calls; when a page changes, the agent repairs just the broken step.
+- Free desktop app with a local MCP server for Claude Code, Codex, Cursor and VS Code
+- CDP endpoint for Playwright, Puppeteer and browser-use
+- Sealed logins, stable personas, CAPTCHA/MFA support and live human takeover
+- HIPAA mode, signed BAAs and a hash-chained audit trail on Oya Cloud or self-hosted
+- 9/10 public sites replayed every recorded step with healing off in the project's benchmark
+
+### Links
+- [GitHub](https://github.com/oya-browser/oya-browser)
+- [Website](https://oyabrowser.com)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
