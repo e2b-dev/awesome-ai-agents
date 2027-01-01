@@ -3317,9 +3317,9 @@ AI-first sales engagement for growing sales teams. Built by sales reps.
 Sales, Research, Productivity
 
 ### Description
-- Autotouch is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified work emails and mobile numbers, build sequences, and queue parallel-dialer calls (up to 6 lines at once).
-- Actions surfaces accounts and prospects showing intent (hiring, funding, job changes, company news) and prepares proposed next steps with supporting evidence.
-- Reps approve every email and message before it goes out, with two-way sync for Attio and HubSpot, plus Salesforce.
+- Autotouch is the AI-first sales engagement platform that puts all the right outbound context in one place for growing B2B sales teams: account research, buying signals, verified work emails and mobile numbers, multichannel sequences, a 6-line parallel dialer, and CRM history together for agents and reps.
+- Actions surfaces accounts and prospects showing intent (hiring, funding, job changes, company news) with the evidence and who to contact right alongside each next step, supporting automated outreach or optional rep review and approval.
+- Two-way sync with Attio and HubSpot, plus Salesforce, and a no-signup live demo with 50 free credits at autotouch.ai.
 - Includes a REST API, CLI (`autotouch-cli`), and hosted Streamable HTTP MCP server for Claude, Claude Code, ChatGPT, and Cursor.
 
 ### Links
