@@ -1696,6 +1696,26 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
+## [KRouter](https://github.com/krouter-memory/KRouter)
+100%-offline permanent Markdown + Git memory & MCP server shared by all your personal AIs
+
+<details>
+
+### Category
+Memory, Personal AI, MCP
+
+### Description
+KRouter Memory (MIT) is a 100%-offline permanent memory layer and federated Markdown + Git brain shared across Claude Code, Codex, Cursor, OpenCode, Claude Desktop, LangGraph, and any MCP client (with Obsidian as an optional UI/mobile companion).
+- Zero write-time LLM tokens: stores notes locally as plain Markdown + Git with SQLite FTS5, a vault link graph, and optional local embeddings.
+- Passive recall & deterministic supersession: silent per-turn subconscious recall on hook-capable hosts; changing a rule marks older notes `status: superseded` (or strikes out inline on multi-rule ledgers) and hides superseded bodies by default.
+- Honest 100%-offline 2B refusal gate (`KRouter-Gate-2B`, Gemma-4-E2B + 92 MB LoRA via local `llama-server`, zero API keys): `96.0%` (`1.70%` wrong citations) on `heldout3`, `20/20` on cross-entity isolation, `87.8%` on `LongMemEval-S` (`_abs 100%`), and `79.81%` single-run offline on `LoCoMo` (Cat 5 adversarial `96.64%`), independently reproduced across Linux, macOS, and Windows.
+
+### Links
+- [GitHub](https://github.com/krouter-memory/KRouter)
+- [Documentation](https://krouter-memory.github.io/KRouter/)
+
+</details>
+
 ## [Langroid](https://github.com/langroid/langroid)
 Multi-agent framework for building LLM apps
 
