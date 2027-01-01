@@ -1276,6 +1276,20 @@ Build-your-own
 
 </details>
 
+## [Duomika MCP](https://github.com/shijie617/duomika-mcp)
+
+### Category
+Coding / Gaming / MCP Tooling
+
+### Description
+Official open-source Remote MCP Server (`v1.5.0`, `npx -y duomika-mcp`), Agent Skill (`publish-to-duomika`), and CLI for [Duomika](https://duomika.com) — a 100% ad-free isolated HTML5 sandbox hosting 690+ AI-generated browser games, interactive web toys, simulators, and 24 client-side micro-tools. Lets Claude Code, Cursor, Cline, and Codex publish & hot-patch single-file HTML5 apps in one command and query live blind AI Game Arena Elo benchmarks.
+
+### Links
+- [GitHub](https://github.com/shijie617/duomika-mcp)
+- [npm (`duomika-mcp`)](https://www.npmjs.com/package/duomika-mcp)
+- [Website & Agent Docs](https://duomika.com/for-agents)
+- [Live 2027 AI HTML5 Game Benchmark](https://duomika.com/benchmarks/ai-html5-game-report-2027)
+
 ## [Eidolon](https://eidolonai.com/)
 Multi Agent SDK with pluggable, modular components
 
