@@ -5104,6 +5104,24 @@ Productivity, Content creation
 
 </details>
 
+## [SCOUT](https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_e2b)
+Adversarial North American buyer panel agents for testing SaaS pricing, positioning, and landing pages
+
+<details>
+
+### Category
+Product research, Market research, Pricing & CRO
+
+### Description
+- Runs grounded, skeptical North American buyer personas against live SaaS URLs, pricing pages, feature specs, and A/B variants
+- Exposes buyer objections, conversion scores, and copy rewrites via web studio, CLI, and remote MCP server (`https://scout.renlab.ai/mcp`)
+
+### Links
+- [Web](https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_e2b)
+- [MCP Server & Skill (GitHub)](https://github.com/anzy-renlab-ai/scout-mcp)
+
+</details>
+
 ## [Second](https://www.second.dev/)
 Automated migrations and upgrades for your code
 
