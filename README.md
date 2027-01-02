@@ -5104,6 +5104,22 @@ Productivity, Content creation
 
 </details>
 
+## [Seb AI](https://sebaioffical.lovable.app)
+Free AI chat assistant by Seb AI Inc, no sign-up needed. Free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, plus Seb AI Studio.
+
+<details>
+
+### Category
+General purpose, Productivity, Coding
+
+### Description
+- Free AI chat assistant by Seb AI Inc, no sign-up needed. Free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, plus Seb AI Studio.
+
+### Links
+- [Website](https://sebaioffical.lovable.app)
+
+</details>
+
 ## [Second](https://www.second.dev/)
 Automated migrations and upgrades for your code
 
