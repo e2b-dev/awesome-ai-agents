@@ -2775,6 +2775,27 @@ Blockchain, Coding, Generating apps, Smart contract
 
 </details>
 
+## [WigTryAI](https://wigtryai.com/for-ai-affiliates)
+Remote MCP server (OAuth 2.1 + PKCE) and Agent Skill for virtual wig and hairstyle previews
+
+<details>
+
+### Category
+E-commerce, Beauty Tech, MCP Tools
+
+### Description
+- Browser-based AI wig and hairstyle virtual try-on platform exposing a Remote MCP server (`https://wigtryai.com/api/mcp`) with OAuth 2.1 + PKCE.
+- Public read-only tools cover program terms, campaign briefs, and style search; authenticated tools support tracked links and publication reporting.
+- Visual reference only for silhouette, length, bangs, and color direction; does not replace physical cap-fit, lace, density, or daylight-video checks.
+
+### Links
+- [Web](https://wigtryai.com/for-ai-affiliates)
+- [Remote MCP](https://wigtryai.com/api/mcp)
+- [GitHub](https://github.com/qq41761439/wigtryai-affiliate-skill)
+
+</details>
+
+
 ## [“Westworld” simulation](https://theolvs.github.io/westworld/)
 A multi-agent environment simulation library
 <details>
