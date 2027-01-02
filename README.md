@@ -5347,6 +5347,26 @@ Coding
   
 </details>
 
+## [Verpeak](https://verpeak.com)
+AI search visibility, GEO & agent-readiness platform with a Remote MCP server
+
+<details>
+
+### Category
+Marketing, Analytics, SEO / GEO, AI Agent Readiness
+
+### Description
+- Tracks brand visibility, citations, and AI Shopping placement across 10 AI engines and 44 locales.
+- Audits 42 AI crawlers (`robots.txt`, WAF behavior, `/llms.txt`, `/pricing.md`, structured data) and generates human-reviewed fixes and a Remote MCP endpoint (`/api/mcp`).
+
+### Links
+- [Web](https://verpeak.com)
+- [Free AI Bots Checker](https://verpeak.com/tools/ai-bots-checker)
+- [llms.txt](https://verpeak.com/llms.txt)
+
+</details>
+
+
 ## [Vortic](https://www.vortic.ai/)
 AI agent helping Insurance Sales and Claims
 
