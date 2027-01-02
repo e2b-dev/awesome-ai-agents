@@ -4604,6 +4604,30 @@ Productivity
 </details>
 
 
+## [LemonAI](https://lemonai.ai/)
+Cloud AI agent workspace that turns prompts and files into finished deliverables
+
+<details>
+
+![LemonAI](https://lemonai.ai/assets/favicon.svg)
+
+### Category
+General purpose, Productivity, Coding
+
+### Description
+- Browser-based cloud AI agent workspace (hosted SaaS) for founders, analysts, and indie builders who want finished deliverables instead of raw chat transcripts.
+- Runs multi-step workflows inside an isolated cloud sandbox to produce interactive web apps, executive slide decks, and structured research briefs with no local setup required.
+- Accepts prompts, briefs, and CSV uploads so you can inspect and export final artifacts directly in the browser.
+- Commercial cloud workspace (not a local open-source package) with self-serve pricing ($10 one-time Starter Pack; $19/month or $190/year Pro).
+
+### Links
+- [Web](https://lemonai.ai/)
+- [Showcase](https://lemonai.ai/showcase)
+- [Pricing](https://lemonai.ai/pricing)
+
+</details>
+
+
 ## [Lindy](https://www.lindy.ai/)
 AI assistant that can help with daily tasks
 
