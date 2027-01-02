@@ -2395,6 +2395,24 @@ Coding
 
 </details>
 
+## [Rules First, Then Reasoning](https://github.com/saradhi0003/rules-first-agentforce)
+Salesforce Agentforce sales agent that relays discount decisions made by Flow and Apex
+
+<details>
+
+### Category
+Sales, Productivity
+
+### Description
+- The agent collects quote details and calls an Apex action, which approves a discount, routes it for approval, or rejects it based on Custom Metadata policies.
+- Includes adversarial agent tests and a static browser demo with synthetic data.
+
+### Links
+- [GitHub](https://github.com/saradhi0003/rules-first-agentforce)
+- [Demo](https://quote-desk-dbf4.apps.grok.bot)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
