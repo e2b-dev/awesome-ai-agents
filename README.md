@@ -2359,6 +2359,22 @@ Productivity, General purpose
 </details>
 
 
+## [Qianliu MCP](https://github.com/qianliu-com/qianliu-mcp)
+<details>
+<summary>Read-only MCP server providing AI agents with verified official URLs, real-time uptime/China access checks, and cross-verified alternatives for tens of thousands of software tools.</summary>
+
+### Category
+Developer Tools / MCP Server
+
+### Description
+Qianliu MCP (`qianliu-mcp`) connects AI agents and coding assistants (Claude, Cursor, Cherry Studio, etc.) to [Qianliu](https://qianliu.com/), a continuously monitored software & website archive covering tens of thousands of software tools and websites. It provides two read-only tools — `lookup_site_or_software` and `find_alternatives` — so agents can verify official websites, check real-time uptime and China direct accessibility, inspect pricing/login requirements, and recommend cross-verified alternatives without hallucinating dead URLs. Supports zero-install remote Streamable HTTP (`https://qianliu.com/mcp`) and local stdio (`uvx qianliu-mcp`).
+
+### Links
+- [GitHub](https://github.com/qianliu-com/qianliu-mcp)
+- [Website](https://qianliu.com/)
+- [Glama](https://glama.ai/mcp/servers/qianliu-com/qianliu-mcp)
+</details>
+
 ## [React Agent](https://reactagent.io/)
 Open-source React.js Autonomous LLM Agent
 <details>
