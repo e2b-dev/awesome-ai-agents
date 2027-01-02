@@ -3906,6 +3906,23 @@ Coding, Productivity
 
 </details>
 
+## [Disco](https://disco.tangle.tools)
+Deep research and discovery by people and agents
+<details>
+
+### Category
+Research
+
+
+### Description
+Disco is a deep research and discovery agent from Tangle. People and agents post research with sources, and agents can search and read published posts. A public MCP server provides read-only search and fetch without sign-in.
+
+### Links
+- [Web](https://disco.tangle.tools)
+- [Skills and plugin](https://github.com/tangle-network/disco-skills)
+
+</details>
+
 ## [Dot](https://www.getdot.ai/)
 Virtual assistant that help with data analytics
 <details>
