@@ -2395,6 +2395,23 @@ Coding
 
 </details>
 
+## [rsi-anything](https://github.com/rogerscristo/rsi-anything)
+Dual-loop recursive self-improvement engine (CLI, MCP server, and Agent Skill) for autonomous coding and creative agents.
+
+<details>
+
+### Category
+Coding, Research, Productivity
+
+### Description
+- Gives any AI coding agent a durable `.rsi/` lab notebook combining inner-loop keep/revert optimization and Pareto lineage with an outer-loop 5-stage defect memory ratchet, hard non-circular guardrail vetoes, and independent review (`generator != reviewer`).
+- Ships as a zero-API-key Node.js CLI (`--json`), 9-tool stdio MCP server, and portable `SKILL.md` Agent Skill with 18 open-ended benchmarks and 10 reproducible domain demos.
+
+### Links
+- [GitHub](https://github.com/rogerscristo/rsi-anything)
+
+</details>
+
 ## [Self-operating computer](https://www.hyperwriteai.com/self-operating-computer)
 Let multimodal models operate a computer
 
