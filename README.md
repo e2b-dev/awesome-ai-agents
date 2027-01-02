@@ -320,6 +320,18 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local)
+
+### Category
+Memory, Developer Tools, MCP
+
+### Description
+Free, open-source (MIT), local-first MCP persona server for solo developers. Stores isolated personas (`AGENTS.md` instructions, `SKILL.md` playbooks, workspace files, and private notes) on disk so Claude Code, Cursor, VS Code, and Codex share context with no account or API key required. Hosted edition at [artificialpersona.org](https://artificialpersona.org).
+
+### Links
+- [GitHub](https://github.com/Artificial-Persona/artificial-persona-local)
+- [Website](https://artificialpersona.org)
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
