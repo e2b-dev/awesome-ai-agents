@@ -320,6 +320,25 @@ General purpose, Personal assistant, Productivity
 
 </details>
 
+## [AugMem](https://github.com/augmentation-ai/augmem)
+Zero-LLM persistent local-first memory engine and MCP server for AI agents
+<details>
+
+### Category
+Memory, Open source, MCP server, Local-first
+
+### Description
+- **Zero-LLM deterministic indexing and retrieval**: Stores, indexes, and retrieves agent memory deterministically without model-in-the-loop curation (`AGPL-3.0`).
+- **Self-reported LongMemEval-S benchmark**: 98.0% (490/500, Wilson 95% CI 96.36%-98.91%) on the 2026-12-12 hosted run (Claude reader, unmodified official `evaluate_qa.py` + `gpt-4o-2024-08-06` grader); public verifier script ships in the repo (`bench/longmemeval-s-20261212/verify.py`).
+- **Local-first Rust engine and Official MCP Registry**: Rust `v0.5.4`, Python client `augmem` (`0.5.6` on PyPI), and Official MCP Registry package `io.github.augmentation-ai/augmem` (`v0.5.4`) with scripted tools for agent workflows.
+
+### Links
+- [GitHub](https://github.com/augmentation-ai/augmem)
+- [PyPI](https://pypi.org/project/augmem/)
+- [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.augmentation-ai%2Faugmem/versions/latest)
+
+</details>
+
 ## [AutoGen](https://github.com/microsoft/autogen)
 Multi-agent framework with diversity of agents
 <details>
